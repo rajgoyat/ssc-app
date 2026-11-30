@@ -345,6 +345,22 @@
         ],
         "status": "new"
       }
+    },
+    {
+      "kind": "vocab",
+      "deletedAt": "2026-11-28T06:27:33.167Z",
+      "item": {
+        "en": "profit",
+        "hi": "लाभ",
+        "meaning": "Financial gain; benefit or advantage.",
+        "sentence": "The company made a huge profit during the festive season.",
+        "syn": "benefit",
+        "ant": "expense",
+        "cats": [
+          "C1"
+        ],
+        "status": "new"
+      }
     }
   ]
 }

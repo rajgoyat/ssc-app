@@ -1991,6 +1991,2206 @@
       "sentence": "Though my filing process looks chaotic, there is a method in my madness.",
       "syn": "Underlying logic, sensible motive",
       "ant": "Pure chaos, irrational behavior"
+    },
+    {
+      "en": "A backseat driver",
+      "hi": "अनचाही सलाह देने वाला (दखल देने वाला) 6 (2)",
+      "meaning": "A person who gives unwanted advice, especially about driving",
+      "sentence": "Stop being a backseat driver and let me focus on the road.",
+      "syn": "meddler",
+      "ant": "silent passenger",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bed of roses",
+      "hi": "फूलों की सेज (आसान और सुखद स्थिति) 5 (7)",
+      "meaning": "A pleasant, comfortable, or easy situation",
+      "sentence": "Life is not a bed of roses; you have to work hard.",
+      "syn": "easy life",
+      "ant": "bed of thorns",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bee in one's bonnet",
+      "hi": "सनक सवार होना (किसी बात की धुन) 3 (7)",
+      "meaning": "An obsessive idea or preoccupation",
+      "sentence": "She has a bee in her bonnet about organic farming.",
+      "syn": "obsession, fixation",
+      "ant": "indifference",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bird's-eye view",
+      "hi": "ऊपर से देखा गया विस्तृत दृश्य 7 (4)",
+      "meaning": "A view from a high position; a general overview",
+      "sentence": "From the top of the tower, we got a bird's-eye view of the entire city.",
+      "syn": "panoramic view",
+      "ant": "worm's-eye view",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bitter pill to swallow",
+      "hi": "कड़वा घूँट पीना (एक अप्रिय स्थिति जिसे मजबूरी में स्वीकार करना पड़े) 4 (6)",
+      "meaning": "An unpleasant fact that one must accept",
+      "sentence": "Losing the finals by one run was a bitter pill to swallow.",
+      "syn": "hard truth to accept",
+      "ant": "pleasant news",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A blessing (or boon) in disguise",
+      "hi": "छुपा हुआ वरदान (बुरा लगने वाला पर फ़ायदेमंद) 23 (11)",
+      "meaning": "Something that seems bad at first but turns out to be good",
+      "sentence": "Losing that job was a blessing in disguise because I found a better one.",
+      "syn": "hidden benefit",
+      "ant": "misfortune",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bolt from the blue",
+      "hi": "आकस्मिक घटना 15 (19)",
+      "meaning": "A sudden and unexpected event",
+      "sentence": "The news of his resignation came as a bolt from the blue.",
+      "syn": "bombshell, shock",
+      "ant": "expected event",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bone of contention",
+      "hi": "झगड़े की जड़ (विवाद का कारण) 8 (1)",
+      "meaning": "A subject that causes disagreement",
+      "sentence": "The ancestral land has been a bone of contention between the two brothers.",
+      "syn": "cause of dispute",
+      "ant": "point of agreement",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A bull in a China shop",
+      "hi": "नाज़ुक जगह पर लापरवाह व्यक्ति 5 (4)",
+      "meaning": "A clumsy person in a situation requiring care",
+      "sentence": "He behaves like a bull in a China shop whenever he enters a lab.",
+      "syn": "clumsy person",
+      "ant": "graceful, careful",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A cakewalk",
+      "hi": "बच्चों का खेल (बेहद आसान काम) 8 (1)",
+      "meaning": "An easy task",
+      "sentence": "Winning the first round was a cakewalk for the defending champions.",
+      "syn": "easy task, breeze",
+      "ant": "uphill battle",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A chip off the old block",
+      "hi": "जैसा बाप वैसा बेटा (माँ-बाप जैसी संतान) 8 (6)",
+      "meaning": "A person who resembles their parent in character",
+      "sentence": "Young Rohit plays cricket just like his father; he is a chip off the old block.",
+      "syn": "spitting image",
+      "ant": "completely different",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A chip on one's shoulder",
+      "hi": "दिल में मलाल रखना (पुरानी घटना पर अभी तक गुस्सा रहना) 6 (3)",
+      "meaning": "A persistent feeling of resentment",
+      "sentence": "He has had a chip on his shoulder ever since he was denied promotion.",
+      "syn": "grudge, resentment",
+      "ant": "forgiving nature",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A close shave",
+      "hi": "बाल-बाल बचना (नज़दीकी बचाव) 7 (3)",
+      "meaning": "A situation where you only just avoid an accident or disaster",
+      "sentence": "A speeding truck nearly hit my bike; it was a close shave.",
+      "syn": "narrow escape",
+      "ant": "direct hit",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A cock and bull story",
+      "hi": "बेसिर-पैर की कहानी (झूठी और बेतुकी बात) 10 (5)",
+      "meaning": "An absurd and untrue story",
+      "sentence": "He gave some cock and bull story about why he was late.",
+      "syn": "fabricated tale",
+      "ant": "gospel truth",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A damp squib",
+      "hi": "ऊँची दुकान फीका पकवान (निराशाजनक परिणाम) 3 (6)",
+      "meaning": "Something that fails to meet expectations",
+      "sentence": "Despite all the hype, the movie turned out to be a damp squib.",
+      "syn": "disappointment, flop",
+      "ant": "smashing success",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A dark horse",
+      "hi": "छुपा रुस्तम (अप्रत्याशित विजेता) 9 (9)",
+      "meaning": "An unexpectedly successful person or competitor",
+      "sentence": "He proved to be a dark horse by winning the gold medal.",
+      "syn": "surprise winner",
+      "ant": "known favorite",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A dime a dozen",
+      "hi": "कौड़ियों के भाव (बहुत सस्ता) 12 (9)",
+      "meaning": "Very common and of little value",
+      "sentence": "Such cheap sunglasses are a dime a dozen in this market.",
+      "syn": "abundant, cheap",
+      "ant": "rare, precious",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A fair-weather friend",
+      "hi": "सुख के साथी (स्वार्थी मित्र) 13",
+      "meaning": "A friend only in good times",
+      "sentence": "He disappeared when I lost my money; he was just a fair-weather friend.",
+      "syn": "unreliable friend",
+      "ant": "loyal companion",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A feather in one's cap",
+      "hi": "गर्व करने योग्य उपलब्धि 8 (6)",
+      "meaning": "An achievement to be proud of",
+      "sentence": "Winning the national award is another feather in her cap.",
+      "syn": "accomplishment",
+      "ant": "disgrace",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A fish out of water",
+      "hi": "असहज परिस्थिति (जहाँ व्यक्ति अजनबी महसूस करे) 18 (19)",
+      "meaning": "A person in an unfamiliar environment where they feel awkward",
+      "sentence": "As a villager in a big metro city, he felt like a fish out of water.",
+      "syn": "out of place",
+      "ant": "in one's element",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A flash in the pan",
+      "hi": "क्षणिक सफलता 3 (7)",
+      "meaning": "Short-lived success",
+      "sentence": "His first song was a hit, but he turned out to be a flash in the pan.",
+      "syn": "one-hit wonder",
+      "ant": "enduring success",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A fool's paradise",
+      "hi": "ख़याली पुलाव पकाना (भ्रम में खुश रहना) 6 (2)",
+      "meaning": "A state of happiness based on false beliefs",
+      "sentence": "If you think you can pass without studying, you are living in a fool's paradise.",
+      "syn": "false euphoria",
+      "ant": "harsh reality",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A green thumb",
+      "hi": "बागवानी में निपुणता 4 (4)",
+      "meaning": "A natural skill for growing plants",
+      "sentence": "My grandmother has a green thumb; her garden is always blooming.",
+      "syn": "gardening talent",
+      "ant": "plant killer",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A greenhorn",
+      "hi": "अनुभवहीन व्यक्ति (नौसिखिया) 6 (2)",
+      "meaning": "An inexperienced person",
+      "sentence": "Don't assign this complex task to a greenhorn.",
+      "syn": "novice, rookie",
+      "ant": "veteran, expert",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A hard nut to crack",
+      "hi": "लोहे के चने चबाना (मुश्किल काम या व्यक्ति) 17 (3)",
+      "meaning": "A difficult problem or person",
+      "sentence": "This advanced calculus problem is a hard nut to crack.",
+      "syn": "tough challenge",
+      "ant": "easy task",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A Herculean task",
+      "hi": "बहुत कठिन काम 7 (1)",
+      "meaning": "A very difficult task requiring great strength or effort",
+      "sentence": "Memorizing the entire dictionary is a Herculean task.",
+      "syn": "uphill struggle",
+      "ant": "piece of cake",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A mare's nest",
+      "hi": "खोदा पहाड़, निकली चुहिया (जो महत्वपूर्ण लगे पर बेकार हो) 6 (2)",
+      "meaning": "A false discovery; a messy, chaotic situation",
+      "sentence": "The detective's big lead turned out to be a mare's nest.",
+      "syn": "hoax, illusion",
+      "ant": "genuine discovery",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A piece of cake",
+      "hi": "बाएँ हाथ का खेल (बहुत आसान काम) 20 (16)",
+      "meaning": "Something that is very easy to do",
+      "sentence": "The math test was a piece of cake for her.",
+      "syn": "child's play",
+      "ant": "Herculean task",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "A stone's throw",
+      "hi": "बहुत कम दूरी 11 (2)",
+      "meaning": "A very short distance",
+      "sentence": "The railway station is just a stone's throw from my house.",
+      "syn": "within reach, nearby",
+      "ant": "miles away",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Above board",
+      "hi": "पारदर्शी और ईमानदार 3 (7)",
+      "meaning": "Honest and transparent",
+      "sentence": "All financial transactions in this trust are completely above board.",
+      "syn": "legitimate, honest",
+      "ant": "underhanded, shady",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Add fuel to the fire (or flame)",
+      "hi": "आग में घी डालना (स्थिति और बिगाड़ना) 14 (7)",
+      "meaning": "To make a bad situation worse",
+      "sentence": "Shouting at an angry person only adds fuel to the fire.",
+      "syn": "exacerbate, worsen",
+      "ant": "pacify, calm down",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Add insult to injury",
+      "hi": "जले पर नमक छिड़कना (बुरी स्थिति को और बुरा बनाना) 7 (4)",
+      "meaning": "To make a bad situation worse by adding humiliation",
+      "sentence": "First my flight was delayed, and to add insult to injury, they lost my luggage.",
+      "syn": "worsen the humiliation",
+      "ant": "soothe, comfort",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Against the clock",
+      "hi": "समय से दौड़ (समय की कमी में तेज़ी से काम करना) 8 (2)",
+      "meaning": "In a great hurry to finish before a deadline",
+      "sentence": "Doctors worked against the clock to save the accident victims.",
+      "syn": "raced for time",
+      "ant": "at leisure",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "All and sundry",
+      "hi": "हर कोई बिना किसी भेदभाव के 5 (3)",
+      "meaning": "Everyone, without exception",
+      "sentence": "He invited all and sundry to his daughter's wedding.",
+      "syn": "everyone",
+      "ant": "a select few",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "All at sea",
+      "hi": "असमंजस में (भ्रमित और अनिश्चित) 15 (5)",
+      "meaning": "Confused and uncertain",
+      "sentence": "I was all at sea on my first day at the new office.",
+      "syn": "perplexed, bewildered",
+      "ant": "clear-headed",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "An Achilles' heel",
+      "hi": "कमज़ोर नस (सबसे कमज़ोर पहलू) 8",
+      "meaning": "A fatal weakness in someone or something otherwise strong",
+      "sentence": "Mathematics has always been my Achilles' heel.",
+      "syn": "weak spot",
+      "ant": "strong suit",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Apple of discord",
+      "hi": "फ़साद की जड़ (झगड़े का कारण) 6 (3)",
+      "meaning": "Something that causes conflict or disagreement",
+      "sentence": "Kashmir has long been an apple of discord between the two nations.",
+      "syn": "root of conflict",
+      "ant": "symbol of peace",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Apple of one's eye",
+      "hi": "आँखों का तारा (बेहद प्रिय व्यक्ति) 10 (2)",
+      "meaning": "A person who is greatly cherished and loved",
+      "sentence": "Little Aarav is the apple of his grandmother's eye.",
+      "syn": "darling, cherished one",
+      "ant": "eyesore",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "As cool as a cucumber",
+      "hi": "शांत और संयमित (दबाव में भी स्थिर) 8 (2)",
+      "meaning": "Very calm and composed, especially under pressure",
+      "sentence": "Even during the tense final over, the captain remained as cool as a cucumber.",
+      "syn": "calm, collected",
+      "ant": "panicky, agitated",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "As fit as a fiddle",
+      "hi": "चंगा-भला (पूरी तरह स्वस्थ) 11 (6)",
+      "meaning": "In excellent physical health",
+      "sentence": "Even at the age of eighty, my grandfather is as fit as a fiddle.",
+      "syn": "hale and hearty",
+      "ant": "sickly, frail",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "At daggers drawn",
+      "hi": "जानी दुश्मनी (कट्टर विरोध में) 5 (3)",
+      "meaning": "In a state of bitter enmity or conflict",
+      "sentence": "The two neighboring countries are at daggers drawn over border issues.",
+      "syn": "bitterly hostile",
+      "ant": "on friendly terms",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "At loggerheads",
+      "hi": "कड़ी असहमति में 5 (3)",
+      "meaning": "In strong disagreement or dispute",
+      "sentence": "The management and the union are at loggerheads over wages.",
+      "syn": "in dispute",
+      "ant": "in harmony",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "At one's wits' end",
+      "hi": "बुद्धि चकराना (पूरी तरह से उलझन में) 10 (4)",
+      "meaning": "Completely frustrated and not knowing what to do",
+      "sentence": "I am at my wits' end trying to solve this technical glitch.",
+      "syn": "baffled, perplexed",
+      "ant": "composed",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "At sixes and sevens",
+      "hi": "अस्त-व्यस्त (अव्यवस्थित या असमंजस में) 6 (4)",
+      "meaning": "In a state of confusion or disarray",
+      "sentence": "After the sudden transfer, the entire office was at sixes and sevens.",
+      "syn": "in disarray",
+      "ant": "well-organized",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "At the drop of a hat (or dime)",
+      "hi": "फ़ौरन (बिना पल गँवाए) 12 (14)",
+      "meaning": "Immediately; without hesitation",
+      "sentence": "He is always ready to help his friends at the drop of a hat.",
+      "syn": "instantly, promptly",
+      "ant": "hesitantly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Back to square one",
+      "hi": "फिर से शुरू (जहाँ से चले थे वहीं वापस) 5 (6)",
+      "meaning": "Back to the very beginning; having to start again",
+      "sentence": "The client rejected our design, so we are back to square one.",
+      "syn": "start from scratch",
+      "ant": "near completion",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Back to the drawing board",
+      "hi": "नए सिरे से सोचना (फिर से योजना बनाना) 10 (11)",
+      "meaning": "Time to start planning again after a failure",
+      "sentence": "Our first prototype failed, so it's back to the drawing board.",
+      "syn": "start over",
+      "ant": "complete successfully",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bad blood",
+      "hi": "आपसी दुश्मनी (पुरानी रंजिश) 10 (2)",
+      "meaning": "Feelings of hatred or hostility between people",
+      "sentence": "There has been bad blood between the two families for decades.",
+      "syn": "animosity, enmity",
+      "ant": "goodwill, amity",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bark up the wrong tree",
+      "hi": "ग़लत दिशा में प्रयास करना; ग़लत व्यक्ति को दोष देना 13 (6)",
+      "meaning": "To make a wrong assumption or pursue a mistaken course",
+      "sentence": "If you think I stole your book, you are barking up the wrong tree.",
+      "syn": "be mistaken",
+      "ant": "hit the target",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Be all ears",
+      "hi": "कान लगाए बैठना (पूरे ध्यान से सुनना) 11 (4)",
+      "meaning": "Listening with full attention; eager to hear",
+      "sentence": "Tell me your plan; I am all ears.",
+      "syn": "attentive",
+      "ant": "inattentive",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Beat about (or around) the bush",
+      "hi": "घुमा-फिराकर बात करना (मुख्य बात पर न आना) 23 (27)",
+      "meaning": "To avoid talking about the main topic",
+      "sentence": "Stop beating around the bush and tell me what happened.",
+      "syn": "evade, prevaricate",
+      "ant": "speak directly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bell the cat",
+      "hi": "बिल्ली के गले में घंटी बाँधना (जोखिम भरा काम करना) 7 (3)",
+      "meaning": "To take on a risky or dangerous task that others are afraid to do",
+      "sentence": "Everyone complains about the corrupt officer, but nobody dares to bell the cat.",
+      "syn": "lead a risky task",
+      "ant": "hang back",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bend over backwards",
+      "hi": "किसी की मदद के लिए पूरी कोशिश करना 4 (4)",
+      "meaning": "To make great efforts to help or please someone",
+      "sentence": "The hotel staff bent over backwards to make our stay comfortable.",
+      "syn": "go out of one's way",
+      "ant": "be unhelpful",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Best of both worlds",
+      "hi": "दोनों हाथों में लड्डू (दोनों तरफ़ से फ़ायदा) 10 (4)",
+      "meaning": "The benefits of two different situations enjoyed together",
+      "sentence": "Working from home gives you the best of both worlds.",
+      "syn": "win-win situation",
+      "ant": "lose-lose situation",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Between a rock and a hard place",
+      "hi": "आगे कुआँ पीछे खाई (दो कठिन विकल्पों के बीच फँस जाना) 3 (7)",
+      "meaning": "In a difficult situation where both options are bad",
+      "sentence": "I am caught between a rock and a hard place: either I take a pay cut or lose my job.",
+      "syn": "in a dilemma",
+      "ant": "in an easy spot",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bigger (or other) fish to fry",
+      "hi": "ज़्यादा ज़रूरी काम (और बड़े मसले) 7 (4)",
+      "meaning": "More important matters to deal with",
+      "sentence": "I can't waste time on this minor issue; I have bigger fish to fry.",
+      "syn": "more pressing priorities",
+      "ant": "trivial tasks",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bite off more than one can chew",
+      "hi": "हैसियत से बाहर (अपनी क्षमता से ज़्यादा काम उठाना) 14 (15)",
+      "meaning": "To take on more responsibility than one can manage",
+      "sentence": "By taking three extra projects, he bit off more than he could chew.",
+      "syn": "overcommit",
+      "ant": "know one's limits",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bite the bullet",
+      "hi": "कड़वा घूँट पीना (मज़बूरी में स्वीकार करना) 19 (25)",
+      "meaning": "To accept a difficult situation and deal with it bravely",
+      "sentence": "I decided to bite the bullet and get the surgery done.",
+      "syn": "endure, face bravely",
+      "ant": "avoid, chicken out",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bite the dust",
+      "hi": "धूल चाटना (हार जाना या मारा जाना) 6 (4)",
+      "meaning": "To die or be destroyed; to fail",
+      "sentence": "Many startups bite the dust within their first year.",
+      "syn": "fail, perish",
+      "ant": "triumph, survive",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Black sheep",
+      "hi": "अपनी बुरी हरकतों से परिवार का नाम खराब करने वाला 7 (9)",
+      "meaning": "A person who is considered a disgrace to a family or group",
+      "sentence": "He is considered the black sheep of the family due to his criminal record.",
+      "syn": "outcast, disgrace",
+      "ant": "pride of the family",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Blaze a trail",
+      "hi": "मिसाल कायम करना (अग्रणी होना) 5 (3)",
+      "meaning": "To be the first to do something new; to pioneer",
+      "sentence": "Kalpana Chawla blazed a trail for Indian women in space.",
+      "syn": "pioneer, lead",
+      "ant": "follow behind",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Blow hot and cold",
+      "hi": "कभी हाँ कभी ना (रवैये में अस्थिरता) 4 (7)",
+      "meaning": "To keep changing one's attitude",
+      "sentence": "He keeps blowing hot and cold about joining the new company.",
+      "syn": "vacillate, waver",
+      "ant": "be resolute",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Blow one's own trumpet (or horn)",
+      "hi": "अपने मुँह मियाँ मिट्ठू बनना (अपनी प्रशंसा स्वयं करना) 19 (8)",
+      "meaning": "To talk proudly about one's achievements",
+      "sentence": "Nobody likes a person who constantly blows his own trumpet.",
+      "syn": "boast, brag",
+      "ant": "be modest",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Break a leg",
+      "hi": "शुभकामनाएँ (मंच पर जाने से पहले दी जाने वाली बधाई) 13 (12)",
+      "meaning": "Used to wish someone good luck, especially before a performance",
+      "sentence": "The director told the actors to break a leg before the show.",
+      "syn": "good luck",
+      "ant": "bad luck",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Break the ice",
+      "hi": "बातचीत शुरू करना 13 (22)",
+      "meaning": "To make people feel more relaxed in a social situation",
+      "sentence": "He told a funny story to break the ice at the meeting.",
+      "syn": "initiate conversation",
+      "ant": "create tension",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bring to light",
+      "hi": "प्रकाश में लाना (छुपी बात उजागर करना) 7 (1)",
+      "meaning": "To reveal or make known something that was hidden",
+      "sentence": "The investigation brought several hidden facts to light.",
+      "syn": "uncover, expose",
+      "ant": "cover up",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Build castles in the air",
+      "hi": "हवाई क़िले बनाना (असंभव सपने देखना) 8 (3)",
+      "meaning": "To have dreams or plans that are unlikely to happen",
+      "sentence": "Stop building castles in the air and start working hard.",
+      "syn": "daydream",
+      "ant": "be practical",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Burn one's bridges",
+      "hi": "पीछे हटने के सारे रास्ते ख़त्म करना 7 (10)",
+      "meaning": "To do something that makes it impossible to go back",
+      "sentence": "Don't insult your former boss; you shouldn't burn your bridges.",
+      "syn": "cut off retreat",
+      "ant": "keep options open",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Burn one's fingers",
+      "hi": "अपने पैरों पर कुल्हाड़ी मारना (जोखिम के कारण नुकसान उठाना) 5 (3)",
+      "meaning": "To suffer bad results from something risky",
+      "sentence": "He burned his fingers by investing in unregulated stocks.",
+      "syn": "suffer loss",
+      "ant": "profit safely",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Burn the candle at both ends",
+      "hi": "दिन-रात एक करना (अत्यधिक काम करना) 1 (8)",
+      "meaning": "To exhaust oneself by working too hard or staying up late",
+      "sentence": "You will fall sick if you keep burning the candle at both ends.",
+      "syn": "overwork oneself",
+      "ant": "rest properly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Burn the midnight oil",
+      "hi": "देर रात तक काम करना 16 (16)",
+      "meaning": "To work or study late into the night",
+      "sentence": "She burned the midnight oil to prepare for her SSC exams.",
+      "syn": "stay up late working",
+      "ant": "slack off",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Bury the hatchet",
+      "hi": "झगड़ा खत्म करना 18 (15)",
+      "meaning": "To stop fighting or arguing and become friendly",
+      "sentence": "After years of rivalry, they decided to bury the hatchet.",
+      "syn": "make peace, reconcile",
+      "ant": "hold a grudge",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "By fits and starts",
+      "hi": "रुक-रुककर (अनियमित रूप से) 11 (4)",
+      "meaning": "In an irregular way; intermittently",
+      "sentence": "If you study by fits and starts, you will never finish the syllabus.",
+      "syn": "irregularly, sporadically",
+      "ant": "consistently",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "By hook or by crook",
+      "hi": "हर हाल में (किसी भी तरीके से) 6 (6)",
+      "meaning": "By any means necessary",
+      "sentence": "He is determined to win the election by hook or by crook.",
+      "syn": "by any means",
+      "ant": "strictly by rules",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "By leaps and bounds",
+      "hi": "दिन दूनी रात चौगुनी (बहुत तेज़ी से) 15 (2)",
+      "meaning": "Very quickly and in large amounts",
+      "sentence": "The Indian IT sector is growing by leaps and bounds.",
+      "syn": "rapidly, swiftly",
+      "ant": "gradually, slowly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "By the skin of one's teeth",
+      "hi": "बाल-बाल (बहुत कम अंतर से) 10 (5)",
+      "meaning": "By a very small margin; only just",
+      "sentence": "He escaped the accident by the skin of his teeth.",
+      "syn": "narrowly",
+      "ant": "by a wide margin",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Call a spade a spade",
+      "hi": "साफ़-साफ़ कहना (बिना लाग-लपेट के कड़वा सच बोलना) 5 (7)",
+      "meaning": "To speak honestly and directly",
+      "sentence": "I admire her because she isn't afraid to call a spade a spade.",
+      "syn": "speak bluntly",
+      "ant": "mince words",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Call it a day",
+      "hi": "इतिश्री करना (आज का काम समाप्त करना) 19 (17)",
+      "meaning": "To decide to stop working for the day",
+      "sentence": "We have been working for ten hours; let's call it a day.",
+      "syn": "wrap up, finish",
+      "ant": "keep working",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Catch someone red-handed",
+      "hi": "रंगे हाथों पकड़ना (अपराध करते हुए पकड़ना) 9 (4)",
+      "meaning": "To catch someone in the act of doing something wrong",
+      "sentence": "The thief was caught red-handed while stealing the jewels.",
+      "syn": "catch in the act",
+      "ant": "let escape",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Chicken-hearted",
+      "hi": "दिल का कमज़ोर (कायर) 6 (3)",
+      "meaning": "Lacking courage; cowardly",
+      "sentence": "A chicken-hearted person cannot survive in the army.",
+      "syn": "cowardly, timid",
+      "ant": "lion-hearted, brave",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Child's play",
+      "hi": "बच्चों का खेल (बहुत आसान) 8 (1)",
+      "meaning": "Something very easy to do",
+      "sentence": "Fixing this computer bug is child's play for an expert.",
+      "syn": "piece of cake",
+      "ant": "herculean task",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cold feet",
+      "hi": "हाथ-पाँव ठंडे पड़ना (घबराहट होना) 10 (4)",
+      "meaning": "A loss of nerve or confidence",
+      "sentence": "He got cold feet just before stepping onto the stage.",
+      "syn": "nervousness, fear",
+      "ant": "courage, confidence",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cost an arm and a leg",
+      "hi": "भारी कीमत चुकाना (बहुत महँगा पड़ना) 24 (15)",
+      "meaning": "To cost a lot of money",
+      "sentence": "Repairing that luxury car will cost an arm and a leg.",
+      "syn": "be exorbitant",
+      "ant": "cost peanuts",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Crocodile tears",
+      "hi": "मगरमच्छ के आँसू (दिखावटी या झूठा दुख) 7 (3)",
+      "meaning": "Tears or sadness that are not sincere",
+      "sentence": "She shed crocodile tears at the funeral of her rival.",
+      "syn": "insincere grief",
+      "ant": "genuine sorrow",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cry over spilt milk",
+      "hi": "अब पछताए होत क्या जब चिड़िया चुग गई खेत (बीती बातों पर व्यर्थ पछताना) 13 (13)",
+      "meaning": "To waste time being upset about something that has already happened",
+      "sentence": "The glass is broken; there is no use crying over spilt milk.",
+      "syn": "regret the past",
+      "ant": "move forward",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cry wolf",
+      "hi": "बार-बार झूठी चेतावनी देना 5 (4)",
+      "meaning": "To raise false alarms or ask for help when it is not needed",
+      "sentence": "If you cry wolf too often, nobody will believe you when you are really in danger.",
+      "syn": "raise false alarm",
+      "ant": "give genuine warning",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cut corners",
+      "hi": "सस्ता जुगाड़ करना (गुणवत्ता से समझौता करना) 9 (16)",
+      "meaning": "To do something in the easiest or cheapest way",
+      "sentence": "If you cut corners while building a house, it won't last long.",
+      "syn": "skimp, economize poorly",
+      "ant": "be thorough",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cut the mustard",
+      "hi": "मापदंड पर खरा उतरना 2 (8)",
+      "meaning": "To meet expectations or perform satisfactorily",
+      "sentence": "He was hired as a manager, but he simply couldn't cut the mustard.",
+      "syn": "meet standards",
+      "ant": "fall short",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Cut to the chase",
+      "hi": "सीधे मुद्दे पर आना 7 (3)",
+      "meaning": "To get to the main point without delay",
+      "sentence": "We don't have much time, so let's cut to the chase.",
+      "syn": "get to the point",
+      "ant": "beat around the bush",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Die in harness",
+      "hi": "सेवाकाल में मृत्यु (काम करते हुए मरना) 5 (3)",
+      "meaning": "To die while still working or in service",
+      "sentence": "The dedicated teacher wished to die in harness.",
+      "syn": "die on duty",
+      "ant": "die after retirement",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Draw the line",
+      "hi": "सीमा तय करना (हद बाँधना) 5 (3)",
+      "meaning": "To set a limit on what one will do or accept",
+      "sentence": "I can tolerate jokes, but I draw the line at personal insults.",
+      "syn": "set a boundary",
+      "ant": "allow everything",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Drop in a bucket (or ocean)",
+      "hi": "ऊँट के मुँह में जीरा (ज़रूरत के मुकाबले नगण्य मात्रा) 6 (5)",
+      "meaning": "A very small amount compared to what is needed",
+      "sentence": "A thousand rupees is just a drop in the bucket for this huge project.",
+      "syn": "negligible amount",
+      "ant": "abundance",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Easier said than done",
+      "hi": "कहना आसान है करना मुश्किल 6 (2)",
+      "meaning": "More difficult to do than to talk about",
+      "sentence": "Waking up at 4 AM daily is easier said than done.",
+      "syn": "hard to execute",
+      "ant": "effortless",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Eat humble pie",
+      "hi": "माफ़ी माँगना (अपनी ग़लती मानकर शर्मिंदा होना) 13 (3)",
+      "meaning": "To apologize and admit being wrong",
+      "sentence": "After his predictions failed, he had to eat humble pie.",
+      "syn": "apologize humbly",
+      "ant": "boast arrogantly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Eat like a bird",
+      "hi": "चिड़िया की तरह चुगना (बहुत कम खाना) 3 (5)",
+      "meaning": "To eat very little",
+      "sentence": "She is on a strict diet and eats like a bird.",
+      "syn": "eat sparingly",
+      "ant": "eat like a horse",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Eat like a horse",
+      "hi": "बहुत अधिक खाना 8 (3)",
+      "meaning": "To eat a lot",
+      "sentence": "After a two-hour workout, he always eats like a horse.",
+      "syn": "gorge, eat heartily",
+      "ant": "eat like a bird",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Elephant in the room",
+      "hi": "अनदेखी की गई बड़ी समस्या 5 (8)",
+      "meaning": "An obvious problem that everyone ignores",
+      "sentence": "Unemployment is the elephant in the room that no politician wants to discuss.",
+      "syn": "obvious unaddressed issue",
+      "ant": "trivial matter",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Eleventh hour",
+      "hi": "अंतिम क्षण में 15 (9)",
+      "meaning": "At the last possible moment",
+      "sentence": "They submitted the project report at the eleventh hour.",
+      "syn": "last minute",
+      "ant": "well in advance",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Face the music",
+      "hi": "किये का फल भुगतना (परिणाम का सामना करना) 23 (7)",
+      "meaning": "To accept consequences",
+      "sentence": "He had to face the music after breaking the office rules.",
+      "syn": "accept punishment",
+      "ant": "evade responsibility",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Fair and square",
+      "hi": "ईमानदार और साफ़ 6 (5)",
+      "meaning": "Completely honest and straightforward",
+      "sentence": "They won the match fair and square without any cheating.",
+      "syn": "honestly, justly",
+      "ant": "underhandedly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Feather one's nest",
+      "hi": "अपना घर भरना (पद का लाभ उठाकर बेईमानी से धनी बनना) 8 (1)",
+      "meaning": "To make money, often dishonestly, for oneself",
+      "sentence": "The corrupt politician used public funds to feather his own nest.",
+      "syn": "enrich oneself",
+      "ant": "act selflessly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Fight tooth and nail",
+      "hi": "जी-जान से लड़ना (पूरी ताक़त लगा देना) 9 (6)",
+      "meaning": "To fight with all one's strength and determination",
+      "sentence": "The soldiers fought tooth and nail to defend the border.",
+      "syn": "fight fiercely",
+      "ant": "surrender easily",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Flog (or beat) a dead horse",
+      "hi": "व्यर्थ प्रयास करना 16 (10)",
+      "meaning": "To waste effort on something that cannot succeed",
+      "sentence": "Trying to convince him is like flogging a dead horse.",
+      "syn": "waste energy",
+      "ant": "make productive effort",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "For good",
+      "hi": "हमेशा के लिए 5 (4)",
+      "meaning": "Permanently or forever",
+      "sentence": "They have decided to leave the country for good.",
+      "syn": "permanently, forever",
+      "ant": "temporarily",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Forty winks",
+      "hi": "झपकी लेना (थोड़ी देर की नींद) 8 (1)",
+      "meaning": "A short sleep or nap",
+      "sentence": "I usually take forty winks after lunch to feel refreshed.",
+      "syn": "catnap, snooze",
+      "ant": "deep sleep",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Full of beans",
+      "hi": "जोश और ऊर्जा से भरपूर 10 (1)",
+      "meaning": "Very energetic and lively",
+      "sentence": "The children were full of beans after eating their breakfast.",
+      "syn": "lively, energetic",
+      "ant": "lethargic",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Get a taste of one's own medicine",
+      "hi": "जैसे को तैसा (दूसरों के साथ किए व्यवहार का अनुभव करना) 5 (5)",
+      "meaning": "To experience the same treatment that one has given to others",
+      "sentence": "The bully finally got a taste of his own medicine when a stronger boy stood up to him.",
+      "syn": "tit for tat",
+      "ant": "be spared",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Get one's act together",
+      "hi": "खुद को व्यवस्थित करना (अपने काम सुधारना) 6 (4)",
+      "meaning": "To organize oneself and start behaving more effectively",
+      "sentence": "If you want to pass this exam, you need to get your act together.",
+      "syn": "organize oneself",
+      "ant": "remain chaotic",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Get out of hand",
+      "hi": "हाथ से निकलना (नियंत्रण से बाहर होना) 11 (3)",
+      "meaning": "To become uncontrollable or difficult to manage",
+      "sentence": "The protest got out of hand and police had to intervene.",
+      "syn": "become uncontrollable",
+      "ant": "stay under control",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Gift of the gab",
+      "hi": "वाक्पटुता (बोलने की कला में माहिर होना) 22 (4)",
+      "meaning": "Ability to speak persuasively and eloquently",
+      "sentence": "A good politician must possess the gift of the gab.",
+      "syn": "eloquence",
+      "ant": "inarticulateness",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Give someone the cold shoulder",
+      "hi": "नज़रअंदाज़ करना 11 (8)",
+      "meaning": "To deliberately ignore or be unfriendly to someone",
+      "sentence": "She gave me the cold shoulder at the party yesterday.",
+      "syn": "snub, ignore",
+      "ant": "welcome warmly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Go (or run) around in circles",
+      "hi": "व्यर्थ भाग-दौड़ करना (समय बर्बाद करना) 10 (2)",
+      "meaning": "To waste time without making progress",
+      "sentence": "Without a proper strategy, we are just going around in circles.",
+      "syn": "spin one's wheels",
+      "ant": "make headway",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Go the extra mile",
+      "hi": "आवश्यकता से अधिक प्रयास करना 8 (9)",
+      "meaning": "To make more effort than expected",
+      "sentence": "Teachers who go the extra mile inspire their students.",
+      "syn": "exceed expectations",
+      "ant": "do the bare minimum",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Go up in smoke",
+      "hi": "धुआँ हो जाना (बर्बाद हो जाना) 8 (9)",
+      "meaning": "To be destroyed or ruined completely; to fail",
+      "sentence": "All his plans to start a business went up in smoke.",
+      "syn": "come to nothing",
+      "ant": "materialize",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Grease someone's palm",
+      "hi": "हथेली गरम करना (रिश्वत देना) 12 (2)",
+      "meaning": "To bribe someone",
+      "sentence": "He had to grease the clerk's palm to get his file cleared.",
+      "syn": "bribe",
+      "ant": "act honestly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Hand in (or and) glove",
+      "hi": "मिलीभगत (घनिष्ठ संबंध) 9 (4)",
+      "meaning": "Working closely together, often for dishonest purposes",
+      "sentence": "The smugglers were working hand in glove with local officials.",
+      "syn": "in collusion",
+      "ant": "in opposition",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Have an axe to grind",
+      "hi": "अपना उल्लू सीधा करना (स्वार्थ सिद्ध करना) 12 (12)",
+      "meaning": "Have a hidden selfish motive",
+      "sentence": "He is only being nice to you because he has an axe to grind.",
+      "syn": "ulterior motive",
+      "ant": "selflessness",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Have one's back to the wall (or against the wall)",
+      "hi": "मुश्किल में फँसना 4 (5)",
+      "meaning": "Be in a difficult situation with limited options",
+      "sentence": "With his back to the wall, he had no choice but to fight.",
+      "syn": "cornered",
+      "ant": "in control",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Hit below the belt",
+      "hi": "अनुचित प्रहार करना (नियमों के विरुद्ध) 7 (7)",
+      "meaning": "To attack unfairly or dishonestly",
+      "sentence": "Bringing up his family issues during a debate was hitting below the belt.",
+      "syn": "fight unfairly",
+      "ant": "play fair",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Hit the nail on the head",
+      "hi": "सटीक जवाब देना, बिल्कुल सही होना 18 (29)",
+      "meaning": "To say or do something exactly right",
+      "sentence": "You hit the nail on the head with that analysis.",
+      "syn": "be spot on",
+      "ant": "miss the mark",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Hit the sack (or hay)",
+      "hi": "बिस्तर पर जाना (सोने जाना) 17 (19)",
+      "meaning": "To go to bed; to sleep",
+      "sentence": "I'm exhausted, so I'm going to hit the sack early.",
+      "syn": "turn in, sleep",
+      "ant": "stay awake",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Hold one's horses",
+      "hi": "धैर्य रखना (रुको, जल्दबाज़ी मत करो) 12 (7)",
+      "meaning": "To wait and be patient; to slow down",
+      "sentence": "Hold your horses! Let's check the details before signing.",
+      "syn": "be patient, wait",
+      "ant": "rush, hasten",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Icing on the cake",
+      "hi": "सोने पे सुहागा (अतिरिक्त खुशी या लाभ) 5 (4)",
+      "meaning": "Something extra that makes a good thing even better",
+      "sentence": "Getting a bonus on top of a promotion was the icing on the cake.",
+      "syn": "added bonus",
+      "ant": "fly in the ointment",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In a nutshell",
+      "hi": "निचोड़ बताना (संक्षेप में) 13 (3)",
+      "meaning": "In a very few words; briefly",
+      "sentence": "To put it in a nutshell, the project was a complete success.",
+      "syn": "briefly, concisely",
+      "ant": "in detail",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In black and white",
+      "hi": "लिखित रूप में (काले-सफ़ेद में) 10 (1)",
+      "meaning": "In writing; in a form that provides clear proof",
+      "sentence": "I want the agreement in black and white before I sign anything.",
+      "syn": "in writing",
+      "ant": "verbally",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In high (or good) spirits",
+      "hi": "उत्साह से भरा (खुशनुमा मिज़ाज में) 7 (4)",
+      "meaning": "Very cheerful and happy",
+      "sentence": "Despite the cold weather, the trekkers were in high spirits.",
+      "syn": "cheerful, upbeat",
+      "ant": "dejected",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In hot water",
+      "hi": "मुसीबत में फँसना (ग़लती की वजह से परेशानी में) 13 (10)",
+      "meaning": "In a situation where you are likely to be punished or criticized",
+      "sentence": "He landed in hot water for leaking the confidential file.",
+      "syn": "in trouble",
+      "ant": "safe and sound",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In seventh heaven",
+      "hi": "सातवें आसमान पर (बेहद खुश) 5 (4)",
+      "meaning": "Extremely happy; in a state of great joy",
+      "sentence": "She was in seventh heaven when she received her appointment letter.",
+      "syn": "ecstatic, elated",
+      "ant": "miserable",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In the nick of time",
+      "hi": "ठीक समय पर (बिल्कुल आख़िरी मौके पर) 7 (5)",
+      "meaning": "At the last possible moment; just in time",
+      "sentence": "The ambulance arrived in the nick of time to save his life.",
+      "syn": "just in time",
+      "ant": "too late",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "In the same boat",
+      "hi": "एक ही नाव में सवार होना (समान मुसीबत में होना) 12 (7)",
+      "meaning": "In the same difficult or unpleasant situation as someone else",
+      "sentence": "We all lost our jobs, so we are in the same boat.",
+      "syn": "in the same predicament",
+      "ant": "in different circumstances",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Ins and outs",
+      "hi": "पूरा विवरण (भीतर की सारी बातें) 8 (4)",
+      "meaning": "All the details and complications of something",
+      "sentence": "She knows all the ins and outs of the banking system.",
+      "syn": "intricacies, details",
+      "ant": "superficial overview",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "It's all Greek to me (or Latin and Greek)",
+      "hi": "सर के ऊपर से जाना (समझ से बिल्कुल परे) 8 (6)",
+      "meaning": "Something that is completely incomprehensible",
+      "sentence": "I tried reading that quantum physics paper, but it's all Greek to me.",
+      "syn": "incomprehensible",
+      "ant": "crystal clear",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Jump on the bandwagon",
+      "hi": "बहती गंगा में हाथ धोना (लोकप्रिय चलन का हिस्सा बनना) 9 (7)",
+      "meaning": "To join an activity, trend, or opinion that has become popular",
+      "sentence": "Many companies jumped on the bandwagon of AI technology.",
+      "syn": "follow the trend",
+      "ant": "go against the tide",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Jump the gun",
+      "hi": "जल्दबाज़ी करना (वक़्त से पहले क़दम उठाना) 7 (12)",
+      "meaning": "To start something before the right time; to act prematurely",
+      "sentence": "Don't jump the gun before the official announcement is made.",
+      "syn": "act prematurely",
+      "ant": "wait for the right moment",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Keep an eye on",
+      "hi": "नज़र रखना (निगरानी करना) 6 (4)",
+      "meaning": "To watch or monitor someone or something carefully",
+      "sentence": "Could you please keep an eye on my bag while I buy a ticket?",
+      "syn": "watch over, monitor",
+      "ant": "neglect",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Keep at arm's length",
+      "hi": "दूर से सलाम करना (दूरी बनाए रखना) 11 (2)",
+      "meaning": "To avoid becoming too friendly or close with someone",
+      "sentence": "It is wise to keep toxic people at arm's length.",
+      "syn": "keep at a distance",
+      "ant": "embrace closely",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Keep the wolf from the door",
+      "hi": "ग़रीबी या भुखमरी से बचना (किसी तरह गुज़ारा करना) 10",
+      "meaning": "To have just enough money to buy food and other essentials; to avoid poverty",
+      "sentence": "He works two jobs just to keep the wolf from the door.",
+      "syn": "subsist, survive",
+      "ant": "live in luxury",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Kick the bucket",
+      "hi": "दम तोड़ना (मर जाना) 7 (7)",
+      "meaning": "To die",
+      "sentence": "The old man kicked the bucket peacefully in his sleep.",
+      "syn": "pass away, perish",
+      "ant": "be born",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Kill two birds with one stone",
+      "hi": "एक तीर से दो शिकार (एक ही प्रयास में दो लक्ष्य हासिल करना) 9 (2)",
+      "meaning": "To accomplish two goals with one effort or action",
+      "sentence": "By cycling to work, I kill two birds with one stone: I save money and exercise.",
+      "syn": "achieve dual goals",
+      "ant": "waste effort",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Last straw",
+      "hi": "सब्र का आख़िरी प्याला (बर्दाश्त की सीमा) 9 (5)",
+      "meaning": "The last in a series of problems that finally causes a reaction",
+      "sentence": "Being late again was the last straw, and the boss fired him.",
+      "syn": "breaking point",
+      "ant": "initial tolerance",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Learn (or know) the ropes",
+      "hi": "काम के तौर-तरीक़े सीखना (अनुभव प्राप्त करना) 6 (4)",
+      "meaning": "To learn how a particular job or activity is done",
+      "sentence": "It takes a few weeks for a new intern to learn the ropes.",
+      "syn": "master the basics",
+      "ant": "be clueless",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Leave no stone unturned",
+      "hi": "आकाश-पाताल एक करना (कोई कसर न छोड़ना) 15 (7)",
+      "meaning": "To do everything possible to find something or achieve something",
+      "sentence": "The police left no stone unturned to catch the culprit.",
+      "syn": "try every possible means",
+      "ant": "neglect",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Leave someone in the lurch",
+      "hi": "मँझधार में छोड़ देना (मुसीबत में अकेला छोड़ना) 11 (5)",
+      "meaning": "To leave someone alone when they need help; to abandon someone in a difficult situation",
+      "sentence": "A true partner never leaves you in the lurch.",
+      "syn": "abandon, desert",
+      "ant": "stand by, support",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Let the cat out of the bag",
+      "hi": "ग़लती से राज़ उजागर करना (भेद खोल देना) 14 (22)",
+      "meaning": "To reveal a secret by mistake",
+      "sentence": "She let the cat out of the bag about their engagement.",
+      "syn": "divulge, blurt out",
+      "ant": "conceal",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Make up one's mind",
+      "hi": "फ़ैसला करना (दृढ़ निश्चय करना) 7 (2)",
+      "meaning": "To decide; to come to a firm decision",
+      "sentence": "Have you made up your mind about which college to join?",
+      "syn": "decide, resolve",
+      "ant": "hesitate, waver",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Man of letters",
+      "hi": "विद्वान व्यक्ति (साहित्यकार) 6 (5)",
+      "meaning": "A person who is very knowledgeable about literature; a writer",
+      "sentence": "Rabindranath Tagore was a renowned man of letters.",
+      "syn": "scholar, literateur",
+      "ant": "illiterate",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Man of straw",
+      "hi": "कमज़ोर व्यक्ति (कठपुतली) 7 (4)",
+      "meaning": "A person who has no real power or importance",
+      "sentence": "The CEO is just a man of straw; the board makes all the decisions.",
+      "syn": "puppet, weakling",
+      "ant": "man of substance",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Miss the boat (or bus)",
+      "hi": "मौका हाथ से निकल जाना (अवसर खो देना) 13 (7)",
+      "meaning": "To fail to take advantage of an opportunity",
+      "sentence": "You missed the boat by not applying before the deadline.",
+      "syn": "lose an opportunity",
+      "ant": "seize the chance",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Move heaven and earth",
+      "hi": "आकाश-पाताल एक कर देना (हर संभव प्रयास करना) 5 (4)",
+      "meaning": "To try extremely hard to do something; to do everything possible",
+      "sentence": "A mother will move heaven and earth to protect her child.",
+      "syn": "try one's utmost",
+      "ant": "make no effort",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Nip in the bud",
+      "hi": "शुरुआत में ही रोक देना (कली में ही तोड़ देना) 9 (6)",
+      "meaning": "To stop something bad before it has a chance to develop",
+      "sentence": "Bad habits should be nipped in the bud.",
+      "syn": "suppress early",
+      "ant": "let escalate",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "On cloud nine",
+      "hi": "ख़ुशी से फूले न समाना (बेहद खुश) 16 (14)",
+      "meaning": "Extremely happy; in a state of bliss",
+      "sentence": "She was on cloud nine after clearing the final merit list.",
+      "syn": "ecstatic, overjoyed",
+      "ant": "down in the dumps",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "On tenterhooks",
+      "hi": "बेचैनी से इंतज़ार में (चिंता में होना) 8 (2)",
+      "meaning": "Very anxious or excited while waiting for something to happen",
+      "sentence": "Students are on tenterhooks waiting for the SSC result.",
+      "syn": "anxious, suspenseful",
+      "ant": "calm, unconcerned",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "On the ball",
+      "hi": "मुस्तैद रहना (चौकन्ना होना) 7 (2)",
+      "meaning": "Very alert and quick to understand and react to things",
+      "sentence": "Our new manager is really on the ball and catches every error.",
+      "syn": "alert, sharp",
+      "ant": "sluggish, oblivious",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "On thin ice",
+      "hi": "खतरे में होना (जोखिम भरी स्थिति में) 15 (3)",
+      "meaning": "In a risky or dangerous situation",
+      "sentence": "You are skating on thin ice by arguing with the principal.",
+      "syn": "in peril",
+      "ant": "on safe ground",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Once in a blue moon",
+      "hi": "ईद का चाँद होना (कभी-कभार) 21 (18)",
+      "meaning": "Very rarely; almost never",
+      "sentence": "He visits his hometown once in a blue moon.",
+      "syn": "seldom, infrequently",
+      "ant": "frequently",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Out of the blue",
+      "hi": "अचानक / बिना किसी पूर्व सूचना के (अप्रत्याशित रूप से) 10 (2)",
+      "meaning": "Completely unexpectedly; with no prior warning",
+      "sentence": "An old school friend called me out of the blue yesterday.",
+      "syn": "unexpectedly",
+      "ant": "predictably",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Play devil's advocate",
+      "hi": "विपरीत पक्ष रखना (बहस के लिए उल्टा तर्क देना) 9 (8)",
+      "meaning": "To argue against something even if you agree with it, to test the strength of the argument",
+      "sentence": "I agree with your plan, but let me play devil's advocate for a moment.",
+      "syn": "argue the counter-side",
+      "ant": "agree blindly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Play it by ear",
+      "hi": "परिस्थिति के अनुसार काम करना (बिना तैयारी के) 5 (6)",
+      "meaning": "To decide what to do as a situation develops rather than planning in advance",
+      "sentence": "We haven't booked any hotels; we'll just play it by ear.",
+      "syn": "improvise",
+      "ant": "plan meticulously",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Play second fiddle",
+      "hi": "किसी के नीचे काम करना (दूसरी भूमिका में होना) 3 (6)",
+      "meaning": "To be less important or in a weaker position than someone else",
+      "sentence": "He refused to play second fiddle to his younger colleague.",
+      "syn": "be subordinate",
+      "ant": "take the lead",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Pour (or throw) cold water on",
+      "hi": "उम्मीदों पर पानी फेर देना (हतोत्साहित करना) 8 (2)",
+      "meaning": "To discourage or criticize an idea or plan",
+      "sentence": "My father poured cold water on my plan to buy a sports bike.",
+      "syn": "discourage, dampen",
+      "ant": "encourage",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Pull oneself together",
+      "hi": "खुद को संभालना (भावुक स्थिति से उबरना) 10 (4)",
+      "meaning": "To become calm and behave normally after being upset",
+      "sentence": "Stop crying and pull yourself together before the interview.",
+      "syn": "regain composure",
+      "ant": "break down",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Pull someone's leg",
+      "hi": "टाँग खींचना (मज़ाक करना) 14 (2)",
+      "meaning": "To joke with someone by saying something untrue",
+      "sentence": "Relax, I wasn't serious; I was just pulling your leg.",
+      "syn": "tease, banter",
+      "ant": "be serious",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Put one's foot down",
+      "hi": "सख़्ती से मना करना (दृढ़ता से विरोध करना) 6 (3)",
+      "meaning": "To firmly insist on something or refuse to allow something",
+      "sentence": "When the kids demanded more video games, their father put his foot down.",
+      "syn": "stand firm",
+      "ant": "give in, yield",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Rain cats and dogs",
+      "hi": "मूसलाधार बारिश (जमकर पानी बरसना) 13 (6)",
+      "meaning": "To rain very heavily",
+      "sentence": "It has been raining cats and dogs since morning.",
+      "syn": "pour heavily",
+      "ant": "drizzle",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Read between the lines",
+      "hi": "छिपा हुआ अर्थ समझना (इशारों को समझना) 16 (7)",
+      "meaning": "To understand the real or hidden meaning behind what is said",
+      "sentence": "If you read between the lines, you will realize she is unhappy.",
+      "syn": "infer, deduce",
+      "ant": "take literally",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Red herring",
+      "hi": "भ्रामक संकेत (असली मुद्दे से ध्यान भटकाने वाली बात) 6 (4)",
+      "meaning": "Something that draws attention away from the main issue",
+      "sentence": "That clue in the murder mystery turned out to be a red herring.",
+      "syn": "distraction, decoy",
+      "ant": "crucial clue",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Red letter day",
+      "hi": "महत्वपूर्ण दिन (यादगार दिन) 14 (4)",
+      "meaning": "A day that is very important or special",
+      "sentence": "August 15 is a red letter day in Indian history.",
+      "syn": "memorable day",
+      "ant": "ordinary day",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Run out of steam",
+      "hi": "जोश ठंडा पड़ना (ऊर्जा ख़त्म होना) 4 (6)",
+      "meaning": "To lose energy, enthusiasm, or motivation",
+      "sentence": "The campaign started strongly but soon ran out of steam.",
+      "syn": "lose momentum",
+      "ant": "gain energy",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "See eye to eye",
+      "hi": "पूरी तरह सहमत होना (एक राय होना) 13 (10)",
+      "meaning": "To agree completely with someone about something",
+      "sentence": "My brother and I rarely see eye to eye on politics.",
+      "syn": "concur, agree",
+      "ant": "disagree",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Sell like hotcakes",
+      "hi": "हाथों-हाथ बिकना (तेज़ी से बिकना) 7 (6)",
+      "meaning": "To sell very quickly and in large quantities",
+      "sentence": "Tickets for the final match sold like hotcakes.",
+      "syn": "sell rapidly",
+      "ant": "gather dust",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Shot in the dark",
+      "hi": "अंधेरे में तीर चलाना (अंदाज़ा लगाना) 4 (6)",
+      "meaning": "A wild guess; an attempt that is unlikely to succeed",
+      "sentence": "I didn't know the answer, so I just took a shot in the dark.",
+      "syn": "wild guess",
+      "ant": "calculated move",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Sit on the fence",
+      "hi": "तटस्थ रहना (किसी का पक्ष न लेना) 20 (10)",
+      "meaning": "To avoid taking sides or making a decision",
+      "sentence": "You cannot sit on the fence forever; you must choose a side.",
+      "syn": "remain neutral",
+      "ant": "take a stand",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Slap on the wrist",
+      "hi": "बहुत हल्की सज़ा (नाममात्र का दंड) 6 (3)",
+      "meaning": "A gentle punishment that is not severe",
+      "sentence": "The offender got off with just a slap on the wrist.",
+      "syn": "mild warning",
+      "ant": "harsh punishment",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Smell a rat",
+      "hi": "दाल में कुछ काला होना (शक होना) 15 (9)",
+      "meaning": "To suspect that something is wrong or dishonest",
+      "sentence": "When he started making excuses, I immediately smelled a rat.",
+      "syn": "suspect foul play",
+      "ant": "trust completely",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Snake in the grass",
+      "hi": "आस्तीन का साँप (छिपा हुआ दुश्मन) 13 (5)",
+      "meaning": "A treacherous person who pretends to be a friend",
+      "sentence": "Be careful of him; he is a snake in the grass.",
+      "syn": "traitor, backstabber",
+      "ant": "loyal friend",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Spick and span",
+      "hi": "एकदम चकाचक (साफ़-सुथरा) 10 (1)",
+      "meaning": "Very clean and neat",
+      "sentence": "She keeps her study room spick and span.",
+      "syn": "spotless, tidy",
+      "ant": "filthy, messy",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Spill the beans",
+      "hi": "राज़ उगल देना (भेद खोलना) 27 (20)",
+      "meaning": "To tell a secret, often by accident",
+      "sentence": "Who spilled the beans about the surprise party?",
+      "syn": "reveal, disclose",
+      "ant": "keep secret",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Steal someone's thunder",
+      "hi": "दूसरे का श्रेय छीनना (किसी की तारीफ़ लूटना) 6 (6)",
+      "meaning": "To take someone else's attention or credit",
+      "sentence": "She stole my thunder by announcing her promotion at my birthday party.",
+      "syn": "upstage, eclipse",
+      "ant": "give credit",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Storm in a teacup",
+      "hi": "बात का बतंगड़ (छोटी बात पर हंगामा) 15 (6)",
+      "meaning": "A lot of unnecessary anger about something small",
+      "sentence": "Their argument was just a storm in a teacup.",
+      "syn": "fuss over nothing",
+      "ant": "major crisis",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Straight from the horse's mouth",
+      "hi": "पहले हाथ की जानकारी (सीधे संबंधित व्यक्ति से सुनी बात) 9 (1)",
+      "meaning": "Heard from the person directly involved",
+      "sentence": "I know the news is true because I heard it straight from the horse's mouth.",
+      "syn": "from a reliable source",
+      "ant": "hearsay, rumor",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Strain every nerve",
+      "hi": "एड़ी-चोटी का ज़ोर लगाना (जी-तोड़ मेहनत) 6 (6)",
+      "meaning": "To try as hard as possible",
+      "sentence": "The team strained every nerve to win the championship.",
+      "syn": "exert utmost effort",
+      "ant": "slack off",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Take the bull by the horns",
+      "hi": "मुसीबत का डटकर सामना करना (साहस से निपटना) 10 (10)",
+      "meaning": "To face a difficult situation directly and with courage",
+      "sentence": "She decided to take the bull by the horns and confront her boss.",
+      "syn": "confront boldly",
+      "ant": "shy away",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Take to one's heels",
+      "hi": "रफ़ूचक्कर होना (भाग खड़ा होना) 8 (4)",
+      "meaning": "To flee; to run away in fear",
+      "sentence": "The burglars took to their heels when they heard the police siren.",
+      "syn": "flee, bolt",
+      "ant": "stand one's ground",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Take with a pinch (or grain) of salt",
+      "hi": "आँख मूँदकर विश्वास न करना (संदेह के साथ मानना) 16 (10)",
+      "meaning": "To be skeptical about something; to not fully believe it",
+      "sentence": "Take everything he says with a pinch of salt.",
+      "syn": "be skeptical",
+      "ant": "believe blindly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "The ball is in your court",
+      "hi": "अब गेंद तुम्हारे पाले में है (अब फ़ैसला आपका है) 8 (8)",
+      "meaning": "It is now your turn to act or make a decision",
+      "sentence": "I have made my offer; now the ball is in your court.",
+      "syn": "your turn to decide",
+      "ant": "out of your hands",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "The lion's share",
+      "hi": "शेर का हिस्सा (सबसे बड़ा हिस्सा) 9 (7)",
+      "meaning": "The largest or best portion of something",
+      "sentence": "The eldest son got the lion's share of the property.",
+      "syn": "major portion",
+      "ant": "tiny fraction",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Through thick and thin",
+      "hi": "सुख-दुख में (हर हाल में साथ) 17 (6)",
+      "meaning": "In all circumstances, both good and bad",
+      "sentence": "True friends stand by you through thick and thin.",
+      "syn": "in good and bad times",
+      "ant": "fair-weather",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Throw caution to the wind",
+      "hi": "जोखिम उठाना (लापरवाही से काम करना) 11 (7)",
+      "meaning": "To take a risk without worrying about the consequences",
+      "sentence": "He threw caution to the wind and invested all his savings.",
+      "syn": "act recklessly",
+      "ant": "play it safe",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Throw in the towel OR Throw up the sponge",
+      "hi": "हार मान लेना (हथियार डाल देना) 11 (12)",
+      "meaning": "To accept that you have been beaten",
+      "sentence": "Despite facing many failures, he refused to throw in the towel.",
+      "syn": "surrender, give up",
+      "ant": "persevere",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Turn a blind eye",
+      "hi": "अनदेखा करना (जानबूझकर नज़रअंदाज़ करना) 7 (8)",
+      "meaning": "To pretend not to notice something",
+      "sentence": "The manager turned a blind eye to the employee's mistakes.",
+      "syn": "overlook, ignore",
+      "ant": "scrutinize",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Turn a deaf ear",
+      "hi": "अनसुना करना (ध्यान न देना) 14 (6)",
+      "meaning": "To deliberately ignore what someone is saying",
+      "sentence": "The authorities turned a deaf ear to the villagers' complaints.",
+      "syn": "ignore, disregard",
+      "ant": "pay heed",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Turn over a new leaf",
+      "hi": "नई शुरुआत करना (सुधर जाना) 8 (8)",
+      "meaning": "To start behaving in a better way",
+      "sentence": "After being released from prison, he promised to turn over a new leaf.",
+      "syn": "reform, start fresh",
+      "ant": "relapse into bad habits",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Under a cloud",
+      "hi": "संदेह के घेरे में (बदनामी की स्थिति में) 10 (4)",
+      "meaning": "In a state of suspicion or disfavour",
+      "sentence": "The minister resigned while under a cloud of corruption charges.",
+      "syn": "under suspicion",
+      "ant": "above suspicion",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Under the weather",
+      "hi": "तबीयत ठीक न होना (थोड़ा बीमार) 24 (18)",
+      "meaning": "Not feeling well; slightly ill",
+      "sentence": "I am feeling a bit under the weather today.",
+      "syn": "unwell, indisposed",
+      "ant": "fit and healthy",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Up in arms",
+      "hi": "विरोध में उठ खड़ा होना (नाराज़गी में) 7 (7)",
+      "meaning": "Angry and ready to fight or argue",
+      "sentence": "The farmers are up in arms against the new tax policy.",
+      "syn": "protesting furiously",
+      "ant": "pacified",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Wear one's heart on one's sleeve",
+      "hi": "खुले दिल से भाव दिखाना (भावनाएँ न छिपाना) 8 (4)",
+      "meaning": "To make your feelings obvious to everyone",
+      "sentence": "He wears his heart on his sleeve, so you always know if he's upset.",
+      "syn": "be openly emotional",
+      "ant": "hide one's feelings",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "When pigs fly",
+      "hi": "जब सूरज पश्चिम से उगेगा (असंभव बात) 5 (4)",
+      "meaning": "Something that will never happen",
+      "sentence": "He will clean his room when pigs fly.",
+      "syn": "never",
+      "ant": "certainly",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "White elephant",
+      "hi": "महँगी लेकिन बेकार चीज़ (खर्चीला बोझ) 11 (6)",
+      "meaning": "Something that costs a lot to keep but is useless",
+      "sentence": "That old palace has become a white elephant for the government.",
+      "syn": "costly burden",
+      "ant": "valuable asset",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Wild goose chase",
+      "hi": "भूसे में सुई ढूँढना (व्यर्थ की खोज) 18 (13)",
+      "meaning": "A search for something that is impossible to find",
+      "sentence": "Looking for him in this huge crowd is a wild goose chase.",
+      "syn": "futile search",
+      "ant": "fruitful pursuit",
+      "cats": [
+        "B1 Top-200"
+      ]
+    },
+    {
+      "en": "Wolf in sheep's clothing",
+      "hi": "भेड़ की खाल में भेड़िया (छिपा हुआ ख़तरनाक व्यक्ति) 5 (6)",
+      "meaning": "Someone who seems friendly but is actually dangerous",
+      "sentence": "Do not trust that sweet-talking fraud; he is a wolf in sheep's clothing.",
+      "syn": "hypocrite, deceiver",
+      "ant": "genuine person",
+      "cats": [
+        "B1 Top-200"
+      ]
     }
   ],
   "oldIdioms": []
