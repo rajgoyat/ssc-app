@@ -916,7 +916,7 @@
     "id": "mts6oig8a0k6w",
     "order": 160,
     "attemptStatus": "unattempted",
-    "testAllowed": false,
+    "testAllowed": true,
     "examName": ""
   },
   {

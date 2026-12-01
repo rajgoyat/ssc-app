@@ -361,6 +361,38 @@
         ],
         "status": "new"
       }
+    },
+    {
+      "kind": "vocab",
+      "deletedAt": "2026-12-01T03:47:43.225Z",
+      "item": {
+        "en": "Amplify",
+        "hi": "बढ़ाना",
+        "meaning": "Increase the volume of sound, especially using an amplifier.",
+        "sentence": "We need a microphone to amplify the speaker's voice.",
+        "syn": "Magnify, Boost, Increase",
+        "ant": "Reduce, Contract",
+        "cats": [
+          "C1"
+        ],
+        "status": "old"
+      }
+    },
+    {
+      "kind": "vocab",
+      "deletedAt": "2026-12-01T04:11:16.636Z",
+      "item": {
+        "en": "Constant",
+        "hi": "स्थिर",
+        "meaning": "Occurring continuously over a period of time",
+        "sentence": "The machine requires constant maintenance to run smoothly.",
+        "syn": "Steady",
+        "ant": "Varying, Fluctuating",
+        "cats": [
+          "C1"
+        ],
+        "status": "old"
+      }
     }
   ]
 }

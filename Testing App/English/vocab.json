@@ -8225,17 +8225,6 @@
       ]
     },
     {
-      "en": "Comply",
-      "hi": "आज्ञापालन करना",
-      "meaning": "Act in accordance with a wish or command",
-      "sentence": "Every citizen must comply with traffic regulations.",
-      "syn": "Obey",
-      "ant": "Oppose, Challenge, Deny, Disobey, Resist",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Compose",
       "hi": "रचना करना",
       "meaning": "Write or create (a work of art, especially music or poetry)",
@@ -8523,17 +8512,6 @@
       "sentence": "A single spark started the conflagration that destroyed the warehouse.",
       "syn": "Inferno",
       "ant": "Extinction"
-    },
-    {
-      "en": "Conflict",
-      "hi": "टकराव",
-      "meaning": "Serious disagreement or argument; prolonged armed struggle; clash or divergence of opposing principles",
-      "sentence": "Open communication helps resolve workplace conflict quickly.",
-      "syn": "Clash, Battle",
-      "ant": "Accord",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "Confluence",
@@ -9925,17 +9903,6 @@
       "ant": "smooth, soft, bare"
     },
     {
-      "en": "Cryptic",
-      "hi": "गुप्त",
-      "meaning": "Having a meaning that is mysterious or obscure",
-      "sentence": "He left a cryptic note on the desk before disappearing.",
-      "syn": "Mysterious",
-      "ant": "Definite",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Cryptograph",
       "hi": "कूटबद्ध और कूटानुवाद के लिये प्रयुक्त उपकरण",
       "meaning": "Instrument used for coding and decoding messages",
@@ -10001,17 +9968,6 @@
       "sentence": "Old desktop computers were bulky and cumbersome to move.",
       "syn": "Heavy",
       "ant": "Convenient",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "Cunning",
-      "hi": "चतुर",
-      "meaning": "Having or showing skill in achieving one's ends by deceit or evasion",
-      "sentence": "The cunning thief escaped before the guards noticed anything.",
-      "syn": "Shrewd, Slick, Dodgy",
-      "ant": "Simple",
       "cats": [
         "C1"
       ]
@@ -10495,17 +10451,6 @@
       ]
     },
     {
-      "en": "Deception",
-      "hi": "धोखा",
-      "meaning": "The action of deceiving someone",
-      "sentence": "He was convicted of obtaining money by deception.",
-      "syn": "Cunning, Fraud",
-      "ant": "Honesty",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Decimate",
       "hi": "बरबाद करना",
       "meaning": "To kill, destroy, or remove a large percentage or part of",
@@ -10808,17 +10753,6 @@
       "sentence": "The repeated failures dejected him completely.",
       "syn": "Dishearten",
       "ant": "Encourage"
-    },
-    {
-      "en": "Dejected",
-      "hi": "उदास",
-      "meaning": "Sad and depressed; dispirited",
-      "sentence": "He looked dejected after missing the bus by a few seconds.",
-      "syn": "Depressed",
-      "ant": "Cheerful, Elated",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "Delectation",
@@ -12737,17 +12671,6 @@
       "sentence": "The Ming dynasty ruled China for several centuries.",
       "syn": "lineage, empire, regime",
       "ant": "N/A"
-    },
-    {
-      "en": "eager",
-      "hi": "उत्सुक",
-      "meaning": "Wanting to do or have something very much.",
-      "sentence": "The students were eager to start the science workshop.",
-      "syn": "keen",
-      "ant": "indifferent",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "ebb",
@@ -20051,17 +19974,6 @@
       ]
     },
     {
-      "en": "laid-back",
-      "hi": "आरामतलब",
-      "meaning": "Relaxed and easy-going",
-      "sentence": "She has a very laid-back approach to life and rarely stresses.",
-      "syn": "easy going",
-      "ant": "ambitious",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Lament",
       "hi": "विलाप करना / शोक मनाना",
       "meaning": "A passionate expression of grief or sorrow; to mourn",
@@ -22990,17 +22902,6 @@
       "ant": "Central"
     },
     {
-      "en": "Perish",
-      "hi": "मरना",
-      "meaning": "Suffer death, typically in a violent, sudden, or untimely way.",
-      "sentence": "Hundreds of animals perish every year during severe droughts.",
-      "syn": "die",
-      "ant": "thrive",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Permeate",
       "hi": "व्याप्त होना",
       "meaning": "To spread throughout something",
@@ -25497,17 +25398,6 @@
       "sentence": "The firm had to retrench many workers.",
       "syn": "Cut back",
       "ant": "Expand"
-    },
-    {
-      "en": "retrieve",
-      "hi": "वापस पाना",
-      "meaning": "Get or bring something back; regain possession of.",
-      "sentence": "The dog ran across the field to retrieve the thrown ball.",
-      "syn": "recover",
-      "ant": "damage",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "reveal",
@@ -28676,6 +28566,17 @@
       ]
     },
     {
+      "en": "Comply",
+      "hi": "आज्ञापालन करना",
+      "meaning": "Act in accordance with a wish or command",
+      "sentence": "Every citizen must comply with traffic regulations.",
+      "syn": "Obey",
+      "ant": "Oppose, Challenge, Deny, Disobey, Resist",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Comprehensive",
       "hi": "विस्तृत",
       "meaning": "Including all or nearly all elements or aspects of something",
@@ -28716,6 +28617,17 @@
       "sentence": "Leaders around the world were quick to condemn the attack.",
       "syn": "Criticize, Punish, Denounce, Censure, Blame",
       "ant": "Praise, Approve",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Conflict",
+      "hi": "टकराव",
+      "meaning": "Serious disagreement or argument; prolonged armed struggle; clash or divergence of opposing principles",
+      "sentence": "Open communication helps resolve workplace conflict quickly.",
+      "syn": "Clash, Battle",
+      "ant": "Accord",
       "cats": [
         "C1"
       ]
@@ -28814,12 +28726,34 @@
       ]
     },
     {
+      "en": "Cryptic",
+      "hi": "गुप्त",
+      "meaning": "Having a meaning that is mysterious or obscure",
+      "sentence": "He left a cryptic note on the desk before disappearing.",
+      "syn": "Mysterious",
+      "ant": "Definite",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Culpable",
       "hi": "दोषी",
       "meaning": "Deserving blame",
       "sentence": "The company was held culpable for violating safety standards.",
       "syn": "Guilty, Accountable",
       "ant": "Innocent, Blameless",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Cunning",
+      "hi": "चतुर",
+      "meaning": "Having or showing skill in achieving one's ends by deceit or evasion",
+      "sentence": "The cunning thief escaped before the guards noticed anything.",
+      "syn": "Shrewd, Slick, Dodgy",
+      "ant": "Simple",
       "cats": [
         "C1"
       ]
@@ -28842,6 +28776,28 @@
       "sentence": "Wipe the table with a clean, damp cloth.",
       "syn": "Wet",
       "ant": "Drought, Arid",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Deception",
+      "hi": "धोखा",
+      "meaning": "The action of deceiving someone",
+      "sentence": "He was convicted of obtaining money by deception.",
+      "syn": "Cunning, Fraud",
+      "ant": "Honesty",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Dejected",
+      "hi": "उदास",
+      "meaning": "Sad and depressed; dispirited",
+      "sentence": "He looked dejected after missing the bus by a few seconds.",
+      "syn": "Depressed",
+      "ant": "Cheerful, Elated",
       "cats": [
         "C1"
       ]
@@ -29032,6 +28988,17 @@
       "sentence": "Many plants remain dormant during the coldest winter months.",
       "syn": "inactive",
       "ant": "active",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "eager",
+      "hi": "उत्सुक",
+      "meaning": "Wanting to do or have something very much.",
+      "sentence": "The students were eager to start the science workshop.",
+      "syn": "keen",
+      "ant": "indifferent",
       "cats": [
         "C1"
       ]
@@ -29334,6 +29301,17 @@
       "ant": "Stationary"
     },
     {
+      "en": "laid-back",
+      "hi": "आरामतलब",
+      "meaning": "Relaxed and easy-going",
+      "sentence": "She has a very laid-back approach to life and rarely stresses.",
+      "syn": "easy going",
+      "ant": "ambitious",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "logical",
       "hi": "तार्किक",
       "meaning": "Of or according to the rules of logic or formal argument",
@@ -29385,6 +29363,28 @@
       "sentence": "Customers complained about the outrageous prices at the airport.",
       "syn": "shocking",
       "ant": "jolly, pleasing",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Perish",
+      "hi": "मरना",
+      "meaning": "Suffer death, typically in a violent, sudden, or untimely way.",
+      "sentence": "Hundreds of animals perish every year during severe droughts.",
+      "syn": "die",
+      "ant": "thrive",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "retrieve",
+      "hi": "वापस पाना",
+      "meaning": "Get or bring something back; regain possession of.",
+      "sentence": "The dog ran across the field to retrieve the thrown ball.",
+      "syn": "recover",
+      "ant": "damage",
       "cats": [
         "C1"
       ]

@@ -3176,7 +3176,7 @@
     "id": "mts6oig8a0k6w",
     "order": 160,
     "attemptStatus": "unattempted",
-    "testAllowed": false,
+    "testAllowed": true,
     "examName": ""
   },
   {
@@ -3840,26 +3840,6 @@
     "examName": ""
   },
   {
-    "category": "Ratio and Proportion",
-    "questionText": "In a company 2/3 of the workers are girls, 1/2 of the girls are married and 1/3 of the married girls live in hostel. If 3/4 of the boys are married and 2/3 of married boys live in hostel. Calculate the part of workers who don't live in hostel.    take total worker 12 and solve by tree methdo",
-    "questionImage": null,
-    "options": [
-      "14/18",
-      "18/18",
-      "17/18",
-      "13/18"
-    ],
-    "correctIndex": 3,
-    "solutionText": "",
-    "solutionImage": null,
-    "special": false,
-    "id": "mttvrthhdscq7r",
-    "order": 192,
-    "attemptStatus": "unattempted",
-    "testAllowed": true,
-    "examName": ""
-  },
-  {
     "category": "Percentage",
     "questionText": "In an election between two candidates, 86% of the registered voters cast their votes, and 20% of the votes cast were found to be invalid. The winning candidate secured 55% of the valid votes and won the election by a margin of 3,010 votes. How many voters were registered in total?",
     "questionImage": null,
@@ -4496,26 +4476,6 @@
     "special": false,
     "id": "mu0ymye3nksmp8",
     "order": 224,
-    "attemptStatus": "unattempted",
-    "testAllowed": true
-  },
-  {
-    "category": "Ratio and Proportion",
-    "examName": "",
-    "questionText": "What number must be subtracted from each term of ratio 49 : 81 so that the\nratio becomes 7 : 9?",
-    "questionImage": null,
-    "options": [
-      "-62",
-      "-63",
-      "-67",
-      "-70"
-    ],
-    "correctIndex": 1,
-    "solutionText": "https://youtu.be/5jtFJuxGWj4?si=PjNNla6h5BiJ7qPJ&t=1321",
-    "solutionImage": null,
-    "special": false,
-    "id": "mu0yutby0xwd22",
-    "order": 225,
     "attemptStatus": "unattempted",
     "testAllowed": true
   },
@@ -9837,7 +9797,7 @@
     "id": "mue9aonn973i51",
     "order": 491,
     "attemptStatus": "unattempted",
-    "testAllowed": true
+    "testAllowed": false
   },
   {
     "category": "Geometry",
@@ -16216,6 +16176,1506 @@
     "special": false,
     "id": "mutnfev5809iik",
     "order": 810,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q6. If (a + b - c):(b + c - a):(a + c - b) = 4:5:9, then find (a - b):(c - b):(c - a)?",
+    "questionImage": null,
+    "options": [
+      "4:5:1",
+      "1:4:5",
+      "9:14:13",
+      "5:1:4"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Let the three given expressions be 4k, 5k and 9k. Then a = 13k/2, b = 9k/2 and c = 14k/2, so (a-b):(c-b):(c-a) = 4:5:1, option (a). The printed answer key marks (c), but that conflicts with the stated question and its options.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqrxsiybz",
+    "order": 811,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q13. Find x. If a + b + c > 0, then a/(3a + 2b + 5c) = b/(2a + 3b + 2c) = c/(5a + 5b + 3c) = 3x.",
+    "questionImage": null,
+    "options": [
+      "1/30",
+      "1/40",
+      "1",
+      "1/15"
+    ],
+    "correctIndex": 0,
+    "solutionText": "The three denominators add to 10(a+b+c). Since the fractions are equal, their common value is (a+b+c)/[10(a+b+c)] = 1/10. Therefore 3x = 1/10 and x = 1/30.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsr0noqf",
+    "order": 812,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q16. Prithvi has pears and peaches in the ratio of 10:13. Celine has pears and peaches in the ratio of 7:9. Vikram has pears and peaches in the ratio of 5:7. Who has a greater ratio of pears to peaches?",
+    "questionImage": null,
+    "options": [
+      "Vikram",
+      "Prithvi",
+      "All have the same ratio",
+      "Celine"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Compare the ratios: 10/13, 7/9 and 5/7. Since 7/9 is the greatest, Celine has the greater ratio.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsbitu6i",
+    "order": 813,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q17. If Basket A has 9 apples and 12 bananas, Basket B has 10 apples and 15 bananas, and Basket C has 8 apples and 16 bananas, then the ratios of apples and bananas is:",
+    "questionImage": null,
+    "options": [
+      "Basket A < Basket B",
+      "Basket A > Basket B",
+      "Basket A = Basket C",
+      "Basket A < Basket C"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Basket A's apple-to-banana ratio is 9/12 = 3/4 = 75%; Basket B's is 10/15 = 2/3 = 66.67%; Basket C's is 8/16 = 1/2 = 50%. Therefore Basket A > Basket B.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsgi6mgf",
+    "order": 814,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q19. If (p - q):(q - r):(r - s) = 3:4:7, then what is the value of (p + s):r?",
+    "questionImage": null,
+    "options": [
+      "2:1",
+      "1:2",
+      "3:1",
+      "1:3"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Let the differences be 3k, 4k and 7k. Then p = r + 7k and s = r - 7k, so p + s = 2r. Thus (p+s):r = 2:1.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsyu0tks",
+    "order": 815,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q21. What is the correct descending order of the ratios 17:42, 19:21, 1:7, 11:13, 23:26?",
+    "questionImage": null,
+    "options": [
+      "23:26, 19:21, 11:13, 17:42, 1:7",
+      "19:21, 23:26, 11:13, 1:7, 17:42",
+      "19:21, 11:13, 23:26, 17:42, 1:7",
+      "19:21, 23:26, 11:13, 17:42, 1:7"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Compare the values: 19/21 ≈ 0.90, 23/26 ≈ 0.88, 11/13 ≈ 0.85, 17/42 ≈ 0.41 and 1/7 ≈ 0.14. This gives option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsuhsh5d",
+    "order": 816,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q23. If a:b = c:d, then which of the following ratios is equal to a:c?",
+    "questionImage": null,
+    "options": [
+      "a:d",
+      "b:c",
+      "a + d:b + c",
+      "a + b:c + d"
+    ],
+    "correctIndex": 3,
+    "solutionText": "From a/b = c/d, we have a:c = b:d. Also (a+b):(c+d) = b:d, so (a+b):(c+d) equals a:c. Option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqskbwynx",
+    "order": 817,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q24. Pinky is standing in a queue at a ticket counter. Suppose the ratio of the number of persons standing ahead of Pinky to the number standing behind her is 3:5. If the total number of persons in the queue is less than 300, what is the maximum possible number of persons standing ahead of Pinky?",
+    "questionImage": null,
+    "options": [
+      "111",
+      "112",
+      "117",
+      "108"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Let the ratio parts be 3x and 5x. Including Pinky, 8x + 1 < 300, so the greatest integer x is 37. Persons ahead = 3x = 111.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqs7j6it5",
+    "order": 818,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q29. If four distinct positive numbers, a, b, c and d, in the order given are in proportion, then which of the following options is not correct?",
+    "questionImage": null,
+    "options": [
+      "b:a::d:c",
+      "c:d::b:a",
+      "d:c::b:a",
+      "a:c::b:d"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Since a:b::c:d, the product of the first and fourth terms equals the product of the second and third: ad = bc. For option (b), c:d::b:a would require ca = db, which does not follow. Therefore option (b) is not correct.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsyu9gfk",
+    "order": 819,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q32. If A:B = 1/3:1/5, B:C = 1/7:1/8, and C:D = 1/10:1/21, then A:B:C:D is?",
+    "questionImage": null,
+    "options": [
+      "40:24:21:10",
+      "48:23:25:8",
+      "8:3:7:5",
+      "14:24:28:10"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Convert the pairwise ratios: A:B = 5:3, B:C = 8:7, and C:D = 21:10. Equalizing the shared terms gives A:B:C:D = 40:24:21:10.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsm3c3wn",
+    "order": 820,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q36. If (a + b):(b + c):(c + a) = 15:14:11, and a + b + c = 180, then what is the value of (3a + b - 4c)?",
+    "questionImage": null,
+    "options": [
+      "98",
+      "77",
+      "45",
+      "63"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Adding the three ratio parts gives 40 units, so one unit is 180/20 = 9 because each variable is counted twice. Solving gives a = 54, b = 81, c = 45; then 3a + b - 4c = 162 + 81 - 180 = 63.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsg3h89p",
+    "order": 821,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q37. If (4a + 7b):(4c - 7d) = (4a - 7b):(4c + 7d), then which one of the following is correct?",
+    "questionImage": null,
+    "options": [
+      "a/b = c/d",
+      "a/d = c/b",
+      "a/b = d/c",
+      "4a/7b = c/d"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Cross-multiplying and simplifying the given proportion gives 4a/7b = 4c/7d. Therefore a/b = c/d, option (a).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsle4lns",
+    "order": 822,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q45. If √5:√42::√7:x, then what is the value of x?",
+    "questionImage": null,
+    "options": [
+      "7/5*√42",
+      "6/5*√42",
+      "5/7*√30",
+      "7/5*√30"
+    ],
+    "correctIndex": 3,
+    "solutionText": "From √5/√42 = √7/x, x = (√42*√7)/√5 = 7/5*√30. Option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqs2fdiyu",
+    "order": 823,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q46. Find the third proportional of (3 + √2) and 2√7.",
+    "questionImage": null,
+    "options": [
+      "2(3 + √2)",
+      "12 - √8",
+      "4(3 - √2)",
+      "12 - √8"
+    ],
+    "correctIndex": 2,
+    "solutionText": "The third proportional is (2√7)^2/(3+√2) = 28/(3+√2). Rationalizing gives 4(3-√2), option (c). The scan prints options (b) and (d) identically.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsqz6yc2",
+    "order": 824,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q49. The mean proportional between (24 + √320) and (15 - √125) is?",
+    "questionImage": null,
+    "options": [
+      "5√10",
+      "16√5",
+      "12√5",
+      "4√10"
+    ],
+    "correctIndex": 3,
+    "solutionText": "The mean proportional is √[(24+8√5)(15-5√5)]. Simplifying the product gives 160, so the mean proportional is √160 = 4√10, option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsxw8901",
+    "order": 825,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q50. What is the ratio of the mean proportional between 24.2 and 7.2, and the third proportional of 2.8 and 4.2?",
+    "questionImage": null,
+    "options": [
+      "44:41",
+      "44:31",
+      "34:21",
+      "44:21"
+    ],
+    "correctIndex": 3,
+    "solutionText": "The mean proportional is √(24.2*7.2) = 13.2. The third proportional is 4.2^2/2.8 = 6.3. Their ratio is 13.2:6.3 = 44:21, option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsqi8rfy",
+    "order": 826,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q51. If x is subtracted from each of 24, 40, 33 and 57, the numbers so obtained are in proportion. The ratio of (5x + 12) to (4x + 15) is:",
+    "questionImage": null,
+    "options": [
+      "4:3",
+      "14:13",
+      "7:4",
+      "7:5"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Set (24-x)/(40-x) = (33-x)/(57-x). Cross-multiplication gives x = 6. Then (5x+12):(4x+15) = 42:39 = 14:13, option (b).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqskd8p5b",
+    "order": 827,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q54. If a is the tertiary ratio of 0.4 and 0.8, and b is the mean of 13.5 and 0.24, then find the value of a + b?",
+    "questionImage": null,
+    "options": [
+      "3.8",
+      "2.9",
+      "3.6",
+      "3.4"
+    ],
+    "correctIndex": 3,
+    "solutionText": "The third proportional a = 0.8^2/0.4 = 1.6. The mean proportional b = √(13.5*0.24) = √3.24 = 1.8. Thus a+b = 3.4, option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsrj0oiy",
+    "order": 828,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q55. The third proportional to x and x + 100 is 405. Find the value of x (where x > 100).",
+    "questionImage": null,
+    "options": [
+      "225",
+      "125",
+      "115",
+      "180"
+    ],
+    "correctIndex": 1,
+    "solutionText": "The third proportional condition is (x+100)^2/x = 405. Testing option (b), x = 125 gives 225^2/125 = 405, so x = 125.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqszods41",
+    "order": 829,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q58. Find the fourth proportional to (a + b)^2*(a^3 - b^3), (a^3 + b^3), (a^2 - b^2).",
+    "questionImage": null,
+    "options": [
+      "(a^2 - a*b + b^2)/(a + b)",
+      "(a^2 + a*b + b^2)/(a - b)",
+      "(a^2 - a*b + b^2)/(a^2 + a*b + b^2)",
+      "(a^2 + a*b + b^2)/(a^2 - b^2)"
+    ],
+    "correctIndex": 2,
+    "solutionText": "For fourth proportional d, d = (second*third)/first. Substitute the three expressions and factor a^3-b^3 = (a-b)(a^2+a*b+b^2) and a^3+b^3 = (a+b)(a^2-a*b+b^2). Cancelling common factors gives (a^2-a*b+b^2)/(a^2+a*b+b^2), option (c).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqslwm385",
+    "order": 830,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q59. Find the fourth proportional of 12^35, 3^12 and 4^12.",
+    "questionImage": null,
+    "options": [
+      "12^-23",
+      "3^24",
+      "12^-11",
+      "4^24"
+    ],
+    "correctIndex": 0,
+    "solutionText": "The fourth proportional is (3^12*4^12)/(12^35) = 12^12/12^35 = 12^-23, option (a).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqs380ioj",
+    "order": 831,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q60. Which of the following numbers should be subtracted from 25, 15, 49 and 27 so that the remaining numbers are in proportion?",
+    "questionImage": null,
+    "options": [
+      "4",
+      "5",
+      "7",
+      "3"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Let the number be x. Equating (25-x)/(15-x) and (49-x)/(27-x) gives x = 5. Option (b).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqs1bb86j",
+    "order": 832,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Q62. When x is added to each of the numbers 7, 11, 18 and 23, the numbers so obtained are in proportion. What is the mean proportional between (x - 1) and (2x - 10)?",
+    "questionImage": null,
+    "options": [
+      "68",
+      "78",
+      "98",
+      "48"
+    ],
+    "correctIndex": 3,
+    "solutionText": "From (7+x)/(11+x) = (18+x)/(23+x), cross-multiplication gives x = 37. The mean proportional is √[(x-1)(2x-10)] = √(36*64) = 48, option (d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2w8sqsg673gz",
+    "order": 833,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If (a + b - c) : (b + c - a) : (a + c - b) = 4 : 5 : 9, then find (a - b) : (c - b) : (c - a)?",
+    "questionImage": null,
+    "options": [
+      "4 : 5 : 1",
+      "1 : 4 : 5",
+      "9 : 14 : 13",
+      "5 : 1 : 4"
+    ],
+    "correctIndex": 2,
+    "solutionText": "Adding pairs of ratios gives 2b = 9, 2c = 14, 2a = 13, so a : b : c = 9 : 14 : 13.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgjd24ez",
+    "order": 832,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Find x. If a + b + c > 0, then find a/(3a + 2b + 5c) = b/(2a + 3b + 2c) = c/(5a + 5b + 3c) = 3x?",
+    "questionImage": null,
+    "options": [
+      "1/30",
+      "1/40",
+      "1",
+      "1/15"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Adding numerators and denominators gives (a + b + c)/(10a + 10b + 10c) = 1/10 = 3x => x = 1/30.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgucwfw2",
+    "order": 833,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Prithvi has pears and peaches in the ratio of 10:13. Celine has pears and peaches in the ratio of 7:9. Vikram has pears and peaches in the ratio of 5:7. Who has a greater ratio of pears to peaches?",
+    "questionImage": null,
+    "options": [
+      "Vikram",
+      "Prithvi",
+      "All have the same ratio",
+      "Celine"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Comparing 10/13 (0.769), 7/9 (0.777), and 5/7 (0.714), Celine has the greatest ratio.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgucyizl",
+    "order": 834,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If Basket A has 9 apples and 12 bananas, Basket B has 10 apples and 15 bananas, and Basket C has 8 apples and 16 bananas, then the ratios of apples and bananas is:",
+    "questionImage": null,
+    "options": [
+      "Basket A < Basket B",
+      "Basket A > Basket B",
+      "Basket A = Basket C",
+      "Basket A < Basket C"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Basket A = 9:12 (75%), Basket B = 10:15 (66.67%), Basket C = 8:16 (50%). So Basket A > Basket B.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgurzo5d",
+    "order": 835,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If (p - q) : (q - r) : (r - s) = 3 : 4 : 7, then what is the value of (p + s) : r?",
+    "questionImage": null,
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "3 : 1",
+      "1 : 3"
+    ],
+    "correctIndex": 0,
+    "solutionText": "(p - q) + (q - r) = r - s => p - r = r - s => p + s = 2r => (p + s) : r = 2 : 1.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgwiy6mg",
+    "order": 836,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "What is the correct descending order of the ratios 17 : 42, 19 : 21, 1 : 7, 11 : 13, 23 : 26?",
+    "questionImage": null,
+    "options": [
+      "23 : 26, 19 : 21, 11 : 13, 17 : 42, 1 : 7",
+      "19 : 21, 23 : 26, 11 : 13, 1 : 7, 17 : 42",
+      "19 : 21, 11 : 13, 23 : 26, 17 : 42, 1 : 7",
+      "19 : 21, 23 : 26, 11 : 13, 17 : 42, 1 : 7"
+    ],
+    "correctIndex": 3,
+    "solutionText": "19/21 (~0.90) > 23/26 (~0.88) > 11/13 (~0.85) > 17/42 (~0.41) > 1/7 (~0.14).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgrrrnd5",
+    "order": 837,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If a : b = c : d then which of the following ratio is equal to a : c?",
+    "questionImage": null,
+    "options": [
+      "a : d",
+      "b : c",
+      "a + d : b + c",
+      "a + b : c + d"
+    ],
+    "correctIndex": 3,
+    "solutionText": "a/b = c/d => a/c = b/d = (a + b)/(c + d).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgt5kr6x",
+    "order": 838,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Pinky is standing in a queue at a ticket counter. Suppose the ratio of the number of persons standing ahead of Pinky to the number of persons standing behind her in the queue is 3:5. If the total number of persons in the queue is less than 300. Then the maximum possible number of persons standing ahead of Pinky is?",
+    "questionImage": null,
+    "options": [
+      "111",
+      "112",
+      "117",
+      "108"
+    ],
+    "correctIndex": 0,
+    "solutionText": "3x + 5x + 1 < 300 => 8x < 299 => max integer x = 37. Ahead = 3 * 37 = 111.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgeqmwju",
+    "order": 839,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If four distinct positive numbers, a, b, c and d, in the order given are in proportion, then which of the following options is not correct?",
+    "questionImage": null,
+    "options": [
+      "b, a, d and c, in order given are in proportion.",
+      "c, d, b and a in the order given are in proportion",
+      "d, c, b and a, in the order given are in proportion",
+      "a, c, b and d, in the order given are in proportion"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Since ad = bc, c : d :: b : a implies ca = bd, which is incorrect.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgjoktbe",
+    "order": 840,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If A:B = 1/3 : 1/5, B:C = 1/7 : 1/8, C:D = 1/10 : 1/21 then A:B:C:D is?",
+    "questionImage": null,
+    "options": [
+      "40:24:21:10",
+      "48:23:25:8",
+      "8:3:7:5",
+      "14:24:28:10"
+    ],
+    "correctIndex": 0,
+    "solutionText": "A:B = 5:3, B:C = 8:7, C:D = 21:10. Combining gives A:B:C:D = 40:24:21:10.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgn64o2g",
+    "order": 841,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If (a + b) : (b + c) : (c + a) = 15 : 14 : 11, and a + b + c = 180 then what is the value of (3a + b - 4c)?",
+    "questionImage": null,
+    "options": [
+      "98",
+      "77",
+      "45",
+      "63"
+    ],
+    "correctIndex": 3,
+    "solutionText": "2(a + b + c) = 40 => a + b + c = 20 units = 180 (1 unit = 9). a:b:c = 6:9:5 => 3a + b - 4c = 7 units = 63.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymga7bxdu",
+    "order": 842,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If (4a + 7b) : (4c - 7d) = (4a - 7b) : (4c + 7d), then which one of the following is correct?",
+    "questionImage": null,
+    "options": [
+      "a/b = c/d",
+      "a/d = c/b",
+      "a/b = d/c",
+      "4a/7b = c/d"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Applying componendo and dividendo gives 4a/7b = 4c/7d => a/b = c/d.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgppy3rk",
+    "order": 843,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If √5 : √42 :: √7 : x, then what is the value of x?",
+    "questionImage": null,
+    "options": [
+      "(7/5)√42",
+      "(6/5)√42",
+      "(5/7)√30",
+      "(7/5)√30"
+    ],
+    "correctIndex": 3,
+    "solutionText": "x = (√42 * √7)/√5 = 7√6/√5 = (7/5)√30.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgwj7787",
+    "order": 844,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Find the third proportional of (3 + √2) and 2√7.",
+    "questionImage": null,
+    "options": [
+      "2(3 + √2)",
+      "(12 - √8)",
+      "4(3 - √2)",
+      "(12 - √8)"
+    ],
+    "correctIndex": 2,
+    "solutionText": "Third proportional = (2√7)^2 / (3 + √2) = 28 / (3 + √2) = 4(3 - √2).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymglmovmk",
+    "order": 845,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The mean proportional between (24 + √320) & (15 - √125) is?",
+    "questionImage": null,
+    "options": [
+      "5√10",
+      "16√5",
+      "12√5",
+      "4√10"
+    ],
+    "correctIndex": 3,
+    "solutionText": "√[(24 + 8√5)(15 - 5√5)] = √[40(3 + √5)(3 - √5)] = √160 = 4√10.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgg2w90r",
+    "order": 846,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "What is the ratio of the mean proportional between 24.2 and 7.2, and the third proportional of 2.8 and 4.2?",
+    "questionImage": null,
+    "options": [
+      "44 : 41",
+      "44 : 31",
+      "34 : 21",
+      "44 : 21"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Mean proportional = √(24.2 * 7.2) = 13.2; Third proportional = 4.2^2 / 2.8 = 6.3. Ratio = 13.2 : 6.3 = 44 : 21.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgajo4cu",
+    "order": 847,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If x is subtracted from each of 24, 40, 33 and 57, the numbers so obtained are in proportion. The ratio of (5x + 12) to (4x + 15) is:",
+    "questionImage": null,
+    "options": [
+      "4:3",
+      "14:13",
+      "7:4",
+      "7:5"
+    ],
+    "correctIndex": 1,
+    "solutionText": "(24 - x)/(40 - x) = (33 - x)/(57 - x) => x = 6. Ratio = (30 + 12) : (24 + 15) = 42 : 39 = 14 : 13.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymgqtt0cv",
+    "order": 848,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If a is the tertiary ratio of 0.4 and 0.8, and b is the mean of 13.5 & 0.24 Then find the value of a+b ?",
+    "questionImage": null,
+    "options": [
+      "3.8",
+      "2.9",
+      "3.6",
+      "3.4"
+    ],
+    "correctIndex": 3,
+    "solutionText": "a = 0.8^2 / 0.4 = 1.6; b = √(13.5 * 0.24) = 1.8 => a + b = 3.4.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymg1i2umg",
+    "order": 849,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The third proportional to x and x + 100 is 405, find the value of x (where x > 100).",
+    "questionImage": null,
+    "options": [
+      "225",
+      "125",
+      "115",
+      "180"
+    ],
+    "correctIndex": 1,
+    "solutionText": "(x + 100)^2 / x = 405 => x = 125.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhcu3xz4",
+    "order": 850,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Find the fourth proportional to: (a + b)^2 × (a^3 - b^3), (a^3 + b^3), (a^2 - b^2)?",
+    "questionImage": null,
+    "options": [
+      "(a^2 - ab + b^2)/(a + b)",
+      "(a^2 + ab + b^2)/(a - b)",
+      "(a^2 - ab + b^2)/(a^2 + ab + b^2)",
+      "(a^2 + ab + b^2)/(a^2 - b^2)"
+    ],
+    "correctIndex": 2,
+    "solutionText": "Fourth proportional = [(a^3 + b^3)(a^2 - b^2)] / [(a + b)^2 (a^3 - b^3)] = (a^2 - ab + b^2)/(a^2 + ab + b^2).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymh6wkln5",
+    "order": 851,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Find the fourth proportional of 12^35, 3^12 & 4^12",
+    "questionImage": null,
+    "options": [
+      "12^-23",
+      "3^24",
+      "12^-11",
+      "4^24"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Fourth proportional = (3^12 * 4^12) / 12^35 = 12^12 / 12^35 = 12^-23.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymh89bqlt",
+    "order": 852,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Which of the following number should be subtracted from the 25, 15, 49 and 27 so that the remaining numbers are in proportion?",
+    "questionImage": null,
+    "options": [
+      "4",
+      "5",
+      "7",
+      "3"
+    ],
+    "correctIndex": 1,
+    "solutionText": "(25 - x)/(15 - x) = (49 - x)/(27 - x) => x = 5.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhj0wvq0",
+    "order": 853,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "When x is added to each of the numbers 7, 11, 18 and 23, then the number so obtained are in proportion. What is the mean proportional between the (x - 1) and (2x - 10)?",
+    "questionImage": null,
+    "options": [
+      "68",
+      "78",
+      "98",
+      "48"
+    ],
+    "correctIndex": 3,
+    "solutionText": "(7 + x)/(11 + x) = (18 + x)/(23 + x) => x = 37. Mean proportional = √(36 * 64) = 48.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhbt237p",
+    "order": 854,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If the numbers X + 2, X + 5, 2X - 3 and 3X - 5 are in proportion, then which of the following pairs of values is possible for X?",
+    "questionImage": null,
+    "options": [
+      "3 and 2",
+      "5 and 3",
+      "5 and 1",
+      "4 and 2"
+    ],
+    "correctIndex": 2,
+    "solutionText": "(X + 2)(3X - 5) = (2X - 3)(X + 5) => X^2 - 6X + 5 = 0 => X = 5 and 1.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhkfjww9",
+    "order": 855,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "When x is subtracted from each of 22, 38, 31 and 55, the numbers obtained in this order are in proportion. What is the mean proportional between (x + 5) and (3x - 2)?",
+    "questionImage": null,
+    "options": [
+      "4√11",
+      "4√7",
+      "4√14",
+      "3√10"
+    ],
+    "correctIndex": 3,
+    "solutionText": "(22 - x)/(38 - x) = (31 - x)/(55 - x) => x = 4. Mean proportional = √(9 * 10) = 3√10.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhmv0eql",
+    "order": 856,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The fourth proportional of a, c and bc is d. The fourth proportional of bc^2/a, ad/c and c is:",
+    "questionImage": null,
+    "options": [
+      "c",
+      "a",
+      "b",
+      "d"
+    ],
+    "correctIndex": 1,
+    "solutionText": "d = bc^2/a => ad = bc^2. Fourth proportional = (ad/c * c) / (bc^2/a) = a^2d / ad = a.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhwh8br5",
+    "order": 857,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "If a is added to each of 4,7,10 and 16, the numbers so obtained are in proportion. What is the mean proportional between (a-1) and (5a+6)?",
+    "questionImage": null,
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctIndex": 2,
+    "solutionText": "(4 + a)/(7 + a) = (10 + a)/(16 + a) => a = 2. Mean proportional = √(1 * 16) = 4.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhm3cr3c",
+    "order": 858,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "When x is subtracted from each of the numbers 54, 49, 22 and 21, the numbers so obtained are in proportion. The ratio of (8x - 25) to (7x - 26) is:",
+    "questionImage": null,
+    "options": [
+      "29 : 24",
+      "15 : 13",
+      "27 : 26",
+      "5 : 4"
+    ],
+    "correctIndex": 0,
+    "solutionText": "(54 - x)/(49 - x) = (22 - x)/(21 - x) => x = 14. Ratio = 87 : 72 = 29 : 24.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhcw38ie",
+    "order": 859,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "In a basket there are mangoes and apples. If 12 apples are removed from the basket then the ratio of mangoes and apples becomes 5:3 and then if 20 mango are added to the basket the ratio of apples and mangoes becomes 39:75. Find the original numbers of apple in the basket?",
+    "questionImage": null,
+    "options": [
+      "80",
+      "55",
+      "90",
+      "50"
+    ],
+    "correctIndex": 2,
+    "solutionText": "M / (A - 12) = 5/3 and (A - 12)/(M + 20) = 39/75 => A = 90.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymh9lqwsh",
+    "order": 860,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Some amount of money has to be distributed among A, B and C in the ratio 9 : 8 : 6 but by mistake it is distributed in the ratio 1/9 : 1/8 : 1/6. Due to this B losses ₹1000. Then find the total money which has to be distributed?",
+    "questionImage": null,
+    "options": [
+      "27840",
+      "21924",
+      "33350",
+      "26680"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Mistaken ratio = 8 : 9 : 12. Loss of B = 25 units = ₹1000 => 1 unit = 40. Total = 667 * 40 = ₹26,680.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhquzzco",
+    "order": 861,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "₹43,120 is divided among P, Q and R such that P's share is 4/7 of total share of Q and R together and Q's share is 2/5 of total share of P and R together. What is the share of R?",
+    "questionImage": null,
+    "options": [
+      "15120",
+      "14220",
+      "16400",
+      "18050"
+    ],
+    "correctIndex": 0,
+    "solutionText": "P : Q : R = 28 : 22 : 27. R's share = (27/77) * 43120 = ₹15,120.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhhq6eal",
+    "order": 862,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Weight of A and B are in the ratio of 6:5. B's weight increases by 20 percent. Total weight of A and B increases by 40 percent. If total weight of them becomes 154 kg, then what is the weight of A after the increment?",
+    "questionImage": null,
+    "options": [
+      "94 kg",
+      "78 kg",
+      "82 kg",
+      "90 kg"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Initial total = 154 / 1.4 = 110 kg (A = 60 kg, B = 50 kg). New B = 60 kg => New A = 154 - 60 = 94 kg.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhk6yywe",
+    "order": 863,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "A person divided a certain sum among his three sons in the ratio 3:4:5. Had he divided the sum in the ratio 1/3 : 1/4 : 1/5. The son, who got the least share earlier, would have got ₹1188 more. The sum (in ₹) was?",
+    "questionImage": null,
+    "options": [
+      "6768",
+      "6876",
+      "6678",
+      "6687"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Second ratio = 20 : 15 : 12. Difference for first son = 99 units = ₹1188 => 1 unit = 12. Total = 564 * 12 = ₹6,768.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhxulfon",
+    "order": 864,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The number of coins of 25 paise, 50 paise, ₹2 and ₹5 are in the ratio 5:4:3:1 respectively. If the total amount of coins is ₹285, then what will be the difference between the number of 25 paise and ₹5 coins?",
+    "questionImage": null,
+    "options": [
+      "60",
+      "30",
+      "80",
+      "40"
+    ],
+    "correctIndex": 2,
+    "solutionText": "Video Solution: https://youtu.be/7kCZAHL79l4?si=Y_RrMd74X-aNv7qB&t=3640 | Total value = 57 units = ₹285 (1 unit = 5). Diff = 16 units = 80.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymht0pus9",
+    "order": 865,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "A payment of ₹120 is made with ₹10, ₹5 and ₹2 coins. A total of 25 coins are used. Which of the following is the number of ₹10 coins used in the payment?",
+    "questionImage": null,
+    "options": [
+      "6",
+      "4",
+      "10",
+      "8"
+    ],
+    "correctIndex": 3,
+    "solutionText": "8a + 3b = 70 => integer solution gives a = 8 (₹10 coins), b = 2, c = 15.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymh4o6puz",
+    "order": 866,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "P pays Q a sum of ₹150 using coins of ₹2, ₹5 and ₹10. He uses a total of 50 coins. If the ratio of ₹2 and ₹5 coins used is 5 : 2, then how many coins of ₹10 are used in the payment?",
+    "questionImage": null,
+    "options": [
+      "1",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Video Solution: https://youtu.be/r1KUvT_sAns?si=steFGOKxMd5xQJEe&t=1316 | 35 coins of ₹2 + 14 coins of ₹5 + 1 coin of ₹10 = 50 coins (₹150).",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhvg0eju",
+    "order": 867,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "615 coins consist of one rupee, 50 paise and 25 paise coins. Their values are in the ratio of 3:5:7, respectively. Find the number of 50 paise coins.",
+    "questionImage": null,
+    "options": [
+      "150",
+      "180",
+      "160",
+      "170"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Number of coins ratio = 3 : 10 : 28 (Total 41 units = 615 => 1 unit = 15). 50 paise coins = 10 * 15 = 150.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhep75ti",
+    "order": 868,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "X and Y have their monthly incomes in the ratio 9 : 7 while their monthly expenditures are in the ratio 5 : 3. If they have saved ₹16,000 and ₹14,000 monthly, respectively, then the difference in their monthly incomes is:",
+    "questionImage": null,
+    "options": [
+      "₹5,500",
+      "₹7,500",
+      "₹8,000",
+      "₹6,000"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Video Solution: https://www.youtube.com/live/rDZaD-Vel6c?si=TrrBNTCVk6mnvYR8&t=8021 | 8 units = 22000 => 2 units = ₹5,500.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhxnafsb",
+    "order": 869,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The monthly incomes of two friends David and Ajay, are in the ratio 5:7 respectively and each of them saves ₹78000 every month. If the ratio of their monthly expenditure is 1 : 4, find the monthly income of David (in ₹).",
+    "questionImage": null,
+    "options": [
+      "91000",
+      "90000",
+      "126000",
+      "89000"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Video Solution: https://youtu.be/7kCZAHL79l4?si=YKANEMTGw3ec_YUg&t=3270 | Income ratio 15:21, Exp ratio 2:8 => 13 units = 78000 => David's income = 15 * 6000 = ₹90,000.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhwetzs3",
+    "order": 870,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The ratio of the incomes of A and B is 3:5, while the ratio of their expenditures is 4:7. If A saves ₹16,000 and B saves ₹26,000, what is the difference (in ₹) between their expenditures?",
+    "questionImage": null,
+    "options": [
+      "₹2000",
+      "₹6000",
+      "₹3000",
+      "₹5000"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Video Solution: https://youtu.be/6c5201zg6Tc?si=zezprXhYcn3flmOo&t=8252 | 3x - 4y = 16000 and 5x - 7y = 26000 => y = 2000 => Difference = 3y = ₹6,000.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymh0f28jq",
+    "order": 871,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The income of A is 40% more than the income of B, and the expenditure of B is 66(2/3)% that of A. If the expenditure of A is equal to 1.25 times the income of B, then what is the ratio of saving of A and B?",
+    "questionImage": null,
+    "options": [
+      "7:6",
+      "5:4",
+      "8:5",
+      "9:10"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Video Solution: https://www.youtube.com/live/rDZaD-Vel6c?si=nWswTCx5YdZiTjHb&t=5135 | Income A:B = 84:60, Exp A:B = 75:50 => Savings A:B = 9 : 10.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymhb4v5tj",
+    "order": 872,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "A, B and C spend 80%, 85% and 75% of their incomes respectively. If their savings are in the ratio 8:9:20 and the difference between the incomes of A and C is ₹18000, then the income of B is:",
+    "questionImage": null,
+    "options": [
+      "₹24000",
+      "₹30000",
+      "₹27000",
+      "₹36000"
+    ],
+    "correctIndex": 2,
+    "solutionText": "Video Solution: https://www.youtube.com/live/rDZaD-Vel6c?si=Ee8zCrVf6nwY0TEq&t=6440 | Income ratio A:B:C = 40:60:80. 40 units = 18000 => 60 units = ₹27,000.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymin5dbgb",
+    "order": 873,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The ratio of income of A, B and C is 4:5:6. The ratio of expenditure is 3:4:5 If savings of C is 3/7 of its income then find the ratio of their savings ?",
+    "questionImage": null,
+    "options": [
+      "68:79:90",
+      "79:90:68",
+      "90:79:68",
+      "68:90:79"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Video Solution: https://www.youtube.com/live/rDZaD-Vel6c?si=buTQjTFLMySiOCFp&t=5408 | Income 140:175:210, Exp 72:96:120 => Savings = 68 : 79 : 90.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymirgyk55",
+    "order": 874,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The Ratio of income of M,N and O is 4:5:7. The ratio of expenditure is 2:3:5. If saving of O is ₹450 Out of total incomes ₹9450 then find the ratio of savings of M and N?",
+    "questionImage": null,
+    "options": [
+      "1:2",
+      "3:4",
+      "2:1",
+      "4:3"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Income 12:15:21, Exp 8:12:20 => Savings M:N:O = 4:3:1 => M:N = 4 : 3.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymiphbwbz",
+    "order": 875,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The ratio of income of A, B, C is 4:5:7. The ratio of expenditure is 7:8:9. If saving of B is 12.5% of its income, then the ratio of their savings",
+    "questionImage": null,
+    "options": [
+      "40:11:133",
+      "11:40:133",
+      "133:11:40",
+      "133:40:11"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Video Solution: https://youtu.be/7kCZAHL79l4?si=fLzQmU9uHYi6nckd&t=2566 | Income 256:320:448, Exp 245:280:315 => Savings = 11 : 40 : 133.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymi7m2azi",
+    "order": 876,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The ratio of income of two employees is 7:4, and the ratio of their expenditure is 3:1 . If each of them saves ₹4800 per month, then find the sum of their monthly income (in ₹)?",
+    "questionImage": null,
+    "options": [
+      "21120",
+      "21150",
+      "18150",
+      "20120"
+    ],
+    "correctIndex": 0,
+    "solutionText": "Video Solution: https://youtu.be/Nyq4HTQBHHE?si=-wlmCWjZ656hNCnw&t=757 | Income 14:8, Exp 9:3 => 5 units = 4800 => 22 units = ₹21,120.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymiamng0r",
+    "order": 877,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The salaries of P and Q together amount to ₹9,60,000. P and Q save 64% and 44%, respectively of their individual salaries. If P's expenditure is 1.5 times Q's expenditure, then what is the ratio of P's salary to Q's salary?",
+    "questionImage": null,
+    "options": [
+      "2 : 3",
+      "7 : 3",
+      "3 : 7",
+      "3 : 2"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Video Solution: https://youtu.be/5W7tcac-TrU?si=fcGTDgtNO74FHv80&t=4615 | 36% of P = 1.5 * 56% of Q => P : Q = 7 : 3.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymi4ecnsg",
+    "order": 878,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "The total income of three families is ₹72,000. Their expenditures are 80%, 85% and 75%, respectively. If the savings are in the ratio 8:9: 20, then the income of the second family is:",
+    "questionImage": null,
+    "options": [
+      "₹32,000",
+      "₹16,000",
+      "₹40,000",
+      "₹24,000"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Video Solution: https://youtu.be/r1KUvT_sAns?si=6HHgg5lgJ2mKr1oX&t=940 | Income ratio = 2 : 3 : 4 => Second family = (3/9) * 72000 = ₹24,000.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymidqomgs",
+    "order": 879,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "A sum of ₹6,300 is divided among A, B, C and D such that the ratio of the combined share of A and D to the combined share of B and C is 11 : 10 and the ratio of the shares of B and D is 8 : 9. If C receives ₹1,560, then what is the difference (in ₹) between the shares of A and B?",
+    "questionImage": null,
+    "options": [
+      "160",
+      "120",
+      "180",
+      "240"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Video Solution: https://www.youtube.com/live/TYqDeuZTGoA?si=hqL8bIO8-SI6eNe3&t=4317 | A = 28 units, B = 24 units => Diff = 4 units = ₹240.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymieca12e",
+    "order": 880,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "Total monthly income of A, B and C is ₹102720. A, B and C save 20%, 10% and 25%, respectively of their incomes. If the ratio of their monthly expenditures is 3:4:5, then what is the sum (in Rs) of monthly incomes of A and C?",
+    "questionImage": null,
+    "options": [
+      "56250",
+      "60000",
+      "61875",
+      "72000"
+    ],
+    "correctIndex": 3,
+    "solutionText": "Video Solution: https://www.youtube.com/live/TYqDeuZTGoA?si=2g8IH77kbTA8nXCW&t=4742 | Income ratio 27:32:48 (107 units = 102720 => 1 unit = 960). A + C = 75 * 960 = ₹72,000.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymivfs62p",
+    "order": 881,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "80 liter diesel is required to travel 800 km using 800 cc engine. If the volume of diesel required to cover a distance varies directly as the capacity of the engine then how many liter of diesel is required to travel 1000 km using 1200cc engine?",
+    "questionImage": null,
+    "options": [
+      "140 ltr",
+      "150 ltr",
+      "160 ltr",
+      "120 ltr"
+    ],
+    "correctIndex": 1,
+    "solutionText": "Video Solution: https://youtu.be/MSVBIj2UO5I?si=THXEE3wC2NMlx9yn&t=14 | Diesel = 80 * (1000/800) * (1200/800) = 150 ltr.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymifmbq70",
+    "order": 882,
+    "attemptStatus": "unattempted",
+    "testAllowed": true
+  },
+  {
+    "category": "Ratio and Proportion",
+    "examName": "",
+    "questionText": "y varies directly as x + 3 and y = 8 when x = 1. x varies inversely as z and x = 2 when z = 6. Find the relation between y and z?",
+    "questionImage": null,
+    "options": [
+      "(y - 6)/z = 24",
+      "(y - 6)/z = 12",
+      "z(y - 6) = 12",
+      "z(y - 6) = 24"
+    ],
+    "correctIndex": 3,
+    "solutionText": "y = 2(x + 3) and x = 12/z => y = 2(12/z + 3) => z(y - 6) = 24.",
+    "solutionImage": null,
+    "special": false,
+    "id": "mx2wuymi3exl1z",
+    "order": 883,
     "attemptStatus": "unattempted",
     "testAllowed": true
   }

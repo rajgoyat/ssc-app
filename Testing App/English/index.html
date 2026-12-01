@@ -3829,7 +3829,7 @@ body.mcq-focus-mode .result-more-menu .action-menu-item{
       Words seen: 0
     </span>
     <label class="round-setting" title="How many words in each read/test set">
-      <input type="number" id="wordsPerRoundInput" min="1" max="100" value="10" aria-label="Words per round">
+      <input type="number" id="wordsPerRoundInput" min="1" value="10" aria-label="Words per round">
       <span id="wordsPerRoundLabel">words</span>
     </label>
     <label class="round-setting" title="How many times each word-set will be tested">
@@ -4759,7 +4759,7 @@ const DEFAULT_ROUND_SIZE = 10;
 function getRoundSize(){
   const input = document.getElementById("wordsPerRoundInput");
   const n = parseInt(input?.value, 10);
-  return Number.isFinite(n) ? Math.max(1, Math.min(100, n)) : DEFAULT_ROUND_SIZE;
+  return Number.isFinite(n) ? Math.max(1, n) : DEFAULT_ROUND_SIZE;
 }
 
 const PHASE = {
@@ -5252,6 +5252,7 @@ async function __legacyToggleCurrentWordPool(){
       " • Round " + roundNumber +
       " • Read " + Math.min(readIndex + 1, currentRoundWords.length) +
       "/" + currentRoundWords.length;
+      console.log(currentRoundWords.length, readIndex);
     nextBtn.textContent = "Next →";
   }
 }
@@ -8379,7 +8380,7 @@ async function toggleCurrentWordPool(){
 function __bumpRoundSizeInput(delta){
   const el = document.getElementById("wordsPerRoundInput");
   if(!el) return;
-  el.value = Math.max(1, Math.min(100, getRoundSize() + delta));
+  el.value = Math.max(1, getRoundSize() + delta);
   syncWordsPerRoundLabel();
 }
 

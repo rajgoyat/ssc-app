@@ -488,6 +488,33 @@ class UnifiedHandler(SimpleHTTPRequestHandler):
             # Handle /uploads/ and other paths that need subject context from Referer
             self.static_root = SUBJECTS[subject]
 
+    def serve_html_with_scripts(self):
+        """Subject HTML pages me language chooser script inject karta hai."""
+        if not self.static_root or self.static_root == ROOT:
+            return False
+        file_path = Path(self.translate_path(self.path))
+        if file_path.suffix.lower() not in (".html", ".htm") or not file_path.is_file():
+            return False
+        html = file_path.read_text(encoding="utf-8", errors="replace")
+        tags = "".join(
+            '<script src="%s"></script>\n' % src_url
+            for src_url in ("/language.js",)
+            if src_url not in html
+        )
+        if tags:
+            index = html.lower().rfind("</body>")
+            html = html + tags if index == -1 else html[:index] + tags + html[index:]
+        body = html.encode("utf-8")
+        try:
+            self.send_response(HTTPStatus.OK)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        except ConnectionError:
+            pass
+        return True
+
     def do_GET(self):
         path = urlparse(self.path).path
         subject = self.subject_from_request()
@@ -616,6 +643,8 @@ class UnifiedHandler(SimpleHTTPRequestHandler):
             return
 
         self.select_static_root()
+        if self.serve_html_with_scripts():
+            return
         super().do_GET()
 
     def do_POST(self):

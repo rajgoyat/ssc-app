@@ -12086,7 +12086,7 @@ function TestRunning({
             className={
               "q-jump-row" +
               (showQuestionNumbers
-                ? ""
+                ? "collapsed"
                 : " collapsed")
             }
           >
