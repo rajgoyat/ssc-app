@@ -9485,5 +9485,104 @@ initializeEnglishApp();
   });
 })();
 </script>
+<style>
+/* ===== CATEGORY COPY BUTTON ===== */
+.cat-copy-btn{flex:none;height:22px;padding:0 7px;border:1px solid rgba(240,184,75,.45);border-radius:6px;background:rgba(240,184,75,.10);color:#ffd88c;font:700 10px "Segoe UI",sans-serif;cursor:pointer;white-space:nowrap}
+.cat-copy-btn:hover{background:rgba(240,184,75,.22)}
+#catCopyOuter{min-height:36px;height:36px;padding:0 12px;border-radius:12px;font-size:10px}
+#catCopyOuter[hidden]{display:none!important}
+</style>
+<script>
+/* ===== CATEGORY COPY BUTTON ===== */
+(function(){
+  // keys = category naam (lowercase) ki list. Sirf main English word, ek line me ek.
+  function wordsOfCategories(keys){
+    const want = new Set(keys.map(k => String(k).trim().toLowerCase()));
+    const seen = new Set(), out = [];
+    [WORDS, OLD_WORDS, IDIOM_WORDS, OLD_IDIOM_WORDS].forEach(pool => pool.forEach(w => {
+      if(!w) return;
+      if(!wordCats(w).some(c => want.has(String(c).toLowerCase()))) return;
+      const en = String(w.en || "").trim();
+      const key = en.toLowerCase();
+      if(!en || seen.has(key)) return;
+      seen.add(key);
+      out.push(en);
+    }));
+    return out.sort((a, b) => a.localeCompare(b, "en", {sensitivity:"base", numeric:true}));
+  }
+
+  function toast(msg, bad){
+    document.querySelectorAll(".cat-copy-toast").forEach(n => n.remove());
+    const t = document.createElement("div");
+    t.className = "cat-copy-toast";
+    t.textContent = msg;
+    t.style.cssText = "position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:2147483200;" +
+      "padding:8px 14px;border-radius:10px;background:#0c1420;font:700 11px 'Segoe UI',sans-serif;" +
+      "box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;border:1px solid " +
+      (bad ? "rgba(255,118,106,.6)" : "rgba(240,184,75,.55)") + ";color:" + (bad ? "#ff9d94" : "#ffd88c");
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 2600);
+  }
+
+  async function copyCategories(keys, label){
+    const list = wordsOfCategories(keys);
+    if(!list.length){ toast('"' + label + '" me koi word nahi hai', true); return; }
+    const ok = await copyTextSafe(list.join("\n"));
+    toast(ok ? '"' + label + '": ' + list.length + " word copy ho gaye \u2713" : "Copy fail hua", !ok);
+  }
+
+  function selectedKeys(){ return [...activeCats]; }
+  function selectedLabel(){
+    const names = getAllCategories().filter(c => activeCats.has(c.toLowerCase()));
+    return names.length <= 2 ? names.join(", ") : names.length + " categories";
+  }
+
+  const outer = document.createElement("button");
+  outer.type = "button";
+  outer.id = "catCopyOuter";
+  outer.className = "pool-btn";
+  outer.hidden = true;
+  outer.title = "Selected category ke saare words copy karo (sirf main word)";
+  outer.addEventListener("click", () => copyCategories(selectedKeys(), selectedLabel()));
+  const catBox = document.getElementById("catMulti");
+  if(catBox) catBox.insertAdjacentElement("afterend", outer);
+
+  function enhance(){
+    // Bahar wala button: jab koi category select ho (All = hidden).
+    if(activeCats.size){
+      outer.hidden = false;
+      outer.textContent = "\uD83D\uDCCB Copy (" + wordsOfCategories(selectedKeys()).length + ")";
+    }else{
+      outer.hidden = true;
+    }
+
+    // Dropdown me har category line ke saath copy button.
+    const pop = document.getElementById("catPop");
+    if(!pop) return;
+    pop.querySelectorAll(".cat-row").forEach(row => {
+      if(row.querySelector(".cat-copy-btn")) return;
+      const nameEl = row.querySelector("label span");
+      const name = nameEl ? nameEl.textContent.trim() : "";
+      if(!name) return;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "cat-copy-btn";
+      b.textContent = "\uD83D\uDCCB";
+      b.title = '"' + name + '" ke saare words copy karo (sirf main word)';
+      b.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); copyCategories([name], name); });
+      const del = row.querySelector("button[data-cat-del]");
+      if(del) row.insertBefore(b, del); else row.appendChild(b);
+    });
+  }
+
+  const __origRefresh = refreshCategoryUI;
+  refreshCategoryUI = function(){
+    const r = __origRefresh.apply(this, arguments);
+    enhance();
+    return r;
+  };
+  enhance();
+})();
+</script>
 </body>
 </html>

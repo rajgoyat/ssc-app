@@ -636,17 +636,6 @@
       "ant": "Diminish"
     },
     {
-      "en": "Accumulate",
-      "hi": "संचय करना",
-      "meaning": "To gather together or acquire an increasing number or quantity of.",
-      "sentence": "Dust began to accumulate on the unused furniture.",
-      "syn": "Amass, Gather, Acquire",
-      "ant": "Disperse, Squandered, Scatter",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "accurate",
       "hi": "सही / अचूक",
       "meaning": "Correct and true in every detail.",
@@ -1128,18 +1117,6 @@
       "sentence": "She handled the difficult situation with great adroitness.",
       "syn": "Dexterity",
       "ant": "Clumsiness"
-    },
-    {
-      "en": "Adulation",
-      "hi": "अत्यधिक प्रशंसा / चापलूसी",
-      "meaning": "Obsequious flattery; excessive admiration or praise",
-      "sentence": "The young pop star was surrounded by the adulation of millions of fans.",
-      "syn": "flattery",
-      "ant": "criticism",
-      "cats": [
-        "C1",
-        "2026 words"
-      ]
     },
     {
       "en": "Adulterate",
@@ -4734,17 +4711,6 @@
       "ant": "Fertile"
     },
     {
-      "en": "Barrier",
-      "hi": "बाधा",
-      "meaning": "A fence or other obstacle that prevents movement or access.",
-      "sentence": "Language should never be a barrier to learning new things.",
-      "syn": "Bound",
-      "ant": "Opening",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Barter",
       "hi": "वस्तु-विनिमय",
       "meaning": "To exchange goods without using money",
@@ -5417,17 +5383,6 @@
       "sentence": "The scandal was a blemish on his career.",
       "syn": "Flaw, stain , defect \nTaint — कलंक / दाग",
       "ant": "Perfection"
-    },
-    {
-      "en": "Blend",
-      "hi": "मिश्रण",
-      "meaning": "Mix together; combine; form a harmonious combination",
-      "sentence": "Blend the flour and sugar together before adding the milk.",
-      "syn": "Merge, Fusion",
-      "ant": "Separate",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "Blew",
@@ -7242,17 +7197,6 @@
       "ant": "Honesty"
     },
     {
-      "en": "Chide",
-      "hi": "डाँटना",
-      "meaning": "Scold or rebuke",
-      "sentence": "The teacher gently chided the student for arriving late.",
-      "syn": "Rebuke, Scold",
-      "ant": "Applaud",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Childish",
       "hi": "बचकाना",
       "meaning": "Immature; not behaving like an adult.",
@@ -8225,17 +8169,6 @@
       ]
     },
     {
-      "en": "Compose",
-      "hi": "रचना करना",
-      "meaning": "Write or create (a work of art, especially music or poetry)",
-      "sentence": "Mozart began to compose music at a very young age.",
-      "syn": "Collect",
-      "ant": "Raze",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Composer",
       "hi": "संगीतकार (संगीत की रचना करने वाला)",
       "meaning": "A person who writes or composes music",
@@ -8810,7 +8743,8 @@
       "syn": "Evident, Obvious, Attention-Grabbing",
       "ant": "Obscure, Unnoticeable",
       "cats": [
-        "C1"
+        "C1",
+        "Hard"
       ]
     },
     {
@@ -11037,28 +10971,6 @@
       ]
     },
     {
-      "en": "Depict",
-      "hi": "वर्णन करना",
-      "meaning": "Show or represent by a drawing, painting, or other art form.",
-      "sentence": "The mural aims to depict rural life in traditional colors.",
-      "syn": "characterize",
-      "ant": "hide",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "Deplete",
-      "hi": "कम करना",
-      "meaning": "Use up the supply or resources of.",
-      "sentence": "Overfishing can quickly deplete local fish populations.",
-      "syn": "reduce",
-      "ant": "restore",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Deplorable",
       "hi": "शोचनीय / निंदनीय",
       "meaning": "Deserving strong condemnation; shockingly bad",
@@ -11911,17 +11823,6 @@
       "sentence": "The experience disillusioned him about politics.",
       "syn": "Disenchant",
       "ant": "Delude"
-    },
-    {
-      "en": "disillusioned",
-      "hi": "भ्रम दूर होना",
-      "meaning": "Disappointed in someone or something that one discovers to be less good than one had believed.",
-      "sentence": "Many voters felt disillusioned after unkept promises.",
-      "syn": "disenchanted",
-      "ant": "enthusiastic",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "Disingenuous",
@@ -13499,17 +13400,6 @@
       ]
     },
     {
-      "en": "Ennui",
-      "hi": "ऊब",
-      "meaning": "A feeling of listlessness and dissatisfaction arising from a lack of occupation or excitement.",
-      "sentence": "Picking up a new hobby helped cure his afternoon ennui.",
-      "syn": "boredom",
-      "ant": "excitement",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Enormity",
       "hi": "विशालता / गंभीरता",
       "meaning": "The great seriousness or scale of something bad",
@@ -14553,17 +14443,6 @@
       "ant": "sparingly"
     },
     {
-      "en": "excited",
-      "hi": "उत्तेजित",
-      "meaning": "Very enthusiastic and eager.",
-      "sentence": "The kids were excited about the upcoming school trip.",
-      "syn": "eager",
-      "ant": "bored",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "exclusive",
       "hi": "विशेष",
       "meaning": "Excluding or not admitting other things.",
@@ -14949,17 +14828,6 @@
       ]
     },
     {
-      "en": "extinct",
-      "hi": "विलुप्त",
-      "meaning": "No longer in existence.",
-      "sentence": "Conservation programs work to keep endangered species from becoming extinct.",
-      "syn": "non-existent",
-      "ant": "alive",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Extol",
       "hi": "प्रशंसा करना",
       "meaning": "Praise enthusiastically.",
@@ -15004,17 +14872,6 @@
       "sentence": "Buying an extravagant gadget wasn't in our budget.",
       "syn": "expensively",
       "ant": "economical",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "Extricate",
-      "hi": "मुक्त करना",
-      "meaning": "Free someone or something from a constraint or difficulty.",
-      "sentence": "It took hours to extricate the truck from deep mud.",
-      "syn": "free",
-      "ant": "entangle",
       "cats": [
         "C1"
       ]
@@ -18804,17 +18661,6 @@
       "ant": "Flexible"
     },
     {
-      "en": "inexpensive",
-      "hi": "सस्ता",
-      "meaning": "Not costing a lot of money.",
-      "sentence": "They found an inexpensive hotel near the train station.",
-      "syn": "cheap",
-      "ant": "dear",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Inexplicable",
       "hi": "अकथनीय / जिसे समझाया न जा सके",
       "meaning": "Something that cannot be explained or understood",
@@ -19477,17 +19323,6 @@
       "cats": [
         "C1",
         "A0 - A1 OWS"
-      ]
-    },
-    {
-      "en": "Irascible",
-      "hi": "चिड़चिड़ा",
-      "meaning": "Having or showing a tendency to be easily angered",
-      "sentence": "My irascible neighbor complains about every little noise.",
-      "syn": "irritable",
-      "ant": "amiable",
-      "cats": [
-        "C1"
       ]
     },
     {
@@ -20183,17 +20018,6 @@
       ]
     },
     {
-      "en": "liability",
-      "hi": "देनदारी",
-      "meaning": "The state of being responsible for something, especially by law",
-      "sentence": "The company accepted full liability for the shipping delay.",
-      "syn": "debt",
-      "ant": "asset",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Liable",
       "hi": "उत्तरदायी",
       "meaning": "Legally responsible; likely to do something",
@@ -20210,17 +20034,6 @@
       "ant": "truth-teller",
       "cats": [
         "2026 words"
-      ]
-    },
-    {
-      "en": "liberate",
-      "hi": "मुक्त करना",
-      "meaning": "Set free; release from bondage or imprisonment; free from oppression",
-      "sentence": "The soldiers fought bravely to liberate the occupied territory.",
-      "syn": "free",
-      "ant": "bind",
-      "cats": [
-        "C1"
       ]
     },
     {
@@ -20379,14 +20192,15 @@
     },
     {
       "en": "lugubrious",
-      "hi": "शोकाकुल / उदास",
+      "hi": "शोकाकुल / उदास / शोकपूर्ण / मायूस — showing deep sadness or gloom",
       "meaning": "Looking or sounding sad and dismal",
-      "sentence": "Rainy grey skies gave the old town a lugubrious atmosphere.",
+      "sentence": "He had a lugubrious expression on his face.",
       "syn": "mournful",
       "ant": "happy",
       "cats": [
         "C1",
-        "2026 words"
+        "2026 words",
+        "Hard"
       ]
     },
     {
@@ -20489,17 +20303,6 @@
       "cats": [
         "C1",
         "2026 words"
-      ]
-    },
-    {
-      "en": "magnificent",
-      "hi": "भव्य",
-      "meaning": "Impressively beautiful, elaborate, or extravagant; striking",
-      "sentence": "The view of the valley from the mountaintop was magnificent.",
-      "syn": "splendid, grand, glorious",
-      "ant": "modest, dreadful",
-      "cats": [
-        "C1"
       ]
     },
     {
@@ -20629,8 +20432,8 @@
       "en": "Manifest",
       "hi": "स्पष्ट",
       "meaning": "Clear or obvious to the eye or mind; show or be evidence of; appear",
-      "sentence": "Her talent for leadership began to manifest early in her career.",
-      "syn": "obvious, apparent",
+      "sentence": "He manifested great courage during the crisis.\nउसने संकट के दौरान बहुत साहस दिखाया।",
+      "syn": "Reveal – प्रकट करना\nDisplay – प्रदर्शित करना\nDemonstrate – दर्शाना\nEvident – स्पष्ट\nObvious – प्रत्यक्ष",
       "ant": "disguise, hidden",
       "cats": [
         "C1"
@@ -20749,17 +20552,6 @@
       "sentence": "They struggled to survive on a meagre monthly income.",
       "syn": "inadequate, scanty, insufficient, scarce",
       "ant": "plentiful, sufficient, abundant",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "mean",
-      "hi": "नीच",
-      "meaning": "Unkind, spiteful, or unfair; as a verb, intend to convey or refer to (a particular thing); signify",
-      "sentence": "It was mean of him to laugh at his friend's mistake.",
-      "syn": "greedy",
-      "ant": "noble, generous",
       "cats": [
         "C1"
       ]
@@ -20929,18 +20721,6 @@
       "sentence": "Education can bring about a metamorphosis in society.",
       "syn": "transformation",
       "ant": "stagnation"
-    },
-    {
-      "en": "Meticulous",
-      "hi": "अत्यंत सावधान / सूक्ष्मदर्शी",
-      "meaning": "Showing great attention to detail; very careful and precise",
-      "sentence": "The researcher was meticulous in recording experimental data.",
-      "syn": "thorough",
-      "ant": "careless",
-      "cats": [
-        "C1",
-        "2026 words"
-      ]
     },
     {
       "en": "meticulously",
@@ -21157,17 +20937,6 @@
       "sentence": "Flood mitigation measures were taken.",
       "syn": "Reduction",
       "ant": "Aggravation"
-    },
-    {
-      "en": "modern",
-      "hi": "आधुनिक",
-      "meaning": "Relating to the present or recent times as opposed to the remote past",
-      "sentence": "Modern technology has transformed how people communicate globally.",
-      "syn": "new, current",
-      "ant": "ancient",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "modest",
@@ -21948,18 +21717,6 @@
       "cats": [
         "C1",
         "A0 - A1 OWS",
-        "2026 words"
-      ]
-    },
-    {
-      "en": "Obstinate",
-      "hi": "जिद्दी / हठी",
-      "meaning": "Stubbornly refusing to change one's opinion or chosen course of action",
-      "sentence": "The trespasser remained obstinate despite repeated warnings.",
-      "syn": "stubborn",
-      "ant": "flexible",
-      "cats": [
-        "C1",
         "2026 words"
       ]
     },
@@ -23222,18 +22979,6 @@
       "ant": "Implacable"
     },
     {
-      "en": "placate",
-      "hi": "शांत करना / मनाना",
-      "meaning": "To make someone less angry or hostile",
-      "sentence": "The airline offered meal vouchers to placate delayed passengers.",
-      "syn": "appease",
-      "ant": "infuriate",
-      "cats": [
-        "C1",
-        "2026 words"
-      ]
-    },
-    {
       "en": "Placid",
       "hi": "शांत",
       "meaning": "Not easily upset or excited; calm and peaceful.",
@@ -23501,17 +23246,6 @@
       "sentence": "This medicine is a potent painkiller and should be taken with care.",
       "syn": "powerful",
       "ant": "weak",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "potential",
-      "hi": "क्षमता",
-      "meaning": "Capable of becoming or developing into something in the future.",
-      "sentence": "The young player has the potential to become a world champion.",
-      "syn": "possible",
-      "ant": "lacking",
       "cats": [
         "C1"
       ]
@@ -23884,17 +23618,6 @@
       ]
     },
     {
-      "en": "proficient",
-      "hi": "कुशल",
-      "meaning": "Competent or skilled in doing or using something.",
-      "sentence": "She is proficient in three languages, including English and French.",
-      "syn": "adept",
-      "ant": "clumsy",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "Profligate",
       "hi": "फिजूलखर्ची / अनैतिक",
       "meaning": "Recklessly extravagant or wasteful in the use of resources.",
@@ -24013,17 +23736,6 @@
       "sentence": "The campaign aims to promote healthy eating habits among children.",
       "syn": "boost",
       "ant": "obstruct",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "prompt",
-      "hi": "शीघ्र",
-      "meaning": "Done without delay; immediate.",
-      "sentence": "Thank you for your prompt reply to my email.",
-      "syn": "immediate",
-      "ant": "sluggish",
       "cats": [
         "C1"
       ]
@@ -24919,36 +24631,15 @@
       ]
     },
     {
-      "en": "rejoice",
-      "hi": "आनंदित होना",
-      "meaning": "Feel or show great joy or delight.",
-      "sentence": "Fans took to the streets to rejoice after their team won the championship.",
-      "syn": "exult",
-      "ant": "lament",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "rejuvenate",
       "hi": "नया करना",
       "meaning": "Make someone or something look or feel younger, fresher, or more lively.",
-      "sentence": "A short vacation in the mountains helped rejuvenate my energy.",
+      "sentence": "A good night's sleep rejuvenates the body.",
       "syn": "update",
       "ant": "suppress",
       "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "relay",
-      "hi": "आगे भेजना",
-      "meaning": "Receive and pass on information.",
-      "sentence": "Please relay this urgent message to the director as soon as he arrives.",
-      "syn": "convey",
-      "ant": "hold",
-      "cats": [
-        "C1"
+        "C1",
+        "Hard"
       ]
     },
     {
@@ -25042,17 +24733,6 @@
       "ant": "Whole"
     },
     {
-      "en": "Remorse",
-      "hi": "पश्चाताप",
-      "meaning": "Deep regret or guilt for a wrong committed.",
-      "sentence": "The thief showed no remorse for stealing from the elderly couple.",
-      "syn": "regret",
-      "ant": "indifference",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
       "en": "renaissance",
       "hi": "पुनर्जागरण",
       "meaning": "The revival of art and literature under the influence of classical models in the 14th–16th centuries.",
@@ -25089,17 +24769,6 @@
       "sentence": "The school building was renovated last year.",
       "syn": "Refurbish",
       "ant": "Damage"
-    },
-    {
-      "en": "Renowned",
-      "hi": "प्रसिद्ध",
-      "meaning": "Known or talked about by many people; famous.",
-      "sentence": "She is a renowned scientist known for her groundbreaking cancer research.",
-      "syn": "fame",
-      "ant": "unknown",
-      "cats": [
-        "C1"
-      ]
     },
     {
       "en": "Repeal",
@@ -25329,17 +24998,6 @@
       "sentence": "There has been a recent resurgence of interest in classical music.",
       "syn": "renewal",
       "ant": "failure",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "retain",
-      "hi": "बनाए रखना",
-      "meaning": "Continue to have something; keep possession of.",
-      "sentence": "Taking notes helps students retain information from lectures.",
-      "syn": "maintain",
-      "ant": "release",
       "cats": [
         "C1"
       ]
@@ -25588,17 +25246,6 @@
       "sentence": "The truck bounced along the rough, unpaved mountain road.",
       "syn": "coarse",
       "ant": "smooth",
-      "cats": [
-        "C1"
-      ]
-    },
-    {
-      "en": "rowdy",
-      "hi": "हुड़दंगी",
-      "meaning": "Noisy and disorderly; a disorderly person.",
-      "sentence": "Security was called to remove a group of rowdy spectators.",
-      "syn": "boisterous",
-      "ant": "compliant",
       "cats": [
         "C1"
       ]
@@ -27979,6 +27626,17 @@
       ]
     },
     {
+      "en": "Accumulate",
+      "hi": "संचय करना",
+      "meaning": "To gather together or acquire an increasing number or quantity of.",
+      "sentence": "Dust began to accumulate on the unused furniture.",
+      "syn": "Amass, Gather, Acquire",
+      "ant": "Disperse, Squandered, Scatter",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Acumen",
       "hi": "कुशाग्र बुद्धि 2",
       "meaning": "The ability to make good judgements and take quick decisions",
@@ -28044,6 +27702,18 @@
       "ant": "Incompetent, Clumsy",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Adulation",
+      "hi": "अत्यधिक प्रशंसा / चापलूसी",
+      "meaning": "Obsequious flattery; excessive admiration or praise",
+      "sentence": "The young pop star was surrounded by the adulation of millions of fans.",
+      "syn": "flattery",
+      "ant": "criticism",
+      "cats": [
+        "C1",
+        "2026 words"
       ]
     },
     {
@@ -28278,6 +27948,17 @@
       ]
     },
     {
+      "en": "Barrier",
+      "hi": "बाधा",
+      "meaning": "A fence or other obstacle that prevents movement or access.",
+      "sentence": "Language should never be a barrier to learning new things.",
+      "syn": "Bound",
+      "ant": "Opening",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Beseech",
       "hi": "विनती करना",
       "meaning": "Ask someone urgently and fervently to do something; implore; entreat.",
@@ -28306,6 +27987,17 @@
       "sentence": "He told us a bizarre story about seeing a UFO in his backyard.",
       "syn": "Odd, Weird, Unusual",
       "ant": "Usual, Ordinary",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Blend",
+      "hi": "मिश्रण",
+      "meaning": "Mix together; combine; form a harmonious combination",
+      "sentence": "Blend the flour and sugar together before adding the milk.",
+      "syn": "Merge, Fusion",
+      "ant": "Separate",
       "cats": [
         "C1"
       ]
@@ -28459,6 +28151,17 @@
       ]
     },
     {
+      "en": "Chide",
+      "hi": "डाँटना",
+      "meaning": "Scold or rebuke",
+      "sentence": "The teacher gently chided the student for arriving late.",
+      "syn": "Rebuke, Scold",
+      "ant": "Applaud",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Chronic",
       "hi": "दीर्घकालिक",
       "meaning": "(Of an illness) persisting for a long time or constantly recurring",
@@ -28572,6 +28275,17 @@
       "sentence": "Every citizen must comply with traffic regulations.",
       "syn": "Obey",
       "ant": "Oppose, Challenge, Deny, Disobey, Resist",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Compose",
+      "hi": "रचना करना",
+      "meaning": "Write or create (a work of art, especially music or poetry)",
+      "sentence": "Mozart began to compose music at a very young age.",
+      "syn": "Collect",
+      "ant": "Raze",
       "cats": [
         "C1"
       ]
@@ -28825,6 +28539,28 @@
       ]
     },
     {
+      "en": "Depict",
+      "hi": "वर्णन करना",
+      "meaning": "Show or represent by a drawing, painting, or other art form.",
+      "sentence": "The movie depicts the struggle of farmers.",
+      "syn": "characterize",
+      "ant": "hide",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Deplete",
+      "hi": "कम करना",
+      "meaning": "Use up the supply or resources of.",
+      "sentence": "Overfishing can quickly deplete local fish populations.",
+      "syn": "reduce",
+      "ant": "restore",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "desert",
       "hi": "परित्याग करना",
       "meaning": "Arid land; leave someone who needs or counts on you; abandon.",
@@ -28920,6 +28656,17 @@
       "sentence": "A strong gust of wind will dishevel your hair.",
       "syn": "clutter",
       "ant": "tidy",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "disillusioned",
+      "hi": "भ्रम दूर होना",
+      "meaning": "Disappointed in someone or something that one discovers to be less good than one had believed.",
+      "sentence": "Many voters felt disillusioned after unkept promises.",
+      "syn": "disenchanted",
+      "ant": "enthusiastic",
       "cats": [
         "C1"
       ]
@@ -29081,6 +28828,17 @@
       ]
     },
     {
+      "en": "Ennui",
+      "hi": "ऊब",
+      "meaning": "A feeling of listlessness and dissatisfaction arising from a lack of occupation or excitement.",
+      "sentence": "Picking up a new hobby helped cure his afternoon ennui.",
+      "syn": "boredom",
+      "ant": "excitement",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Enrage",
       "hi": "क्रोधित करना",
       "meaning": "Make someone very angry.",
@@ -29109,6 +28867,17 @@
       "sentence": "Try not to evade direct questions during the interview.",
       "syn": "avoid",
       "ant": "confront",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "excited",
+      "hi": "उत्तेजित",
+      "meaning": "Very enthusiastic and eager.",
+      "sentence": "The kids were excited about the upcoming school trip.",
+      "syn": "eager",
+      "ant": "bored",
       "cats": [
         "C1"
       ]
@@ -29147,12 +28916,34 @@
       ]
     },
     {
+      "en": "extinct",
+      "hi": "विलुप्त",
+      "meaning": "No longer in existence.",
+      "sentence": "Conservation programs work to keep endangered species from becoming extinct.",
+      "syn": "non-existent",
+      "ant": "alive",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "extract",
       "hi": "निकालना",
       "meaning": "Remove or take out; obtain from a substance by chemical or mechanical action.",
       "sentence": "Essential oil is extracted from crushed lavender flowers.",
       "syn": "withdraw",
       "ant": "insert",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Extricate",
+      "hi": "मुक्त करना",
+      "meaning": "Free someone or something from a constraint or difficulty.",
+      "sentence": "It took hours to extricate the truck from deep mud.",
+      "syn": "free",
+      "ant": "entangle",
       "cats": [
         "C1"
       ]
@@ -29241,6 +29032,17 @@
       ]
     },
     {
+      "en": "inexpensive",
+      "hi": "सस्ता",
+      "meaning": "Not costing a lot of money.",
+      "sentence": "They found an inexpensive hotel near the train station.",
+      "syn": "cheap",
+      "ant": "dear",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Iniquity",
       "hi": "अन्याय / पाप",
       "meaning": "Immoral or grossly unfair behaviour",
@@ -29293,6 +29095,17 @@
       ]
     },
     {
+      "en": "Irascible",
+      "hi": "चिड़चिड़ा",
+      "meaning": "Having or showing a tendency to be easily angered",
+      "sentence": "My irascible neighbor complains about every little noise.",
+      "syn": "irritable",
+      "ant": "amiable",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "Itinerant",
       "hi": "घुमंतू / भ्रमणकारी",
       "meaning": "Traveling from place to place",
@@ -29312,12 +29125,56 @@
       ]
     },
     {
+      "en": "liability",
+      "hi": "देनदारी",
+      "meaning": "The state of being responsible for something, especially by law",
+      "sentence": "The company accepted full liability for the shipping delay.",
+      "syn": "debt",
+      "ant": "asset",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "liberate",
+      "hi": "मुक्त करना",
+      "meaning": "Set free; release from bondage or imprisonment; free from oppression",
+      "sentence": "The soldiers fought bravely to liberate the occupied territory.",
+      "syn": "free",
+      "ant": "bind",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "logical",
       "hi": "तार्किक",
       "meaning": "Of or according to the rules of logic or formal argument",
       "sentence": "She presented a clear and logical argument during the debate.",
       "syn": "rational",
       "ant": "contradictory",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "magnificent",
+      "hi": "भव्य",
+      "meaning": "Impressively beautiful, elaborate, or extravagant; striking",
+      "sentence": "The view of the valley from the mountaintop was magnificent.",
+      "syn": "splendid, grand, glorious",
+      "ant": "modest, dreadful",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "mean",
+      "hi": "नीच",
+      "meaning": "Unkind, spiteful, or unfair; as a verb, intend to convey or refer to (a particular thing); signify",
+      "sentence": "It was mean of him to laugh at his friend's mistake.",
+      "syn": "greedy",
+      "ant": "noble, generous",
       "cats": [
         "C1"
       ]
@@ -29334,6 +29191,29 @@
       ]
     },
     {
+      "en": "Meticulous",
+      "hi": "अत्यंत सावधान / सूक्ष्मदर्शी",
+      "meaning": "Showing great attention to detail; very careful and precise",
+      "sentence": "The researcher was meticulous in recording experimental data.",
+      "syn": "thorough",
+      "ant": "careless",
+      "cats": [
+        "C1",
+        "2026 words"
+      ]
+    },
+    {
+      "en": "modern",
+      "hi": "आधुनिक",
+      "meaning": "Relating to the present or recent times as opposed to the remote past",
+      "sentence": "Modern technology has transformed how people communicate globally.",
+      "syn": "new, current",
+      "ant": "ancient",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "object / objection",
       "hi": "आपत्ति करना",
       "meaning": "A material thing that can be seen and touched; as a verb, to express or feel disapproval or opposition",
@@ -29342,6 +29222,18 @@
       "ant": "assent, approve",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Obstinate",
+      "hi": "जिद्दी / हठी",
+      "meaning": "Stubbornly refusing to change one's opinion or chosen course of action",
+      "sentence": "The trespasser remained obstinate despite repeated warnings.",
+      "syn": "stubborn",
+      "ant": "flexible",
+      "cats": [
+        "C1",
+        "2026 words"
       ]
     },
     {
@@ -29379,12 +29271,123 @@
       ]
     },
     {
+      "en": "placate",
+      "hi": "शांत करना / मनाना",
+      "meaning": "To make someone less angry or hostile",
+      "sentence": "The airline offered meal vouchers to placate delayed passengers.",
+      "syn": "appease",
+      "ant": "infuriate",
+      "cats": [
+        "C1",
+        "2026 words"
+      ]
+    },
+    {
+      "en": "potential",
+      "hi": "क्षमता",
+      "meaning": "Capable of becoming or developing into something in the future.",
+      "sentence": "The young player has the potential to become a world champion.",
+      "syn": "possible",
+      "ant": "lacking",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "proficient",
+      "hi": "कुशल",
+      "meaning": "Competent or skilled in doing or using something.",
+      "sentence": "She is proficient in three languages, including English and French.",
+      "syn": "Skilled, Expert, Competent, Adept, Accomplished",
+      "ant": "clumsy",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "prompt",
+      "hi": "शीघ्र",
+      "meaning": "Done without delay; immediate.",
+      "sentence": "Thank you for your prompt reply to my email.",
+      "syn": "immediate",
+      "ant": "sluggish",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "rejoice",
+      "hi": "आनंदित होना",
+      "meaning": "Feel or show great joy or delight.",
+      "sentence": "Fans took to the streets to rejoice after their team won the championship.",
+      "syn": "exult",
+      "ant": "lament",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "relay",
+      "hi": "आगे भेजना",
+      "meaning": "Receive and pass on information.",
+      "sentence": "Please relay this urgent message to the director as soon as he arrives.",
+      "syn": "convey",
+      "ant": "hold",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Remorse",
+      "hi": "पश्चाताप",
+      "meaning": "Deep regret or guilt for a wrong committed.",
+      "sentence": "The thief showed no remorse for stealing from the elderly couple.",
+      "syn": "regret",
+      "ant": "indifference",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "Renowned",
+      "hi": "प्रसिद्ध",
+      "meaning": "Known or talked about by many people; famous.",
+      "sentence": "She is a renowned scientist known for her groundbreaking cancer research.",
+      "syn": "fame",
+      "ant": "unknown",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "retain",
+      "hi": "बनाए रखना",
+      "meaning": "Continue to have something; keep possession of.",
+      "sentence": "Taking notes helps students retain information from lectures.",
+      "syn": "maintain",
+      "ant": "release",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
       "en": "retrieve",
       "hi": "वापस पाना",
       "meaning": "Get or bring something back; regain possession of.",
       "sentence": "The dog ran across the field to retrieve the thrown ball.",
       "syn": "recover",
       "ant": "damage",
+      "cats": [
+        "C1"
+      ]
+    },
+    {
+      "en": "rowdy",
+      "hi": "हुड़दंगी",
+      "meaning": "Noisy and disorderly; a disorderly person.",
+      "sentence": "Security was called to remove a group of rowdy spectators.",
+      "syn": "boisterous",
+      "ant": "compliant",
       "cats": [
         "C1"
       ]
