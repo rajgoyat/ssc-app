@@ -21,6 +21,17 @@
       ]
     },
     {
+      "en": "A lot of / Lots of",
+      "hi": "बहुत ज्यादा",
+      "meaning": "A large amount or number of something.",
+      "sentence": "I saved a lot of money with those coupons.",
+      "syn": "plenty of, a great deal of",
+      "ant": "little of, few",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "A part",
       "hi": "हिस्सा",
       "meaning": "One of the pieces into which something can be divided.",
@@ -158,12 +169,34 @@
       "ant": "Adore"
     },
     {
+      "en": "Abide by",
+      "hi": "पालन करना",
+      "meaning": "Obey or comply with a rule, law, or decision.",
+      "sentence": "Every student had to abide by the rules of the hostel.",
+      "syn": "comply with, adhere to",
+      "ant": "violate, break",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "ability",
       "hi": "क्षमता",
       "meaning": "The quality or state of being able.",
       "sentence": "She has a natural ability to solve complex mathematical problems.",
       "syn": "skill",
       "ant": "inability"
+    },
+    {
+      "en": "Ability in",
+      "hi": "योग्यता या क्षमता",
+      "meaning": "Power or capability to do something.",
+      "sentence": "He shows great ability in mathematics.",
+      "syn": "skill in, aptitude for",
+      "ant": "inability in, incompetence",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Abject",
@@ -293,6 +326,17 @@
       "ant": "Lack"
     },
     {
+      "en": "Abound in / with",
+      "hi": "भरा हुआ होना",
+      "meaning": "Exist in large numbers or amounts.",
+      "sentence": "India abounds in minerals.",
+      "syn": "teem with, be rich in",
+      "ant": "lack, be deficient in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Abridge",
       "hi": "संक्षिप्त करना",
       "meaning": "To shorten a book, film, or text without losing the sense",
@@ -376,12 +420,34 @@
       "ant": "distracted"
     },
     {
+      "en": "Absorbed in",
+      "hi": "डूबा हुआ होना या लगा होना",
+      "meaning": "Deeply engrossed or occupied in thought or activity.",
+      "sentence": "She was seen absorbed in studies.",
+      "syn": "engrossed in, immersed in",
+      "ant": "distracted from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Abstain",
       "hi": "परहेज़ करना / दूर रहना",
       "meaning": "To restrain oneself from doing or enjoying something",
       "sentence": "He decided to abstain from alcohol. (Usne alcohol se door rehne/parhez karne ka faisla kiya.)",
       "syn": "Refrain",
       "ant": "Indulge"
+    },
+    {
+      "en": "Abstain from",
+      "hi": "बंद कर देना, परहेज करना",
+      "meaning": "Not to do something, especially something enjoyable.",
+      "sentence": "He took a vow to abstain from alcohol.",
+      "syn": "refrain from, desist from",
+      "ant": "indulge in, partake of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Abstemious",
@@ -451,6 +517,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Accede to",
+      "hi": "स्वीकार कर लेना",
+      "meaning": "Agree to a demand, request or treaty.",
+      "sentence": "The authorities did not accede to the strikers' demands.",
+      "syn": "agree to, consent to",
+      "ant": "refuse, reject",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -578,6 +655,17 @@
       "ant": "Reject"
     },
     {
+      "en": "Accompanied by",
+      "hi": "साथ में होना",
+      "meaning": "Go somewhere with someone as a companion.",
+      "sentence": "I was accompanied by my best friend.",
+      "syn": "escorted by, attended by",
+      "ant": "alone, unaccompanied",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Accomplice",
       "hi": "सह-अपराधी 9 (3)",
       "meaning": "A person who helps another commit a crime; a partner in crime",
@@ -663,6 +751,17 @@
       ]
     },
     {
+      "en": "Accustomed to",
+      "hi": "अभ्यस्त, आदी",
+      "meaning": "Customary; usual; used to something.",
+      "sentence": "I am accustomed to talking to foreigners.",
+      "syn": "used to, habituated to",
+      "ant": "unaccustomed to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Acerbic",
       "hi": "कड़वा (स्वभाव या भाषा में) 1 (1)",
       "meaning": "Sharp and bitter in speech or temperament",
@@ -710,6 +809,17 @@
       "ant": "Stranger"
     },
     {
+      "en": "Acquaintance with",
+      "hi": "परिचय होना",
+      "meaning": "Knowledge or experience of something/someone.",
+      "sentence": "He has no acquaintance with Karan.",
+      "syn": "familiarity with",
+      "ant": "ignorance of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Acquiesce",
       "hi": "चुपचाप सहमत होना",
       "meaning": "To accept something reluctantly but without protest",
@@ -753,6 +863,17 @@
       ]
     },
     {
+      "en": "Acquit of",
+      "hi": "दोषमुक्त करना",
+      "meaning": "To decide that someone is not guilty.",
+      "sentence": "He was acquitted of all the charges against him.",
+      "syn": "exonerate from, clear of",
+      "ant": "convict of, charge with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Acquittal",
       "hi": "दोषमुक्त किया जाना 1 (1)",
       "meaning": "A judgement that a person is not guilty of the crime they were charged with",
@@ -761,6 +882,17 @@
       "ant": "conviction",
       "cats": [
         "A0 - A1 OWS"
+      ]
+    },
+    {
+      "en": "Acquitted of",
+      "hi": "बरी होना, दोषमुक्त",
+      "meaning": "Freed from a criminal charge by a verdict of not guilty.",
+      "sentence": "He has been acquitted of all the charges.",
+      "syn": "cleared of, exonerated",
+      "ant": "convicted of",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -814,6 +946,17 @@
       ]
     },
     {
+      "en": "Act upon",
+      "hi": "के अनुसार कार्य करना",
+      "meaning": "Take action according to or in the light of advice/information.",
+      "sentence": "You should act upon his advice.",
+      "syn": "follow, comply with",
+      "ant": "ignore, disregard",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Actionable",
       "hi": "कानूनी कार्यवाही करने योग्य",
       "meaning": "Giving cause for legal proceedings",
@@ -841,6 +984,17 @@
       "ant": "Resist"
     },
     {
+      "en": "Adapt to",
+      "hi": "अनुकूल बनाना",
+      "meaning": "Become adjusted to new conditions.",
+      "sentence": "A large organization can be slow to adapt to change.",
+      "syn": "adjust to, acclimatize",
+      "ant": "resist, maladjust",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Addict",
       "hi": "नशेड़ी 2 (1)",
       "meaning": "A person who is unable to stop using a harmful substance",
@@ -858,6 +1012,17 @@
       "sentence": "He became addicted to video games during the holidays.",
       "syn": "dependent",
       "ant": "unaccustomed"
+    },
+    {
+      "en": "Addicted to",
+      "hi": "लत होना, आदत होना",
+      "meaning": "Physically and mentally dependent on a particular substance or habit.",
+      "sentence": "He became addicted to alcohol very quickly.",
+      "syn": "hooked on, dependent on",
+      "ant": "free from, averse to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Addition",
@@ -936,6 +1101,17 @@
       "sentence": "Ensure you get adequate rest before taking the exam.",
       "syn": "sufficient",
       "ant": "inadequate"
+    },
+    {
+      "en": "Adjacent to",
+      "hi": "नजदीक या बगल में",
+      "meaning": "Very near, next to, or touching.",
+      "sentence": "They lived in a house adjacent to the railway.",
+      "syn": "next to, adjoining",
+      "ant": "distant from, remote from",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Adjourn",
@@ -1437,6 +1613,17 @@
       ]
     },
     {
+      "en": "Affection for",
+      "hi": "प्रेम लगाव",
+      "meaning": "A gentle feeling of fondness or liking.",
+      "sentence": "He has no affection for him.",
+      "syn": "fondness for, attachment to",
+      "ant": "hatred for, dislike",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Affidavit",
       "hi": "शपथ पत्र 1 (3)",
       "meaning": "A written statement confirmed by oath, for use as evidence in court",
@@ -1487,6 +1674,17 @@
       ]
     },
     {
+      "en": "Afflicted with",
+      "hi": "पीड़ित होना",
+      "meaning": "Grievously affected especially by disease.",
+      "sentence": "Rohan is afflicted with cancer.",
+      "syn": "suffering from, stricken with",
+      "ant": "healthy, relieved",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Affliction",
       "hi": "यातना / सताना",
       "meaning": "Something that causes pain or suffering.",
@@ -1520,6 +1718,17 @@
       "sentence": "There is no need to be afraid of the dark.",
       "syn": "scared",
       "ant": "brave"
+    },
+    {
+      "en": "Afraid of",
+      "hi": "डरा हुआ होना",
+      "meaning": "Feeling fear or anxiety; frightened.",
+      "sentence": "He is afraid of darkness.",
+      "syn": "scared of, frightened of",
+      "ant": "brave, fearless of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Aftermath",
@@ -1688,6 +1897,61 @@
       "ant": "Industrial"
     },
     {
+      "en": "Agree to + plan/point/idea",
+      "hi": "योजना/विचार पर सहमत होना",
+      "meaning": "Consent to do something that has been suggested by another person.",
+      "sentence": "I agree to this plan.",
+      "syn": "consent to, accede to",
+      "ant": "reject, refuse",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Agree with",
+      "hi": "सहमत होना",
+      "meaning": "To think that something is acceptable or share the same opinion with a person.",
+      "sentence": "He will agree with you.",
+      "syn": "concur with, side with",
+      "ant": "disagree with, differ with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Agree with (healthful)",
+      "hi": "आपके लिए अनुकूल या स्वास्थ्यप्रद होना",
+      "meaning": "Be suitable or beneficial for someone's health or digestion.",
+      "sentence": "This climate agrees with me.",
+      "syn": "suit, be good for",
+      "ant": "disagree with, upset",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Agree with + person",
+      "hi": "किसी व्यक्ति से सहमत होना",
+      "meaning": "Have the same opinion about something as another person.",
+      "sentence": "I agree with my friend.",
+      "syn": "concur with",
+      "ant": "disagree with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Agree with the facts",
+      "hi": "तथ्यों के अनुरूप या सुसंगत होना",
+      "meaning": "Be consistent with the facts.",
+      "sentence": "The story agrees with the facts.",
+      "syn": "match, correspond to",
+      "ant": "contradict",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "agreeable",
       "hi": "स्वीकार्य / सहमत",
       "meaning": "Willing to do something or allow something.",
@@ -1750,6 +2014,17 @@
       "sentence": "He suffers from a chronic ailment.",
       "syn": "Illness",
       "ant": "Health"
+    },
+    {
+      "en": "Aim at",
+      "hi": "मकसद होना, निशाना साधना",
+      "meaning": "Point or direct at a target; have the intention of achieving.",
+      "sentence": "You should aim at achieving your goals.",
+      "syn": "aspire to, target",
+      "ant": "neglect, disregard",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Aisle",
@@ -1829,6 +2104,17 @@
       "ant": "dowry",
       "cats": [
         "A0 - A1 OWS"
+      ]
+    },
+    {
+      "en": "All over",
+      "hi": "हर जगह / पूरी तरह समाप्त होना",
+      "meaning": "Everywhere or completely finished.",
+      "sentence": "It is all over between us.",
+      "syn": "everywhere, finished",
+      "ant": "nowhere, ongoing",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -2018,6 +2304,17 @@
       "sentence": "He remained aloof from office gossip.",
       "syn": "Distant",
       "ant": "Sociable"
+    },
+    {
+      "en": "Aloof from",
+      "hi": "दूर रहना, अलग-थलग",
+      "meaning": "Stay away from bad company or remain detached.",
+      "sentence": "He kept himself aloof from all bad friends.",
+      "syn": "detached from, apart from",
+      "ant": "involved in, friendly with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Already",
@@ -2366,6 +2663,17 @@
       ]
     },
     {
+      "en": "Amuse at / mock at / laugh at",
+      "hi": "मजाक उड़ाना, हंसना",
+      "meaning": "Find something funny or ridicule someone.",
+      "sentence": "Everyone was greatly amused at this awkward behaviour.",
+      "syn": "ridicule, jeer at",
+      "ant": "praise, admire",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "amusement",
       "hi": "मनोरंजन / आनंद",
       "meaning": "The feeling caused by something that makes you laugh or entertains you.",
@@ -2488,6 +2796,28 @@
       "ant": "none"
     },
     {
+      "en": "Angry at / with",
+      "hi": "गुस्सा होना",
+      "meaning": "Feeling strong annoyance ('at' something, 'with' someone).",
+      "sentence": "He is really angry with me for upsetting her.",
+      "syn": "furious with, annoyed at",
+      "ant": "pleased with, happy",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Angry/indignant/vexed/irritated with (person) / at (thing)",
+      "hi": "गुस्सा होना",
+      "meaning": "Use 'with' for a person and 'at' for a thing/action.",
+      "sentence": "He was indignant at the injustice done to him. / He was angry with her.",
+      "syn": "annoyed with/at, furious with/at",
+      "ant": "pleased with/at",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Anguish",
       "hi": "तीव्र पीड़ा",
       "meaning": "Severe mental or physical pain",
@@ -2537,6 +2867,17 @@
       "sentence": "The company will announce its annual results tomorrow.",
       "syn": "declare",
       "ant": "conceal"
+    },
+    {
+      "en": "Annoyed with",
+      "hi": "किसी व्यक्ति से नाराज या चिढ़ा हुआ होना",
+      "meaning": "Slightly angry or irritated with somebody.",
+      "sentence": "Jaideep was annoyed with his students for turning up late.",
+      "syn": "irritated with, vexed with",
+      "ant": "pleased with, delighted",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "annoying",
@@ -2612,6 +2953,17 @@
       "sentence": "She raised her hand to give the correct answer.",
       "syn": "reply",
       "ant": "question"
+    },
+    {
+      "en": "Answerable to",
+      "hi": "व्यक्ति/संस्था के प्रति जवाबदेह",
+      "meaning": "Required to explain or justify one's action to someone.",
+      "sentence": "He is answerable to parliament for his decisions.",
+      "syn": "accountable to, responsible to",
+      "ant": "unaccountable to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Antagonist",
@@ -2703,6 +3055,17 @@
       "cats": [
         "Normal",
         "A0 - A1 OWS"
+      ]
+    },
+    {
+      "en": "Antidote to",
+      "hi": "विनाशक, विषहर औषधि",
+      "meaning": "A medicine taken or given to counteract a particular poison.",
+      "sentence": "There is no antidote to it.",
+      "syn": "remedy for, cure for",
+      "ant": "poison, toxin",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -2900,6 +3263,28 @@
       "ant": "Authentic"
     },
     {
+      "en": "Apologize for",
+      "hi": "किसी बात के लिए क्षमा मांगना",
+      "meaning": "Express regret for a specific mistake or offense.",
+      "sentence": "I must apologize for disturbing you like this.",
+      "syn": "express regret for",
+      "ant": "justify, defend",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Apologize to + person",
+      "hi": "व्यक्ति से क्षमा मांगना",
+      "meaning": "Express regret to someone for something that one has done wrong.",
+      "sentence": "He apologized to me.",
+      "syn": "say sorry to",
+      "ant": "insult, offend",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Apostate",
       "hi": "धर्म या विश्वास को त्यागने वाला व्यक्ति 7 (4)",
       "meaning": "A person who renounces religious or political beliefs",
@@ -2980,6 +3365,17 @@
       "ant": "Original"
     },
     {
+      "en": "Appetite for",
+      "hi": "चाव होना, भूख होना",
+      "meaning": "A strong desire or liking for something.",
+      "sentence": "I can understand his appetite for adventure.",
+      "syn": "craving for, hunger for",
+      "ant": "aversion to, distaste for",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "applause",
       "hi": "प्रशंसा करना",
       "meaning": "Praise expressed by clapping.",
@@ -3002,6 +3398,28 @@
       "sentence": "The practical application of this theory requires advanced tools.",
       "syn": "implementation",
       "ant": "inactivity"
+    },
+    {
+      "en": "Apply for",
+      "hi": "के लिए आवेदन देना",
+      "meaning": "Make a formal application or request for a job/post.",
+      "sentence": "He applied for the post of clerk.",
+      "syn": "request, put in for",
+      "ant": "withdraw from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Apply to",
+      "hi": "को आवेदन देना",
+      "meaning": "Submit a formal application to a person or authority.",
+      "sentence": "He applied to the manager.",
+      "syn": "address to, submit to",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Apposite",
@@ -3108,6 +3526,17 @@
       ]
     },
     {
+      "en": "Apprised of",
+      "hi": "सूचित करना",
+      "meaning": "Informed or told about something.",
+      "sentence": "The parents were apprised of their son's injuries.",
+      "syn": "informed of, notified of",
+      "ant": "kept ignorant of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Approbation",
       "hi": "अनुमोदन / स्वीकृति",
       "meaning": "Approval or praise",
@@ -3124,12 +3553,34 @@
       "ant": "inappropriate"
     },
     {
+      "en": "Approve of",
+      "hi": "सहमत होना, मंजूरी देना",
+      "meaning": "Officially agree to or accept as satisfactory.",
+      "sentence": "I approved of his proposal.",
+      "syn": "endorse, favor",
+      "ant": "disapprove of, reject",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Aptitude",
       "hi": "योग्यता / रुझान",
       "meaning": "A natural ability or talent for something",
       "sentence": "He has a great aptitude for mathematics.",
       "syn": "Talent",
       "ant": "Inability"
+    },
+    {
+      "en": "Aptitude for",
+      "hi": "रुझान या योग्यता",
+      "meaning": "A natural ability to do something.",
+      "sentence": "My friend has great aptitude for politics.",
+      "syn": "talent for, flair for",
+      "ant": "inability in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "aquarium",
@@ -3376,6 +3827,39 @@
       "ant": "Advance"
     },
     {
+      "en": "Arrive at (building, room, event)",
+      "hi": "छोटे स्थान या कार्यक्रम पर पहुंचना",
+      "meaning": "Reach a specific place, building, or conclusion.",
+      "sentence": "We arrived at the station on time.",
+      "syn": "reach",
+      "ant": "depart from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Arrive in (City, Country)",
+      "hi": "बड़े शहर या देश में पहुंचना",
+      "meaning": "Reach a large geographical area like a city or country.",
+      "sentence": "They arrived in India early in the morning.",
+      "syn": "reach",
+      "ant": "leave",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Arrive on",
+      "hi": "पहुंचना (प्लेटफार्म पर)",
+      "meaning": "The platform on which the train is scheduled to arrive.",
+      "sentence": "The train is expected to arrive in a few minutes on platform number two.",
+      "syn": "reach",
+      "ant": "depart from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "arrogance",
       "hi": "अहंकार",
       "meaning": "The quality of being arrogant; overbearing pride.",
@@ -3586,6 +4070,17 @@
       "ant": "Deny"
     },
     {
+      "en": "Ashamed of",
+      "hi": "शर्मिंदा होना",
+      "meaning": "Embarrassed or guilty because of one's actions or characteristics.",
+      "sentence": "I am ashamed of you.",
+      "syn": "embarrassed by, humiliated by",
+      "ant": "proud of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Asperity",
       "hi": "कठोरता / रूखापन",
       "meaning": "Harshness of tone or manner",
@@ -3699,6 +4194,17 @@
       "sentence": "The bill received the President's assent.",
       "syn": "Approval",
       "ant": "Dissent"
+    },
+    {
+      "en": "Assent to",
+      "hi": "सहमति देना",
+      "meaning": "Express approval or agreement.",
+      "sentence": "The Prime Minister assented to the change.",
+      "syn": "agree to, consent to",
+      "ant": "dissent from, refuse",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Assert",
@@ -3824,12 +4330,34 @@
       "ant": "prove"
     },
     {
+      "en": "Assurance of",
+      "hi": "आश्वासन",
+      "meaning": "A positive declaration intended to give confidence; a promise.",
+      "sentence": "She gave them no assurance of her support.",
+      "syn": "guarantee of, promise of",
+      "ant": "doubt of, uncertainty",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Assure",
       "hi": "आश्वासन देना",
       "meaning": "To guarantee.",
       "sentence": "I can assure you that the files are backed up.",
       "syn": "reassure",
       "ant": "alarm"
+    },
+    {
+      "en": "Astonished at",
+      "hi": "आश्चर्य होना",
+      "meaning": "Greatly surprised or impressed; amazed.",
+      "sentence": "His father was amazed at his behavior.",
+      "syn": "amazed at, stunned at",
+      "ant": "unimpressed, unsurprised",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "astonishment",
@@ -3914,6 +4442,17 @@
       ]
     },
     {
+      "en": "At (point of time)",
+      "hi": "निश्चित समय पर",
+      "meaning": "Used before a specific or exact point of time.",
+      "sentence": "The flight will land at seven this morning.",
+      "syn": "precisely at",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "atheist",
       "hi": "नास्तिक 19 (7)",
       "meaning": "One who does not believe in the existence of God",
@@ -3932,6 +4471,17 @@
       "sentence": "He worked hard to atone for his past errors.",
       "syn": "Compensate",
       "ant": "Offend"
+    },
+    {
+      "en": "Atone for",
+      "hi": "प्रायश्चित करना",
+      "meaning": "Make amends or reparation for a sin or mistake.",
+      "sentence": "A human sacrifice to atone for the sin.",
+      "syn": "make amends for, expiate",
+      "ant": "sin, offend",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "atonement",
@@ -3964,6 +4514,28 @@
       "sentence": "The enemy launched an unexpected attack at dawn.",
       "syn": "assault",
       "ant": "defense"
+    },
+    {
+      "en": "Attend to",
+      "hi": "ध्यान देना",
+      "meaning": "Deal with or pay attention to something.",
+      "sentence": "All the students should attend to their lessons.",
+      "syn": "pay attention to, focus on",
+      "ant": "ignore, neglect",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Attend upon",
+      "hi": "सेवा करना",
+      "meaning": "Wait on or serve someone.",
+      "sentence": "He has many workers attending upon him.",
+      "syn": "serve, wait on",
+      "ant": "neglect, ignore",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Attenuate",
@@ -4200,6 +4772,17 @@
       "ant": "None"
     },
     {
+      "en": "Avail of",
+      "hi": "लाभ उठाना",
+      "meaning": "Use or take advantage of an opportunity or available resource (takes reflexive pronoun).",
+      "sentence": "You should avail yourself of every opportunity.",
+      "syn": "take advantage of, utilize",
+      "ant": "waste, miss",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Avalanche",
       "hi": "हिमस्खलन",
       "meaning": "A mass of snow rushing down a mountain; a sudden flood",
@@ -4230,6 +4813,17 @@
       "sentence": "She is averse to taking unnecessary risks.",
       "syn": "Unwilling",
       "ant": "Eager"
+    },
+    {
+      "en": "Averse to",
+      "hi": "विमुख या विरोधी होना",
+      "meaning": "Having a strong dislike of or opposition to something.",
+      "sentence": "Few people are averse to the idea of a free holiday.",
+      "syn": "opposed to, reluctant to",
+      "ant": "keen on, inclined to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Aversion",
@@ -4307,6 +4901,17 @@
       "ant": "Deny"
     },
     {
+      "en": "Aware of",
+      "hi": "जागरूक होना",
+      "meaning": "Well informed about something.",
+      "sentence": "Most people are aware of the dangers of sun bathing.",
+      "syn": "conscious of, informed about",
+      "ant": "ignorant of, unaware",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "awful",
       "hi": "भयानक",
       "meaning": "Extremely bad or unpleasant.",
@@ -4356,6 +4961,28 @@
       "sentence": "It is hurtful when someone you trust tries to backstab you.",
       "syn": "betray",
       "ant": "support"
+    },
+    {
+      "en": "Backward in",
+      "hi": "पिछड़ा हुआ",
+      "meaning": "Having made less progress than is normal or expected.",
+      "sentence": "The boy is backward in his studies.",
+      "syn": "slow in, behind in",
+      "ant": "advanced in, proficient in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Bad at",
+      "hi": "में कमजोर या खराब होना",
+      "meaning": "You are not successful or skilled at doing something.",
+      "sentence": "He is bad at playing cards.",
+      "syn": "inept at, poor at",
+      "ant": "good at, skilled at",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Bail",
@@ -4803,6 +5430,61 @@
       "ant": "N/A"
     },
     {
+      "en": "Be answerable for",
+      "hi": "किसी कार्य के लिए जवाबदेह होना",
+      "meaning": "To be responsible for something that happens.",
+      "sentence": "He should be answerable for his crime.",
+      "syn": "responsible for, liable for",
+      "ant": "exempt from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Be endowed with",
+      "hi": "संपन्न होना",
+      "meaning": "To have a particular quality or feature naturally.",
+      "sentence": "Some lucky people are endowed with both brains and beauty.",
+      "syn": "blessed with, gifted with",
+      "ant": "deprived of, lacking",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Be known to",
+      "hi": "परिचित होना",
+      "meaning": "Be recognized or familiar to someone (takes 'to' in passive voice, not 'by').",
+      "sentence": "He is known to me.",
+      "syn": "familiar to",
+      "ant": "unknown to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Be married to",
+      "hi": "किसी के साथ शादी होना (passive)",
+      "meaning": "Having a husband or wife (used in passive voice with 'to', whereas active 'marry' takes no preposition).",
+      "sentence": "He is married to her.",
+      "syn": "wedded to, united with",
+      "ant": "divorced from, single",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Be reconciled with",
+      "hi": "सुलह करना (व्यक्ति से)",
+      "meaning": "To become friendly again with a person.",
+      "sentence": "They were finally reconciled with each other.",
+      "syn": "make peace with, reunite with",
+      "ant": "fall out with, quarrel with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Beacon",
       "hi": "प्रकाश-स्तंभ / मार्गदर्शक",
       "meaning": "A light or signal serving as a guide or warning",
@@ -4839,6 +5521,17 @@
       ]
     },
     {
+      "en": "Bear with",
+      "hi": "सहन करना, धैर्य रखना",
+      "meaning": "Be patient or tolerant with someone or something.",
+      "sentence": "I can not bear with his weakness.",
+      "syn": "tolerate, put up with",
+      "ant": "reject, lose patience with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Beckon",
       "hi": "इशारे से बुलाना",
       "meaning": "To make a gesture to encourage someone to come nearer",
@@ -4869,6 +5562,28 @@
       "sentence": "The complicated rules befuddled the new players.",
       "syn": "Confuse",
       "ant": "Clarify"
+    },
+    {
+      "en": "Beg for / appeal for",
+      "hi": "मांगना, विनती करना",
+      "meaning": "Ask someone earnestly or humbly for something.",
+      "sentence": "He was begging for a piece of paper.",
+      "syn": "plead for, request",
+      "ant": "offer, give",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Beg pardon of",
+      "hi": "क्षमा मांगना",
+      "meaning": "Ask someone for forgiveness.",
+      "sentence": "He begged pardon of her.",
+      "syn": "apologize to, ask forgiveness of",
+      "ant": "offend",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Beguile",
@@ -4912,6 +5627,17 @@
       "sentence": "His calm face belied his inner anxiety.",
       "syn": "Contradict",
       "ant": "Confirm"
+    },
+    {
+      "en": "Believe in",
+      "hi": "में विश्वास होना",
+      "meaning": "Have faith in something or someone.",
+      "sentence": "He admitted that he believed in ghosts.",
+      "syn": "trust in, have faith in",
+      "ant": "disbelieve, doubt",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Belittle",
@@ -4962,6 +5688,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Belong to",
+      "hi": "से संबंधित होना",
+      "meaning": "Be the property of or a member of.",
+      "sentence": "This vehicle did not belong to him.",
+      "syn": "pertain to, be owned by",
+      "ant": "be separate from",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -5020,6 +5757,17 @@
       ]
     },
     {
+      "en": "Beneficial to",
+      "hi": "लाभदायक होना",
+      "meaning": "Resulting in good; favorable or advantageous.",
+      "sentence": "A stay in the country will be beneficial to his health.",
+      "syn": "advantageous to, helpful to",
+      "ant": "harmful to, injurious to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Benevolent",
       "hi": "परोपकारी / दयालु",
       "meaning": "Well-meaning and kindly",
@@ -5040,6 +5788,17 @@
       "ant": "Malignant, Wicked",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Bent on",
+      "hi": "तुला हुआ होना, दृढ़ निश्चयी",
+      "meaning": "Determined to do or have something.",
+      "sentence": "He is bent on doing it.",
+      "syn": "determined on, intent on",
+      "ant": "reluctant to, hesitant",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -5086,6 +5845,17 @@
       "ant": "Endowed"
     },
     {
+      "en": "Bereft of / Deprived of",
+      "hi": "कमी का होना, वंचित",
+      "meaning": "Not having something or feeling great loss.",
+      "sentence": "He was bereft of hopes.",
+      "syn": "deprived of, destitute of",
+      "ant": "endowed with, full of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Berth (N.)",
       "hi": "नौकरी",
       "meaning": "A job or position.",
@@ -5103,6 +5873,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Beset with",
+      "hi": "सताना, घेर लेना",
+      "meaning": "Having a lot of trouble or difficulties with something.",
+      "sentence": "His path was beset with difficulties.",
+      "syn": "plagued by, surrounded by",
+      "ant": "free from, aided by",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -5148,6 +5929,17 @@
       "sentence": "The happy couple announced their betrothed state to their families.",
       "syn": "engaged, affianced, fiance, promised",
       "ant": "unattached, single, divorced"
+    },
+    {
+      "en": "Beware of",
+      "hi": "सावधान रहना",
+      "meaning": "Be cautious and alert to risks or dangers.",
+      "sentence": "You should beware of dogs in this village.",
+      "syn": "be cautious of, watch out for",
+      "ant": "ignore, disregard",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Bewilder",
@@ -5385,6 +6177,17 @@
       "ant": "Perfection"
     },
     {
+      "en": "Blessed with",
+      "hi": "संपन्न होना, आशीर्वाद प्राप्त",
+      "meaning": "Endowed with; fortunate to have.",
+      "sentence": "May they blessed with a son!",
+      "syn": "endowed with, gifted with",
+      "ant": "deprived of, cursed with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Blew",
       "hi": "बहना",
       "meaning": "(of wind) move creating an air current, Past tense of 'blow'.",
@@ -5399,6 +6202,39 @@
       "sentence": "Unemployment is a blight on society.",
       "syn": "Scourge",
       "ant": "Blessing"
+    },
+    {
+      "en": "Blind in",
+      "hi": "एक आंख से अंधा",
+      "meaning": "Unable to see in one specific eye.",
+      "sentence": "He is blind in the right eye.",
+      "syn": "sightless in",
+      "ant": "sighted",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Blind of / Blind in / Blind to",
+      "hi": "अंधा होना (दोनों आंख / एक आंख / गलती के प्रति)",
+      "meaning": "'Blind of' (both eyes), 'Blind in' (one eye), 'Blind to' (faults/mistakes).",
+      "sentence": "He is blind to his mistake.",
+      "syn": "sightless, oblivious to",
+      "ant": "sighted, aware of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Blind to",
+      "hi": "अनदेखा करना, लापरवाह",
+      "meaning": "Unable or unwilling to perceive or understand faults.",
+      "sentence": "You should not be blind to your faults.",
+      "syn": "oblivious to, ignorant of",
+      "ant": "aware of, mindful of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Bliss",
@@ -5529,6 +6365,17 @@
       ]
     },
     {
+      "en": "Boast of",
+      "hi": "शेखी मारना",
+      "meaning": "Talk with excessive pride and self-satisfaction about one's achievements.",
+      "sentence": "He boasts of his knowledge.",
+      "syn": "brag about, crow over",
+      "ant": "be modest about",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Bohemian",
       "hi": "जीने की एक अपरंपरागत शैली",
       "meaning": "An eccentric manner of living",
@@ -5591,6 +6438,17 @@
       "sentence": "Employees received a year-end performance bonus for meeting their targets.",
       "syn": "extra payment, reward, dividend, incentive",
       "ant": "penalty, deduction, loss"
+    },
+    {
+      "en": "Books on",
+      "hi": "किसी विषय पर किताबें",
+      "meaning": "Books written about a particular subject.",
+      "sentence": "Five thousand rupees was allotted for the purchase of books on physics.",
+      "syn": "literature on",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Boomerang",
@@ -5658,6 +6516,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Born in / Born of",
+      "hi": "जगह में पैदा होना / माता-पिता से उत्पन्न",
+      "meaning": "'Born in' is used for place/family; 'Born of' is used for parents.",
+      "sentence": "He was born in India. / He was born of rich parents.",
+      "syn": "originated from",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -5810,6 +6679,17 @@
       "ant": "mend"
     },
     {
+      "en": "Break into",
+      "hi": "जबरदस्ती घुसना (चोरी आदि के लिए)",
+      "meaning": "Enter a building or place forcibly.",
+      "sentence": "The thief broke into her house last night.",
+      "syn": "burglarize, force entry into",
+      "ant": "exit, leave",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Breath",
       "hi": "सांस",
       "meaning": "Air inhaled and exhaled (noun).",
@@ -5949,6 +6829,17 @@
       "ant": "blonde"
     },
     {
+      "en": "Brush aside",
+      "hi": "उपेक्षा करना, हटा देना, नजर अंदाज करना",
+      "meaning": "Dismiss something/someone as being unimportant or not worthy.",
+      "sentence": "The chairperson brushed aside my suggestion.",
+      "syn": "dismiss, ignore",
+      "ant": "accept, consider",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Brusque",
       "hi": "रूखा / बेरुखी से",
       "meaning": "Abrupt or blunt to the point of rudeness",
@@ -6048,6 +6939,28 @@
       "sentence": "The rabbit darted quickly into its underground burrow.",
       "syn": "tunnel, den, hole, lair, warren",
       "ant": "N/A"
+    },
+    {
+      "en": "Busy with",
+      "hi": "व्यस्त होना",
+      "meaning": "Having a great deal to do; occupied.",
+      "sentence": "He is busy with his work.",
+      "syn": "occupied with, engaged in",
+      "ant": "idle, free",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "But for",
+      "hi": "के अलावा या यदि ... न होता तो",
+      "meaning": "Except for something or someone.",
+      "sentence": "All was silent but for the sound of the wind in the trees.",
+      "syn": "except for, were it not for",
+      "ant": "including, with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Buttress",
@@ -6158,6 +7071,28 @@
       "ant": "Happiness",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Call off",
+      "hi": "वापस बुलाना या रद्द करना",
+      "meaning": "Cancel an event or agreement.",
+      "sentence": "The strike has been called off.",
+      "syn": "cancel, abort",
+      "ant": "continue, schedule",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Call on",
+      "hi": "जाकर मिलना, सहायता मांगना",
+      "meaning": "Pay a visit to someone, or use someone/something as a source of help.",
+      "sentence": "He is planning to call on her today.",
+      "syn": "visit, appeal to",
+      "ant": "ignore, avoid",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -6368,6 +7303,17 @@
       "ant": "inability"
     },
     {
+      "en": "Capable of",
+      "hi": "सक्षम होना",
+      "meaning": "Having the ability, fitness, or quality necessary to do something.",
+      "sentence": "He is capable of doing this work.",
+      "syn": "competent at, able to",
+      "ant": "incapable of, inept at",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Capacity",
       "hi": "क्षमता",
       "meaning": "The ability to understand or do something.",
@@ -6385,6 +7331,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Capacity for",
+      "hi": "क्षमता",
+      "meaning": "The ability or power to do, experience, or understand something.",
+      "sentence": "I know about his capacity for learning English.",
+      "syn": "ability for, capability for",
+      "ant": "incapacity for",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -6489,6 +7446,17 @@
       "sentence": "Modern advancements in cardiology have dramatically improved heart surgeries.",
       "syn": "cardiac medicine, heart science",
       "ant": "N/A"
+    },
+    {
+      "en": "Care about",
+      "hi": "परवाह करना या महत्व देना",
+      "meaning": "To think something is important and to feel interested in it.",
+      "sentence": "I do not care about the expense.",
+      "syn": "be concerned about, mind",
+      "ant": "be indifferent to, neglect",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Career",
@@ -6702,6 +7670,17 @@
       "ant": "beneficial, fortunate, advantageous"
     },
     {
+      "en": "Cater for",
+      "hi": "सेवा करना, खिलाना",
+      "meaning": "Provide people with food and drink at a social event or gathering.",
+      "sentence": "My mother helped to cater for the party.",
+      "syn": "provide for, supply",
+      "ant": "neglect, starve",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Caucus",
       "hi": "बैठक / सभा जिसमें दल के नेता चुने जाते हैं",
       "meaning": "A local meeting of party members to select candidates, elect convention delegates",
@@ -6724,6 +7703,17 @@
       "sentence": "Scientists look for causal links rather than mere coincidence.",
       "syn": "causative",
       "ant": "resultant"
+    },
+    {
+      "en": "Cause for / of",
+      "hi": "कारण",
+      "meaning": "'Cause of' denotes the origin/reason of a result; 'Cause for' denotes justification/ground.",
+      "sentence": "What is the cause of this disease?",
+      "syn": "reason for, origin of",
+      "ant": "effect, result",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Caustic",
@@ -6967,6 +7957,17 @@
       ]
     },
     {
+      "en": "Certain of",
+      "hi": "विश्वास होना, निश्चित",
+      "meaning": "Able to be firmly relied on to happen or be the case.",
+      "sentence": "I am certain of my success.",
+      "syn": "sure of, confident of",
+      "ant": "uncertain of, doubtful of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Cessation",
       "hi": "समाप्ति / विराम",
       "meaning": "The stopping or ending of something",
@@ -7001,6 +8002,17 @@
       "sentence": "Farmers winnowed the harvested grain to separate wheat from chaff.",
       "syn": "husks, straw, dross, waste",
       "ant": "grain, core, seed"
+    },
+    {
+      "en": "Challenge to",
+      "hi": "चुनौती देना",
+      "meaning": "To invite someone to compete in a game or argument.",
+      "sentence": "Tina has challenged me to a game of poker.",
+      "syn": "dare, summon",
+      "ant": "accept, yield",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Change",
@@ -7042,6 +8054,39 @@
       "sentence": "Patients went into the hospital chapel to find a quiet space for prayer.",
       "syn": "shrine, sanctuary, small church, oratory",
       "ant": "N/A"
+    },
+    {
+      "en": "Charge against (noun)",
+      "hi": "के विरुद्ध आरोप",
+      "meaning": "A formal accusation made against someone.",
+      "sentence": "There is no charge against him.",
+      "syn": "accusation against, allegation",
+      "ant": "exoneration",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Charge with",
+      "hi": "आरोप लगाना",
+      "meaning": "Someone is accused of a crime.",
+      "sentence": "She is charged with murder.",
+      "syn": "accuse of, indict for",
+      "ant": "acquit of, absolve",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Charge with (verb)",
+      "hi": "आरोपित करना",
+      "meaning": "Formally accuse someone of something, especially an offense under law.",
+      "sentence": "The police charged him with murder.",
+      "syn": "accuse of, indict for",
+      "ant": "acquit of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Charisma",
@@ -7575,6 +8620,17 @@
       "ant": "N/A"
     },
     {
+      "en": "Close to",
+      "hi": "नजदीक होना या पास होना",
+      "meaning": "A very short distance away from; intimately connected.",
+      "sentence": "He is very close to me.",
+      "syn": "near to, adjacent to",
+      "ant": "far from, distant from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Clothes",
       "hi": "कपड़े",
       "meaning": "Garments worn to cover the body.",
@@ -7877,6 +8933,17 @@
       ]
     },
     {
+      "en": "Come about",
+      "hi": "घटना होना, घटित होना",
+      "meaning": "Take place or happen.",
+      "sentence": "Can you tell us more about how the project came about?",
+      "syn": "happen, occur",
+      "ant": "cease, stop",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Comma",
       "hi": "अल्पविराम",
       "meaning": "A punctuation mark used to separate words or phrases.",
@@ -8019,6 +9086,17 @@
       ]
     },
     {
+      "en": "Compare to / with",
+      "hi": "तुलना करना",
+      "meaning": "Estimate, measure, or note the similarity or dissimilarity between.",
+      "sentence": "This road is quite busy compared to/with others.",
+      "syn": "contrast with, liken to",
+      "ant": "separate",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Compassionate",
       "hi": "सहानुभूति",
       "meaning": "Feeling or showing sympathy and concern for others",
@@ -8039,6 +9117,17 @@
       "cats": [
         "Normal",
         "2026 words"
+      ]
+    },
+    {
+      "en": "Compatible with",
+      "hi": "अनुकूल",
+      "meaning": "Together without conflict or problems.",
+      "sentence": "The career structure here is not compatible with having a family.",
+      "syn": "consistent with, suited to",
+      "ant": "incompatible with, conflicting",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -8077,6 +9166,17 @@
       "ant": "guest, audience member"
     },
     {
+      "en": "Compete against/with",
+      "hi": "प्रतियोगिता करना",
+      "meaning": "To try to be more successful than someone or something else.",
+      "sentence": "It is difficult for a small shop to compete with/against the big supermarkets.",
+      "syn": "rival, contend with",
+      "ant": "cooperate with, surrender",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Competence",
       "hi": "योग्यता",
       "meaning": "The ability to do something successfully or efficiently",
@@ -8096,6 +9196,17 @@
       "ant": "Concerned, Dissatisfied, Discontented",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Complain against",
+      "hi": "शिकायत करना",
+      "meaning": "Express dissatisfaction or annoyance about someone.",
+      "sentence": "They complained against the student.",
+      "syn": "protest against, report",
+      "ant": "praise, commend",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -8166,6 +9277,39 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Compliment on",
+      "hi": "प्रशंसा करना",
+      "meaning": "Praise someone for something.",
+      "sentence": "He complimented Reeta on her appearance.",
+      "syn": "praise for, commend for",
+      "ant": "criticize for",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Compliment on / Congratulate on / Complement to",
+      "hi": "प्रशंसा करना / बधाई देना / पूरक होना",
+      "meaning": "'Compliment/Congratulate' take 'on', whereas 'Complement' takes 'to'.",
+      "sentence": "He complimented her on her appearance. / Local ale provides the perfect complement to fine food.",
+      "syn": "praise on, felicitate on",
+      "ant": "criticize for",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Comply with",
+      "hi": "पालन करना",
+      "meaning": "To act in agreement with another's wishes or to obey.",
+      "sentence": "You should comply with his request.",
+      "syn": "obey, abide by",
+      "ant": "defy, disobey",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -8291,6 +9435,17 @@
       "ant": "Disagree"
     },
     {
+      "en": "Condemn to",
+      "hi": "दंड देना",
+      "meaning": "Sentence someone to a particular punishment, especially death.",
+      "sentence": "The man was condemned to death.",
+      "syn": "sentence to, doom to",
+      "ant": "pardon, acquit",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Condescending",
       "hi": "अहंकारपूर्ण / नीचा दिखाने वाला",
       "meaning": "Behaving as though superior to others",
@@ -8326,6 +9481,17 @@
       "ant": "Unfavourable",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Conducive to",
+      "hi": "सहायक या अनुकूल होना",
+      "meaning": "Making a certain situation likely or possible, good for.",
+      "sentence": "Regular exercise is conducive to health.",
+      "syn": "beneficial to, helpful for",
+      "ant": "harmful to, detrimental",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -8373,6 +9539,28 @@
       "sentence": "She confided her worries to her sister.",
       "syn": "Entrust",
       "ant": "Conceal"
+    },
+    {
+      "en": "Confide in + person",
+      "hi": "राज बताना, विश्वास करना",
+      "meaning": "To tell personal things to someone whom one trusts.",
+      "sentence": "He often confides in me.",
+      "syn": "trust in, open up to",
+      "ant": "conceal from, distrust",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Confidence in",
+      "hi": "आत्मविश्वास होना",
+      "meaning": "The feeling or belief that one can rely on someone or something.",
+      "sentence": "You should have confidence in yourself.",
+      "syn": "trust in, faith in",
+      "ant": "distrust in, doubt in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Confident",
@@ -8611,6 +9799,17 @@
       "ant": "unconscious"
     },
     {
+      "en": "Conscious of",
+      "hi": "जागरूक होना",
+      "meaning": "Having knowledge of something.",
+      "sentence": "We are conscious of the extent of the problem.",
+      "syn": "aware of, mindful of",
+      "ant": "unaware of, oblivious",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Conscription",
       "hi": "अनिवार्य सैन्य सेवा",
       "meaning": "Compulsory enlistment for military service",
@@ -8706,6 +9905,17 @@
       "ant": "Insensitive",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Consist of",
+      "hi": "से मिलकर बना होना",
+      "meaning": "Be made of or formed from something.",
+      "sentence": "It is a simple dish to prepare, consisting of rice and vegetables.",
+      "syn": "comprise, be composed of",
+      "ant": "exclude",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -8897,12 +10107,34 @@
       "ant": "Concede"
     },
     {
+      "en": "Content with",
+      "hi": "संतुष्ट",
+      "meaning": "Pleased with your situation.",
+      "sentence": "You should be content with what you have.",
+      "syn": "satisfied with, pleased with",
+      "ant": "discontented with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Contented",
       "hi": "सामान्य रूप से जीवन से संतुष्ट",
       "meaning": "Someone who is satisfied with life in general",
       "sentence": "Living in his peaceful country cottage made him feel deeply contented.",
       "syn": "satisfied, content, pleased, happy",
       "ant": "discontented, dissatisfied, restless"
+    },
+    {
+      "en": "Contented with",
+      "hi": "संतुष्ट",
+      "meaning": "Feeling or expressing happiness or satisfaction.",
+      "sentence": "He is contented with his performance.",
+      "syn": "satisfied with, pleased with",
+      "ant": "discontented with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Contentious",
@@ -9026,12 +10258,34 @@
       ]
     },
     {
+      "en": "Contrary to",
+      "hi": "के विपरीत",
+      "meaning": "Opposite in nature, direction, or meaning.",
+      "sentence": "He is doing everything contrary to my directions.",
+      "syn": "opposite to, conflicting with",
+      "ant": "in accordance with, consistent with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Contrive",
       "hi": "रचना करना / जुगाड़ करना",
       "meaning": "To create or bring about by clever planning",
       "sentence": "He contrived a way to escape the meeting.",
       "syn": "Devise",
       "ant": "Ruin"
+    },
+    {
+      "en": "Control over",
+      "hi": "नियंत्रण होना",
+      "meaning": "The power to influence or direct people's behavior or the course of events.",
+      "sentence": "He should have control over his emotion.",
+      "syn": "command over, mastery over",
+      "ant": "helplessness",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Conundrum",
@@ -9128,6 +10382,17 @@
       ]
     },
     {
+      "en": "Convicted of",
+      "hi": "आरोपी होना, दोषी होना",
+      "meaning": "Declared guilty of a criminal offense by the verdict of a jury or judge.",
+      "sentence": "She was convicted of murder.",
+      "syn": "found guilty of",
+      "ant": "acquitted of, exonerated",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Conviction",
       "hi": "दृढ़ विश्वास / निश्चितता",
       "meaning": "A firmly held belief or opinion; certainty",
@@ -9195,6 +10460,17 @@
       "ant": "Unsupportive",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Cope with",
+      "hi": "से निपटना",
+      "meaning": "To deal effectively with something difficult.",
+      "sentence": "They can not cope with this technology.",
+      "syn": "manage, handle",
+      "ant": "fail at, succumb to",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -9503,6 +10779,17 @@
       "ant": "Rude, Discourteous, Impolite",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Courteous to",
+      "hi": "विनम्र होना",
+      "meaning": "Polite, respectful, or considerate in manner.",
+      "sentence": "He is courteous to his guests.",
+      "syn": "polite to, civil to",
+      "ant": "rude to, impolite to",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -10226,6 +11513,50 @@
       ]
     },
     {
+      "en": "Deaf to",
+      "hi": "अनसुना करना",
+      "meaning": "Unwilling to listen or pay attention to requests/advice.",
+      "sentence": "She was deaf to all his requests.",
+      "syn": "heedless of, indifferent to",
+      "ant": "attentive to, receptive to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Deal in",
+      "hi": "व्यापार करना",
+      "meaning": "To buy and sell particular goods as a business.",
+      "sentence": "He will deal in garments.",
+      "syn": "trade in, sell",
+      "ant": "boycott",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Deal out",
+      "hi": "बांटना",
+      "meaning": "To share something out among a group of people.",
+      "sentence": "The profits were dealt out among the investors.",
+      "syn": "distribute, apportion",
+      "ant": "collect, gather",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Deal with",
+      "hi": "निपटना",
+      "meaning": "To take action to do something, especially to solve a problem.",
+      "sentence": "I can deal with my problems.",
+      "syn": "handle, tackle",
+      "ant": "neglect, ignore",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Dear",
       "hi": "प्रिय, प्यारा",
       "meaning": "Beloved or cherished.",
@@ -10243,6 +11574,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Dear to",
+      "hi": "किसी के लिए प्रिय होना",
+      "meaning": "Loved by someone or important to someone.",
+      "sentence": "It was the subject that was very dear to me.",
+      "syn": "beloved by, precious to",
+      "ant": "hated by, despised by",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -10532,6 +11874,17 @@
       ]
     },
     {
+      "en": "Defend from / against",
+      "hi": "रक्षा करना",
+      "meaning": "Protect from harm or danger.",
+      "sentence": "The man defended her from all the charges.",
+      "syn": "protect from, shield from",
+      "ant": "attack, abandon",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Defer",
       "hi": "स्थगित करना",
       "meaning": "Put off (an action or event) to a later time; postpone; humble submission and respect",
@@ -10596,6 +11949,17 @@
       "sentence": "The diet is deficient in iron.",
       "syn": "Lacking",
       "ant": "Sufficient"
+    },
+    {
+      "en": "Deficient in",
+      "hi": "कमी होना",
+      "meaning": "Not having enough of a specified quality or ingredient.",
+      "sentence": "This dish is deficient in vitamins.",
+      "syn": "lacking in, short of",
+      "ant": "abundant in, rich in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Deficit",
@@ -10943,6 +12307,17 @@
       ]
     },
     {
+      "en": "Depend on",
+      "hi": "निर्भर करना",
+      "meaning": "Rely on someone or something for support.",
+      "sentence": "You have to depend on him to complete this work.",
+      "syn": "rely on, bank on",
+      "ant": "be independent of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Dependant",
       "hi": "आश्रित",
       "meaning": "A person who relies on another for support.",
@@ -11059,6 +12434,17 @@
       "sentence": "No child should be deprived of education.",
       "syn": "Withhold",
       "ant": "Provide"
+    },
+    {
+      "en": "Deprive of",
+      "hi": "वंचित करना",
+      "meaning": "Deny a person or place the possession or use of something.",
+      "sentence": "He is deprived of these facilities.",
+      "syn": "strip of, deny",
+      "ant": "provide with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Derelict",
@@ -11195,12 +12581,34 @@
       ]
     },
     {
+      "en": "Desire for",
+      "hi": "इच्छा होना",
+      "meaning": "A strong feeling of wanting to have something.",
+      "sentence": "He resisted public desires for choice in education.",
+      "syn": "wish for, longing for",
+      "ant": "apathy toward",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Desist",
       "hi": "रोक लगाना",
       "meaning": "To stop doing something; cease or abstain",
       "sentence": "The judge ordered the company to desist from polluting the river.",
       "syn": "cease, stop, refrain",
       "ant": "continue, persist, resume"
+    },
+    {
+      "en": "Desist from",
+      "hi": "बंद कर देना, परहेज करना",
+      "meaning": "Stop doing something; abstain from.",
+      "sentence": "The soldiers have been ordered to desist from firing their guns.",
+      "syn": "abstain from, cease",
+      "ant": "continue, persist in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Despair",
@@ -11380,6 +12788,28 @@
       ]
     },
     {
+      "en": "Devoid of",
+      "hi": "से रहित, खाली",
+      "meaning": "Free from or entirely lacking.",
+      "sentence": "He kept his voice devoid of emotion.",
+      "syn": "lacking in, free from",
+      "ant": "full of, replete with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Devoted to",
+      "hi": "भक्त होना, निष्ठावान",
+      "meaning": "Very loyal, given over to the display, study or discussion of.",
+      "sentence": "There is a museum devoted to her work.",
+      "syn": "dedicated to, loyal to",
+      "ant": "disloyal, indifferent",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Devour",
       "hi": "निगल जाना",
       "meaning": "To eat greedily or consume completely",
@@ -11478,12 +12908,111 @@
       ]
     },
     {
+      "en": "Die down",
+      "hi": "धीरे-धीरे कम होना",
+      "meaning": "To gradually become less strong.",
+      "sentence": "The wind will die down in the evening.",
+      "syn": "subside, diminish",
+      "ant": "intensify, escalate",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Die from",
+      "hi": "बाहरी कारण से मरना",
+      "meaning": "It is used when the cause of death lies outside the body (like overwork, wound, hunger).",
+      "sentence": "He died from overwork.",
+      "syn": "perish from",
+      "ant": "survive",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Die in an accident",
+      "hi": "दुर्घटना में मरना",
+      "meaning": "To lose one's life in an accidental event.",
+      "sentence": "He died in an accident when he was only ten.",
+      "syn": "perish accidentally",
+      "ant": "survive",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Die of",
+      "hi": "किसी बीमारी या आंतरिक कारण से मरना",
+      "meaning": "To die because of something when the cause of death lies within the body (like disease).",
+      "sentence": "My uncle died of Cancer.",
+      "syn": "perish from, succumb to",
+      "ant": "survive, recover from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Die off",
+      "hi": "एक-एक करके समाप्त होना या मरना",
+      "meaning": "(Of the members of a group) to stop living one by one until there are none left.",
+      "sentence": "The veterans of world war II are now old and gradually dying off.",
+      "syn": "die out, perish",
+      "ant": "thrive, survive",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Differ from",
+      "hi": "अलग होना",
+      "meaning": "To not be like something or someone else.",
+      "sentence": "His views differ from those of his parents.",
+      "syn": "vary from, diverge from",
+      "ant": "resemble, match",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Differ with",
+      "hi": "सहमत न होना",
+      "meaning": "To disagree with someone.",
+      "sentence": "I beg to differ with you on that point.",
+      "syn": "disagree with, oppose",
+      "ant": "agree with, concur with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Difference",
       "hi": "अंतर",
       "meaning": "The state of being dissimilar.",
       "sentence": "Find the difference between the two figures carefully.",
       "syn": "distinction",
       "ant": "similarity"
+    },
+    {
+      "en": "Difference between",
+      "hi": "अंतर होना",
+      "meaning": "A point or way in which people or things are dissimilar.",
+      "sentence": "Can you tell me the difference between butter and margarine?",
+      "syn": "distinction between",
+      "ant": "similarity between",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Difficulty in",
+      "hi": "कठिनाई होना",
+      "meaning": "The state or condition of being difficult or having trouble doing something.",
+      "sentence": "They had no difficulty in making friends.",
+      "syn": "trouble with, problem in",
+      "ant": "ease with, facility in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "diffidence",
@@ -11779,6 +13308,17 @@
       ]
     },
     {
+      "en": "Disgrace to",
+      "hi": "कलंक होना",
+      "meaning": "Loss of reputation or respect as the result of a dishonorable action.",
+      "sentence": "This student is a disgrace to his family.",
+      "syn": "shame to, stain on",
+      "ant": "honor to, pride of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Disgraceful",
       "hi": "शर्मनाक",
       "meaning": "An act that makes feel morally bad or ashamed",
@@ -11930,6 +13470,28 @@
       ]
     },
     {
+      "en": "Dispense with",
+      "hi": "छुटकारा पाना, के बिना काम चलाना",
+      "meaning": "To get rid of or stop using something.",
+      "sentence": "They have had to dispense with a lot of luxuries since Karan lost his job.",
+      "syn": "do without, get rid of",
+      "ant": "keep, retain",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Dispose of",
+      "hi": "छुटकारा पाना",
+      "meaning": "To get rid of someone or something.",
+      "sentence": "How did they dispose of the body?",
+      "syn": "get rid of, discard",
+      "ant": "keep, retain",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "dispute",
       "hi": "विवाद",
       "meaning": "A disagreement, argument, or debate; as a verb, argue about something; discuss heatedly.",
@@ -12035,6 +13597,17 @@
       "sentence": "There is a distinct difference in quality.",
       "syn": "Separate",
       "ant": "Similar"
+    },
+    {
+      "en": "Distinguish between",
+      "hi": "अंतर करना",
+      "meaning": "Differentiate between two things or people.",
+      "sentence": "He is colour blind and can not distinguish between red and green colour.",
+      "syn": "differentiate between, tell apart",
+      "ant": "confuse, mix up",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Distortion",
@@ -12334,6 +13907,17 @@
       ]
     },
     {
+      "en": "Dream of",
+      "hi": "सपना देखना",
+      "meaning": "Indulge in daydreams or fantasies about something greatly desired.",
+      "sentence": "I always dream of buying a new car for my father.",
+      "syn": "aspire to, long for",
+      "ant": "dread",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "dreary",
       "hi": "नीरस",
       "meaning": "Dull, bleak, and lifeless; depressing.",
@@ -12444,6 +14028,17 @@
       "ant": "paid"
     },
     {
+      "en": "Due to",
+      "hi": "कारण से",
+      "meaning": "Caused by or ascribable to.",
+      "sentence": "The accident was due to her negligence.",
+      "syn": "owing to, because of",
+      "ant": "regardless of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Duel",
       "hi": "द्वंद्वयुद्ध",
       "meaning": "A formal fight between two people.",
@@ -12537,6 +14132,17 @@
       "sentence": "Her duplicity was exposed when the two stories didn't match.",
       "syn": "Chicanery",
       "ant": "Honesty"
+    },
+    {
+      "en": "Dwell on",
+      "hi": "किसी बात पर सोचते या बोलते रहना",
+      "meaning": "To keep thinking or talking about something.",
+      "sentence": "She dwells too much on her past.",
+      "syn": "linger on, harp on",
+      "ant": "move on, forget",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Dwindle",
@@ -12973,6 +14579,17 @@
       ]
     },
     {
+      "en": "Eligible for",
+      "hi": "योग्य होना",
+      "meaning": "Having the right to do or obtain something; satisfying the appropriate conditions.",
+      "sentence": "You are eligible for this post.",
+      "syn": "qualified for, entitled to",
+      "ant": "ineligible for, disqualified",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "eliminate",
       "hi": "हटाना",
       "meaning": "Completely remove or get rid of something.",
@@ -13331,6 +14948,28 @@
       ]
     },
     {
+      "en": "Engaged in",
+      "hi": "व्यस्त होना",
+      "meaning": "Busy in something or involved in something.",
+      "sentence": "They have been engaged in a legal battle.",
+      "syn": "occupied with, involved in",
+      "ant": "idle, uninvolved",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Engaged to",
+      "hi": "सगाई होना",
+      "meaning": "Having agreed to marry someone.",
+      "sentence": "She was engaged to some guy in the army.",
+      "syn": "betrothed to",
+      "ant": "single, divorced",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Engaging",
       "hi": "आकर्षक / दिलचस्प",
       "meaning": "Interesting, pleasant, or attractive enough to hold someone's attention.\nKoi cheez jo itni interesting ya attractive ho ki attention banaye rakhe.",
@@ -13488,6 +15127,17 @@
       ]
     },
     {
+      "en": "Enter into",
+      "hi": "किसी समझौते या अनुबंध में शामिल होना",
+      "meaning": "Become involved in an agreement, contract, or discussion (no preposition for physical place).",
+      "sentence": "He entered into the contract.",
+      "syn": "engage in, undertake",
+      "ant": "withdraw from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "enthusiasm",
       "hi": "उत्साह",
       "meaning": "Intense and eager enjoyment, interest, or approval.",
@@ -13625,6 +15275,17 @@
       "sentence": "Try not to feel envious of others' pace; focus on yours.",
       "syn": "jealous",
       "ant": "content"
+    },
+    {
+      "en": "Envious of",
+      "hi": "ईर्ष्यापूर्ण",
+      "meaning": "Feeling or showing envy.",
+      "sentence": "You should not be envious of their happiness.",
+      "syn": "jealous of, resentful of",
+      "ant": "content with, admiring",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Ephemeral",
@@ -13817,6 +15478,17 @@
       ]
     },
     {
+      "en": "Eradicate from",
+      "hi": "किसी जगह या चीज़ से जड़ से खत्म करना",
+      "meaning": "To get rid of something completely or destroy something bad from a place.",
+      "sentence": "Smallpox has been eradicated from India.",
+      "syn": "eliminate, wipe out",
+      "ant": "establish, implant",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Erase",
       "hi": "मिटाना",
       "meaning": "To rub out writing",
@@ -13915,6 +15587,17 @@
       "ant": "Decrease"
     },
     {
+      "en": "Escape from",
+      "hi": "भाग जाना, बचना",
+      "meaning": "Break free from confinement or control.",
+      "sentence": "The thief escaped from the jail.",
+      "syn": "flee from, break out of",
+      "ant": "be captured, stay in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Eschew",
       "hi": "त्यागना / बचना",
       "meaning": "To deliberately avoid using or doing something",
@@ -13951,6 +15634,17 @@
       "ant": "unimportant",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Essential for / to",
+      "hi": "आवश्यक होना",
+      "meaning": "Necessary or needed.",
+      "sentence": "Water is essential to/for living things.",
+      "syn": "vital for, indispensable to",
+      "ant": "unnecessary for, optional",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -14400,6 +16094,17 @@
       ]
     },
     {
+      "en": "Exception to",
+      "hi": "से छूट प्राप्त होना, अपवाद",
+      "meaning": "Someone or something that is not included in a rule, group or list.",
+      "sentence": "There are exceptions to every rule.",
+      "syn": "exclusion from, anomaly",
+      "ant": "rule, norm",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Exceptionable",
       "hi": "आपत्तिजनक",
       "meaning": "Liable to objection or debate.",
@@ -14441,6 +16146,17 @@
       "sentence": "Spending excessively on non-essentials strains a budget.",
       "syn": "overly",
       "ant": "sparingly"
+    },
+    {
+      "en": "Exchange for",
+      "hi": "अदला-बदली करना",
+      "meaning": "Give something and receive something of the same kind in return.",
+      "sentence": "He exchanged the scooter for the car.",
+      "syn": "trade for, swap for",
+      "ant": "keep, retain",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "exclusive",
@@ -14530,6 +16246,17 @@
       "sentence": "Small farmers are exempt from this tax.",
       "syn": "Excused",
       "ant": "Liable"
+    },
+    {
+      "en": "Exempt from",
+      "hi": "राहत देना, मुक्त करना",
+      "meaning": "Free from an obligation or liability imposed on others.",
+      "sentence": "He was exempted from parade due to his illness.",
+      "syn": "excused from, freed from",
+      "ant": "subject to, liable to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "exhale",
@@ -14732,6 +16459,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Expert in",
+      "hi": "निपुण होना",
+      "meaning": "Having or involving authoritative knowledge or skill in a subject.",
+      "sentence": "He is expert in singing.",
+      "syn": "skilled in, proficient in",
+      "ant": "novice in, amateur",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -15011,6 +16749,17 @@
       ]
     },
     {
+      "en": "Fall through",
+      "hi": "नाकामयाब होना",
+      "meaning": "Come to nothing or to fail.",
+      "sentence": "The project fell through due to lack of money.",
+      "syn": "fail, miscarry",
+      "ant": "succeed, materialize",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Fallacious",
       "hi": "भ्रामक / गलत",
       "meaning": "Based on a mistaken belief or faulty reasoning",
@@ -15044,6 +16793,17 @@
       "sentence": "His voice faltered as he read the letter.",
       "syn": "Waver",
       "ant": "Persist"
+    },
+    {
+      "en": "Familiar to",
+      "hi": "परिचित होना",
+      "meaning": "Well known from long or close association.",
+      "sentence": "His name appears familiar to me.",
+      "syn": "known to, recognizable to",
+      "ant": "unfamiliar to, strange to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Famished",
@@ -15263,6 +17023,17 @@
       "ant": "failure"
     },
     {
+      "en": "Feed on",
+      "hi": "खाकर जीवित रहना",
+      "meaning": "Eat something regularly as a primary food source.",
+      "sentence": "They feed on rice.",
+      "syn": "live on, subsist on",
+      "ant": "starve",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Feet",
       "hi": "पैर",
       "meaning": "The plural of 'foot'.",
@@ -15305,6 +17076,17 @@
       "sentence": "The couple enjoyed years of domestic felicity.",
       "syn": "Bliss",
       "ant": "Misery"
+    },
+    {
+      "en": "Fell into",
+      "hi": "गिर जाना, किसी स्थिति में पड़ना",
+      "meaning": "To go down quickly into something.",
+      "sentence": "He fell into the swimming pool.",
+      "syn": "dropped into, plunged into",
+      "ant": "climbed out of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Feminine",
@@ -15383,6 +17165,17 @@
       "ant": "Betrayal"
     },
     {
+      "en": "Filled with / Full of",
+      "hi": "भरा होना / भरा हुआ",
+      "meaning": "Containing as much or as many as is possible or normal.",
+      "sentence": "His bucket was full of water. / His bucket was filled with water.",
+      "syn": "packed with, brimming with",
+      "ant": "empty of, devoid of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Final",
       "hi": "अंतिम",
       "meaning": "Not to be changed.",
@@ -15417,6 +17210,17 @@
       "sentence": "Keep receipts for all financial transactions.",
       "syn": "monetary",
       "ant": "none"
+    },
+    {
+      "en": "Fined for",
+      "hi": "दण्डित करना",
+      "meaning": "Punish someone by making them pay a sum of money.",
+      "sentence": "He was fined for his mistake.",
+      "syn": "penalized for",
+      "ant": "rewarded for",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Finesse",
@@ -15685,6 +17489,28 @@
       "ant": "Dampen"
     },
     {
+      "en": "Fond of",
+      "hi": "पसंद होना, शौकीन",
+      "meaning": "Having an affection or liking for.",
+      "sentence": "I am fond of watching movies.",
+      "syn": "keen on, partial to",
+      "ant": "averse to, disliking",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Fondness for",
+      "hi": "लगाव या पसंद",
+      "meaning": "Affection or liking for someone or something.",
+      "sentence": "Her fondness for him is natural.",
+      "syn": "affection for, liking for",
+      "ant": "dislike for, aversion to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Forbear (V.)",
       "hi": "रोकना",
       "meaning": "To refrain or abstain from.",
@@ -15949,6 +17775,17 @@
       "ant": "Intentional"
     },
     {
+      "en": "Fortunate in / of",
+      "hi": "भाग्यशाली होना",
+      "meaning": "Favored by or involving good luck; lucky.",
+      "sentence": "I am fortunate in/of being a teacher.",
+      "syn": "lucky in, blessed with",
+      "ant": "unfortunate in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Forward",
       "hi": "आगे",
       "meaning": "Directed toward the front.",
@@ -16066,6 +17903,17 @@
       "sentence": "The court dismissed the frivolous petition.",
       "syn": "Trivial",
       "ant": "Serious"
+    },
+    {
+      "en": "From ... to ...",
+      "hi": "से ... तक",
+      "meaning": "Used to show the point where someone or something starts and ends.",
+      "sentence": "The show will run from 10am to 2pm.",
+      "syn": "between ... and ...",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Frugal",
@@ -16337,6 +18185,17 @@
       "ant": "Irrelevant"
     },
     {
+      "en": "Get rid of",
+      "hi": "टालना, छुटकारा पाना",
+      "meaning": "Take action so as to be free of a troublesome or unwanted thing.",
+      "sentence": "Take it regularly and you will get rid of this disease.",
+      "syn": "dispose of, eliminate",
+      "ant": "keep, retain",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Ghastly",
       "hi": "अत्यंत अप्रिय या हानिकर",
       "meaning": "Frightful or horrible.",
@@ -16385,6 +18244,17 @@
       ]
     },
     {
+      "en": "Give away",
+      "hi": "दान करना या पुरस्कार बांटना",
+      "meaning": "Give something freely as a gift or donation.",
+      "sentence": "He was requested to give away the prizes to the winners.",
+      "syn": "donate, distribute",
+      "ant": "keep, withhold",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Glib",
       "hi": "चिकनी-चुपड़ी बातें करने वाला",
       "meaning": "Fluent but insincere or shallow in speech",
@@ -16428,6 +18298,50 @@
       "ant": "Soothe"
     },
     {
+      "en": "Go through",
+      "hi": "गुजरना, जांचना",
+      "meaning": "Undergo a difficult period or experience, or examine carefully.",
+      "sentence": "The country is going through a period of economic instability.",
+      "syn": "undergo, examine",
+      "ant": "avoid, skip",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Go through (endure)",
+      "hi": "मुश्किल दौर से गुजरना",
+      "meaning": "Undergo a difficult period or experience.",
+      "sentence": "The country is going through a period of economic instability.",
+      "syn": "experience, endure",
+      "ant": "avoid",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Go through (examine)",
+      "hi": "विधि पूर्वक तरीके से जांचना",
+      "meaning": "Search through or examine something especially methodically.",
+      "sentence": "She started to go through the bundle of letters.",
+      "syn": "inspect, scrutinize",
+      "ant": "skip, neglect",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Go/come to (destination)",
+      "hi": "कहीं जाना या आना",
+      "meaning": "To reach somewhere.",
+      "sentence": "He went to Mumbai alone.",
+      "syn": "travel to, head to",
+      "ant": "leave from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Goal",
       "hi": "लक्ष्य",
       "meaning": "An aim or desired result.",
@@ -16462,6 +18376,17 @@
       "sentence": "They led a quiet, godly life in the village.",
       "syn": "pious",
       "ant": "impious"
+    },
+    {
+      "en": "Good at",
+      "hi": "में अच्छा या निपुण होना",
+      "meaning": "If you are good at something, you are successful or skilled at doing it.",
+      "sentence": "He is very good at making stories.",
+      "syn": "adept at, skilled at",
+      "ant": "bad at, inept at",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Gorilla",
@@ -16567,6 +18492,17 @@
       ]
     },
     {
+      "en": "Grateful to",
+      "hi": "आभारी होना",
+      "meaning": "Showing or expressing thanks to someone.",
+      "sentence": "I am grateful to you for all that you have done.",
+      "syn": "thankful to, obliged to",
+      "ant": "ungrateful to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Gratify",
       "hi": "संतुष्ट करना",
       "meaning": "To give pleasure or satisfaction",
@@ -16619,6 +18555,17 @@
       "ant": "poor"
     },
     {
+      "en": "Greedy for",
+      "hi": "लालची होना",
+      "meaning": "Having or showing an intense and selfish desire for something.",
+      "sentence": "He is very greedy for money.",
+      "syn": "avaricious for, eager for",
+      "ant": "generous, content",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Gregarious",
       "hi": "मिलनसार / झुंड में रहने वाला",
       "meaning": "Fond of company; sociable",
@@ -16629,6 +18576,17 @@
         "Normal",
         "A0 - A1 OWS",
         "2026 words"
+      ]
+    },
+    {
+      "en": "Grief at",
+      "hi": "दुख होना",
+      "meaning": "Deep sorrow, especially that caused by someone's death.",
+      "sentence": "I felt grief at the death of my friend.",
+      "syn": "sorrow at, sadness at",
+      "ant": "joy at, delight at",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -16716,6 +18674,17 @@
       "ant": "none"
     },
     {
+      "en": "Guess at",
+      "hi": "अनुमान लगाना",
+      "meaning": "To try to imagine or estimate something.",
+      "sentence": "There are no photographs of him, so we can only guess at what he looks like.",
+      "syn": "estimate, surmise",
+      "ant": "know, verify",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Guild",
       "hi": "श्रेणी",
       "meaning": "An association of persons with similar interests or pursuits.",
@@ -16738,6 +18707,17 @@
       "sentence": "He felt a pang of guilt for missing the deadline.",
       "syn": "culpability",
       "ant": "innocence"
+    },
+    {
+      "en": "Guilty of",
+      "hi": "दोषी होना",
+      "meaning": "Responsible for a specified wrongdoing.",
+      "sentence": "She is guilty of murder.",
+      "syn": "culpable of",
+      "ant": "innocent of",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Gullible",
@@ -16846,6 +18826,17 @@
       "sentence": "Heavy rain hampered the rescue work.",
       "syn": "Obstruct",
       "ant": "Facilitate"
+    },
+    {
+      "en": "Hand over",
+      "hi": "सौंप देना",
+      "meaning": "Pass responsibility or control to someone else.",
+      "sentence": "He will soon hand over to a new director.",
+      "syn": "transfer, surrender",
+      "ant": "keep, retain",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Hangar",
@@ -17028,6 +19019,17 @@
       "ant": "disinherited"
     },
     {
+      "en": "Heir to",
+      "hi": "उत्तराधिकारी",
+      "meaning": "A person legally entitled to the property or rank of another on that person's death.",
+      "sentence": "His son is heir to the throne.",
+      "syn": "successor to, inheritor of",
+      "ant": "predecessor",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Hell",
       "hi": "नरक",
       "meaning": "A place of suffering or torment.",
@@ -17196,6 +19198,17 @@
       "ant": "Serious"
     },
     {
+      "en": "Hindrance to",
+      "hi": "बाधा, रुकावट",
+      "meaning": "Obstruction or obstacle to something or someone.",
+      "sentence": "Corruption is a standing hindrance to the nation's development.",
+      "syn": "obstacle to, impediment to",
+      "ant": "aid to, help to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Hire",
       "hi": "किराये पर लेना, नौकरी देना",
       "meaning": "To employ for payment.",
@@ -17351,6 +19364,17 @@
       "ant": "corrupt, deceptive",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Honest in",
+      "hi": "ईमानदार होना",
+      "meaning": "Free of deceit and untruthfulness; sincere in dealings.",
+      "sentence": "They should be honest in their dealings.",
+      "syn": "truthful in, upright in",
+      "ant": "dishonest in, deceitful",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -17817,6 +19841,28 @@
       ]
     },
     {
+      "en": "Ignorance of",
+      "hi": "अज्ञानता",
+      "meaning": "The state of being ignorant; lack of knowledge.",
+      "sentence": "The patients were kept in ignorance of what was wrong with them.",
+      "syn": "unawareness of, lack of knowledge",
+      "ant": "knowledge of, awareness of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Ill with",
+      "hi": "बीमार होना",
+      "meaning": "Suffering from an illness or disease.",
+      "sentence": "I know that your friend is ill with fever.",
+      "syn": "sick with, down with",
+      "ant": "well, healthy",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Illegible",
       "hi": "अपठनीय 15 (8)",
       "meaning": "Difficult or impossible to read",
@@ -18163,6 +20209,17 @@
       ]
     },
     {
+      "en": "Impossible for",
+      "hi": "किसी के लिए असंभव होना",
+      "meaning": "Not able to occur, exist, or be done by someone.",
+      "sentence": "Nothing is impossible for him.",
+      "syn": "unfeasible for, unattainable for",
+      "ant": "possible for, achievable for",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Impostor",
       "hi": "ढोंगी (खुद को कोई और बताकर धोखा देने वाला) 6 (1)",
       "meaning": "A person who dishonestly pretends to be someone else in order to deceive",
@@ -18209,6 +20266,17 @@
       "sentence": "He impugned the witness's credibility.",
       "syn": "Question",
       "ant": "Support"
+    },
+    {
+      "en": "In need of",
+      "hi": "की जरूरत होना",
+      "meaning": "Requiring something essential or helpful.",
+      "sentence": "He was in desperate need of medical care.",
+      "syn": "requiring, lacking",
+      "ant": "well-supplied with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Inadvertent",
@@ -18488,6 +20556,17 @@
       ]
     },
     {
+      "en": "Indifferent to",
+      "hi": "उदासीन होना",
+      "meaning": "Not thinking about or not interested in someone or something.",
+      "sentence": "How can you be so indifferent to what is going on?",
+      "syn": "apathetic, unconcerned",
+      "ant": "interested, concerned",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Indigenous",
       "hi": "स्वदेशी",
       "meaning": "Originating or occurring naturally in a particular place; native.",
@@ -18527,6 +20606,17 @@
       "ant": "pleased",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Indignant at",
+      "hi": "क्रोधित होना",
+      "meaning": "Feeling or showing anger or annoyance at something unfair.",
+      "sentence": "They were very indignant at the injustice done to him.",
+      "syn": "angry at, resentful of",
+      "ant": "pleased with, calm",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -18711,6 +20801,28 @@
       "ant": "Assume blindly"
     },
     {
+      "en": "Infer from",
+      "hi": "निष्कर्ष निकालना, अनुमान लगाना",
+      "meaning": "Deduce or conclude information from evidence and reasoning.",
+      "sentence": "What do you infer from her refusal?",
+      "syn": "deduce from, conclude from",
+      "ant": "misunderstand",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Infested with",
+      "hi": "से भरा या ग्रस्त होना (कीड़े-मकोड़ों आदि से)",
+      "meaning": "Be present in large numbers so as to cause damage or disease.",
+      "sentence": "The house is infested with Cockroaches.",
+      "syn": "overrun with, swarming with",
+      "ant": "free from, clear of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "infirm",
       "hi": "दुर्बल",
       "meaning": "Not physically or mentally strong, especially through age or illness.",
@@ -18750,6 +20862,17 @@
       "sentence": "The storm inflicted heavy damage on coastal crops.",
       "syn": "impose",
       "ant": "relieve"
+    },
+    {
+      "en": "Influence on / over / with",
+      "hi": "प्रभाव होना",
+      "meaning": "The capacity to have an effect on the character, development, or behavior of someone/something.",
+      "sentence": "He has no influence with the judge.",
+      "syn": "impact on, sway over",
+      "ant": "powerlessness",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Infringe",
@@ -18840,6 +20963,17 @@
       ]
     },
     {
+      "en": "Injurious to",
+      "hi": "हानिकारक होना",
+      "meaning": "Causing or likely to cause damage or harm.",
+      "sentence": "Cigarette is injurious to health.",
+      "syn": "harmful to, detrimental to",
+      "ant": "beneficial to, healthy",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Innate",
       "hi": "जन्मजात",
       "meaning": "Inborn; natural.",
@@ -18878,6 +21012,17 @@
       "ant": "reasonable, moderate, sensible",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Inquire of",
+      "hi": "पूछताछ करना",
+      "meaning": "To ask someone a question.",
+      "sentence": "The police inquired of his neighbors if they knew where he was.",
+      "syn": "ask, question",
+      "ant": "answer, reply",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -18952,6 +21097,17 @@
       "sentence": "He insinuated that the accounts were fake.",
       "syn": "Imply",
       "ant": "State"
+    },
+    {
+      "en": "Insist on",
+      "hi": "जोर देना",
+      "meaning": "Demand something forcefully, not accepting refusal.",
+      "sentence": "If you insist on doing it, I will have to leave this job.",
+      "syn": "persist in, demand",
+      "ant": "relent, yield",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Insolent",
@@ -19211,6 +21367,17 @@
       ]
     },
     {
+      "en": "Introduce to",
+      "hi": "परिचय कराना",
+      "meaning": "Make someone known by name to another in person.",
+      "sentence": "He introduced himself to the class.",
+      "syn": "present to, acquaint with",
+      "ant": "conceal from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "introvert",
       "hi": "अन्तर्मुखी व्यक्ति 8 (5)",
       "meaning": "A person more focused on their own thoughts than social interaction",
@@ -19332,6 +21499,17 @@
       "sentence": "An irate customer demanded a refund.",
       "syn": "Furious",
       "ant": "Calm"
+    },
+    {
+      "en": "Irrelevant to",
+      "hi": "अप्रासंगिक होना",
+      "meaning": "Not important or connected to someone/something.",
+      "sentence": "These documents are irrelevant to the present investigation.",
+      "syn": "unrelated to, immaterial to",
+      "ant": "relevant to, pertinent to",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "irreproachable",
@@ -19476,6 +21654,17 @@
       ]
     },
     {
+      "en": "Jeer at",
+      "hi": "मजाक उड़ाना",
+      "meaning": "Make rude and mocking remarks, typically in a loud voice.",
+      "sentence": "Some of the students jeered at him.",
+      "syn": "mock, scoff at",
+      "ant": "praise, applaud",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Jejune",
       "hi": "नीरस / बचकाना",
       "meaning": "Naive, simplistic, and superficial; dry and uninteresting",
@@ -19615,6 +21804,50 @@
       ]
     },
     {
+      "en": "Keep away from",
+      "hi": "दूर रहना",
+      "meaning": "Avoid going near or getting involved with something.",
+      "sentence": "We all should keep away from smoking.",
+      "syn": "avoid, steer clear of",
+      "ant": "approach, indulge in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Keep on",
+      "hi": "जारी रखना",
+      "meaning": "Continue to do something.",
+      "sentence": "He kept on moving.",
+      "syn": "continue, carry on",
+      "ant": "stop, cease",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Keep to",
+      "hi": "बने रहना, पालन करना",
+      "meaning": "Stay on a path or adhere to a rule/side.",
+      "sentence": "You should keep to the right.",
+      "syn": "stick to, follow",
+      "ant": "deviate from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Keep up",
+      "hi": "जारी रखना या बनाए रखना",
+      "meaning": "To maintain or sustain, or continue a course of action.",
+      "sentence": "Keep up the good work.",
+      "syn": "maintain, sustain",
+      "ant": "drop, abandon",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Kennel",
       "hi": "कुत्ता-घर 4 (3)",
       "meaning": "A small shelter for a dog",
@@ -19718,6 +21951,17 @@
       ]
     },
     {
+      "en": "Knock at",
+      "hi": "खटखटाना",
+      "meaning": "Strike a surface (like a door) noisily to attract attention.",
+      "sentence": "Someone knocked at the door.",
+      "syn": "tap at, rap on",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Knot",
       "hi": "गांठ, फंदा",
       "meaning": "A fastening made by tying a piece of string or rope.",
@@ -19735,6 +21979,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Know for certain",
+      "hi": "निश्चित रूप से पता होना",
+      "meaning": "Without any doubt.",
+      "sentence": "I know for certain that he will go there.",
+      "syn": "be sure, be positive",
+      "ant": "doubt, be unsure",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -19776,6 +22031,17 @@
       "ant": "Heal"
     },
     {
+      "en": "Lack in",
+      "hi": "कमी होना",
+      "meaning": "Be without or deficient in a quality (verb 'lack' takes no preposition, noun/participle 'lacking in').",
+      "sentence": "He is lacking in certain qualities.",
+      "syn": "be deficient in, want",
+      "ant": "abound in, possess",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "lackadaisical",
       "hi": "उदासीन",
       "meaning": "Lacking enthusiasm and determination; carelessly lazy",
@@ -19806,6 +22072,17 @@
       "ant": "abundance",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Lame in",
+      "hi": "लंगड़ा होना",
+      "meaning": "Unable to walk without difficulty as the result of an injury or illness affecting the leg or foot.",
+      "sentence": "I know the old man who is lame in the left leg.",
+      "syn": "limping in, crippled in",
+      "ant": "agile, nimble",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -19928,6 +22205,28 @@
       ]
     },
     {
+      "en": "Lead to",
+      "hi": "परिणामस्वरूप होना",
+      "meaning": "It causes that thing to happen or exist.",
+      "sentence": "Reducing speed limits should lead to fewer deaths on the roads.",
+      "syn": "result in, cause",
+      "ant": "prevent, stem from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Lean against",
+      "hi": "सहारा लेना",
+      "meaning": "Touching something as a support.",
+      "sentence": "He leaned against the wall.",
+      "syn": "rest against, prop against",
+      "ant": "stand upright",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Legacy",
       "hi": "विरासत",
       "meaning": "Something handed down from an ancestor or the past",
@@ -19952,6 +22251,28 @@
       "ant": "working, hurriedly",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Leisure for",
+      "hi": "फुरसत होना",
+      "meaning": "Free time available for ease and relaxation.",
+      "sentence": "They have no leisure for such things.",
+      "syn": "free time for",
+      "ant": "busyness",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Leniency to",
+      "hi": "उदारता या नरमी",
+      "meaning": "The fact or quality of being more merciful or tolerant than expected.",
+      "sentence": "They have no leniency to him.",
+      "syn": "mercy toward, tolerance",
+      "ant": "strictness, severity",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -20048,6 +22369,17 @@
       ]
     },
     {
+      "en": "Lie between",
+      "hi": "के बीच होना",
+      "meaning": "To be situated in the space separating two things.",
+      "sentence": "Nepal lies between India and China.",
+      "syn": "be situated between",
+      "ant": "be outside",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Lineage",
       "hi": "वंशावली / कुल",
       "meaning": "Descent from an ancestor; family or ancestral line",
@@ -20056,6 +22388,17 @@
       "ant": "descendants",
       "cats": [
         "2026 words"
+      ]
+    },
+    {
+      "en": "Listen to",
+      "hi": "सुनना",
+      "meaning": "Give one's attention to a sound or person.",
+      "sentence": "You should listen to me.",
+      "syn": "hear, heed",
+      "ant": "ignore, disregard",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -20086,6 +22429,28 @@
       "ant": "below, mean",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Long for",
+      "hi": "अभिलाषा रखना",
+      "meaning": "Have a strong wish or desire for something.",
+      "sentence": "The student longs for seeing his teacher.",
+      "syn": "yearn for, crave",
+      "ant": "despise, detest",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Look through",
+      "hi": "जांचना, सरसरी नजर डालना",
+      "meaning": "Examine or read something quickly.",
+      "sentence": "We looked through all the books.",
+      "syn": "examine, browse",
+      "ant": "overlook, ignore",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -20132,6 +22497,17 @@
       "ant": "fickle, treacherous",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Loyal to",
+      "hi": "वफादार",
+      "meaning": "Giving or showing firm and constant support or allegiance.",
+      "sentence": "I am loyal to my country.",
+      "syn": "faithful to, devoted to",
+      "ant": "disloyal to, treacherous",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -20487,6 +22863,17 @@
       "sentence": "There was only a marginal improvement.",
       "syn": "Slight",
       "ant": "Substantial"
+    },
+    {
+      "en": "Marry off",
+      "hi": "शादी करना",
+      "meaning": "Find a husband or wife for a son or daughter.",
+      "sentence": "She was married off to the local doctor by the age of 20.",
+      "syn": "wed, get married",
+      "ant": "divorce, separate",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Martial",
@@ -21129,6 +23516,17 @@
       ]
     },
     {
+      "en": "Muse about/on",
+      "hi": "विचार करना",
+      "meaning": "To think about something carefully and for a long time.",
+      "sentence": "I began to muse about/on the possibility of starting my own business.",
+      "syn": "ponder, contemplate",
+      "ant": "ignore, disregard",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "muster",
       "hi": "इकट्ठा करना",
       "meaning": "Assemble; collect; check the roll call; gather for inspection",
@@ -21247,6 +23645,17 @@
       "sentence": "We need consistent practice to build exam speed.",
       "syn": "requirement",
       "ant": "surplus"
+    },
+    {
+      "en": "Need for",
+      "hi": "जरूरत होना या आवश्यकता होना",
+      "meaning": "A situation in which something is necessary; necessity.",
+      "sentence": "I know that this is the basic human need for food.",
+      "syn": "requirement for, demand for",
+      "ant": "excess of, surplus",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Nefarious",
@@ -21560,6 +23969,17 @@
       ]
     },
     {
+      "en": "Obedient to",
+      "hi": "आज्ञाकारी होना",
+      "meaning": "Complying or willing to comply with an order or request.",
+      "sentence": "You should be obedient to your parents.",
+      "syn": "compliant with, dutiful to",
+      "ant": "disobedient to, rebellious",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Obeisance",
       "hi": "प्रणाम / आदरपूर्वक झुकना / श्रद्धा",
       "meaning": "Deferential respect; a gesture expressing deferential respect, such as a bow",
@@ -21596,6 +24016,28 @@
       ]
     },
     {
+      "en": "Object to",
+      "hi": "विरुद्ध होना, आपत्ति करना",
+      "meaning": "Say something to express one's opposition to or disagreement with something.",
+      "sentence": "They objected to his proposal.",
+      "syn": "oppose, protest against",
+      "ant": "agree to, approve of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Objection to",
+      "hi": "आपत्ति होना",
+      "meaning": "An expression or feeling of disapproval or opposition.",
+      "sentence": "I have no objection to what they have done with her.",
+      "syn": "opposition to, protest against",
+      "ant": "approval of, consent to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "objective",
       "hi": "उद्देश्य, तटस्थ भाव से",
       "meaning": "Something you plan to achieve; Based on real facts and not influenced by personal beliefs or feelings",
@@ -21615,6 +24057,17 @@
       "ant": "voluntary",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Obliged to",
+      "hi": "एहसानमंद होना",
+      "meaning": "Grateful to someone for a favor or service.",
+      "sentence": "They are obliged to him.",
+      "syn": "grateful to, indebted to",
+      "ant": "ungrateful to",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -21792,6 +24245,17 @@
       "ant": "natural, transparent",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Occupied with / busy with",
+      "hi": "व्यस्त होना",
+      "meaning": "Busy and active with a task.",
+      "sentence": "I am occupied with a lot of work. / The boy is busy with his homework.",
+      "syn": "engaged in, absorbed in",
+      "ant": "idle, unoccupied",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -22028,6 +24492,17 @@
       "ant": "Revoke"
     },
     {
+      "en": "Order (verb) + object / Order (noun) for",
+      "hi": "आदेश देना या मंगाना",
+      "meaning": "As a transitive verb 'order' takes no preposition; as a noun it takes 'for'.",
+      "sentence": "He ordered a cup of tea. / He placed an order for a cup of tea.",
+      "syn": "command, request",
+      "ant": "cancel",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Ornate",
       "hi": "अत्यधिक सजावटी / अलंकृत",
       "meaning": "Highly decorated with complex patterns or details",
@@ -22160,6 +24635,17 @@
       "sentence": "He was overwhelmed by their kindness.",
       "syn": "Overpower",
       "ant": "Underwhelm"
+    },
+    {
+      "en": "Overwhelmed with",
+      "hi": "अभिभूत होना, भावविभोर",
+      "meaning": "Inundated or overcome completely with emotion.",
+      "sentence": "I was overwhelmed with the joy of success.",
+      "syn": "overcome with, flooded with",
+      "ant": "unaffected by",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Pacifist",
@@ -22366,12 +24852,45 @@
       ]
     },
     {
+      "en": "Part from",
+      "hi": "किसी व्यक्ति से अलग होना",
+      "meaning": "Separation from somebody.",
+      "sentence": "When I parted from my mother, there were tears in my eyes.",
+      "syn": "separate from, leave",
+      "ant": "reunite with, join",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Partial to",
+      "hi": "पक्षपात करना या पसंद करना",
+      "meaning": "Having a liking for; favoring one side unfairly.",
+      "sentence": "This judge is partial to his clerks.",
+      "syn": "biased toward, fond of",
+      "ant": "impartial, unbiased",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Partisan",
       "hi": "पक्षपाती / दलगत",
       "meaning": "Strongly supporting a party or cause, often blindly",
       "sentence": "The report was criticised as partisan.",
       "syn": "Biased",
       "ant": "Neutral"
+    },
+    {
+      "en": "Pass off",
+      "hi": "गलत दिखाना, गुजरना",
+      "meaning": "Falsely represent, dismiss an awkward remark, or happen peacefully.",
+      "sentence": "The drink was packaged in champagne bottles and was being passed off as the real stuff.",
+      "syn": "misrepresent, go off",
+      "ant": "reveal, expose",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Pathetic",
@@ -22409,6 +24928,17 @@
       "ant": "usual, normal, common",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Peculiar to",
+      "hi": "विशेष होना",
+      "meaning": "Belonging exclusively to a particular person, place, or thing.",
+      "sentence": "This kind of life is peculiar to us.",
+      "syn": "unique to, characteristic of",
+      "ant": "common to, general",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -22753,6 +25283,17 @@
       ]
     },
     {
+      "en": "Persist in",
+      "hi": "करते रहना, कायम रखना",
+      "meaning": "To continue doing something firmly.",
+      "sentence": "He always persists in asking awkward questions.",
+      "syn": "persevere in, continue",
+      "ant": "quit, abandon",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Perspicacious",
       "hi": "कुशाग्र बुद्धि / सूक्ष्मदर्शी",
       "meaning": "Having keen insight and quick understanding; shrewd",
@@ -22971,6 +25512,17 @@
       ]
     },
     {
+      "en": "Pity for",
+      "hi": "दया होना",
+      "meaning": "The feeling of sorrow and compassion caused by the suffering of others.",
+      "sentence": "I feel pity for the poor.",
+      "syn": "compassion for, sympathy for",
+      "ant": "cruelty toward, indifference",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Placable",
       "hi": "शांत करने योग्य",
       "meaning": "Easily calmed or pacified",
@@ -23086,6 +25638,17 @@
       ]
     },
     {
+      "en": "Plot against",
+      "hi": "साजिश करना",
+      "meaning": "To make a secret plan to do something wrong or harmful.",
+      "sentence": "I can not believe that he is plotting against his friend.",
+      "syn": "conspire against, scheme against",
+      "ant": "support, defend",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Plunder",
       "hi": "लूटना",
       "meaning": "To steal goods, typically using force",
@@ -23113,6 +25676,17 @@
       "ant": "democracy",
       "cats": [
         "A0 - A1 OWS"
+      ]
+    },
+    {
+      "en": "Ply between",
+      "hi": "नियमित यात्रा करना",
+      "meaning": "Travel regularly over a particular route.",
+      "sentence": "This train regularly plies between Sonipat and Delhi.",
+      "syn": "run between, shuttle between",
+      "ant": "halt, stop",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -23248,6 +25822,17 @@
       "ant": "weak",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Pour into",
+      "hi": "समय आदि लगाना, डालना",
+      "meaning": "To spend a large amount of money, time, energy etc. on something, or pour liquid into a container.",
+      "sentence": "She has poured thousands of dollars into the business.",
+      "syn": "invest in, channel into",
+      "ant": "withdraw from, drain",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -23395,6 +25980,17 @@
       ]
     },
     {
+      "en": "Prepare for",
+      "hi": "तैयार होना या करना",
+      "meaning": "Make someone ready or able to deal with something.",
+      "sentence": "Schools should prepare children for life.",
+      "syn": "equip for, get ready for",
+      "ant": "neglect",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Preposterous",
       "hi": "बेतुका",
       "meaning": "Contrary to reason or common sense; utterly absurd or ridiculous.",
@@ -23414,6 +26010,39 @@
       "ant": "Hindsight"
     },
     {
+      "en": "Present at",
+      "hi": "उपस्थित होना (स्थान/कार्यक्रम पर)",
+      "meaning": "In a particular place or event.",
+      "sentence": "He presented the cheque at the bank.",
+      "syn": "submit at, attend",
+      "ant": "absent from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Present to",
+      "hi": "किसी व्यक्ति को भेंट/प्रस्तुत करना",
+      "meaning": "Give or award something to someone.",
+      "sentence": "She presented a mobile to her friend.",
+      "syn": "give to, offer to",
+      "ant": "take from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Present with",
+      "hi": "किसी व्यक्ति को किसी वस्तु से सम्मानित/भेंट करना",
+      "meaning": "Provide someone with something as a gift or award.",
+      "sentence": "I presented him with a new bike.",
+      "syn": "award with, gift with",
+      "ant": "deprive of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Presumable",
       "hi": "अनुमान योग्य / संभावित",
       "meaning": "Capable of being reasonably supposed or assumed to be true.\nJise available information ke basis par reasonably true maana ja sake.",
@@ -23428,6 +26057,17 @@
       "sentence": "The restaurant's pretentious menu described a simple salad in five sentences.",
       "syn": "Pompous",
       "ant": "Unassuming"
+    },
+    {
+      "en": "Prevail on/upon",
+      "hi": "मना लेना, राजी करना",
+      "meaning": "To ask or persuade someone to do something.",
+      "sentence": "They prevailed on/upon me to play a few tunes on the piano.",
+      "syn": "persuade, convince",
+      "ant": "dissuade, discourage",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Prevalent",
@@ -23446,6 +26086,28 @@
       "ant": "induce",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Prevent from",
+      "hi": "रोकना",
+      "meaning": "Keep something from happening or someone from doing something.",
+      "sentence": "You should have prevented her from boarding the running train.",
+      "syn": "stop from, prohibit from",
+      "ant": "allow to, encourage to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Pride in",
+      "hi": "घमंड, गर्व",
+      "meaning": "A feeling of deep pleasure or satisfaction derived from achievements.",
+      "sentence": "He has pride in his wealth.",
+      "syn": "boast in, satisfaction in",
+      "ant": "shame in, humility",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -23618,6 +26280,17 @@
       ]
     },
     {
+      "en": "Profit from",
+      "hi": "लाभ उठाना",
+      "meaning": "To earn money from something or to achieve an advantage.",
+      "sentence": "Many companies will profit from the fall in interest rates.",
+      "syn": "benefit from, gain",
+      "ant": "lose from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Profligate",
       "hi": "फिजूलखर्ची / अनैतिक",
       "meaning": "Recklessly extravagant or wasteful in the use of resources.",
@@ -23670,6 +26343,17 @@
       "ant": "permission",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Prohibit from",
+      "hi": "मना करना, रोकना",
+      "meaning": "Formally forbid someone from doing something.",
+      "sentence": "They are prohibited from entering the room.",
+      "syn": "forbid from, ban from",
+      "ant": "permit to, allow to",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -23862,6 +26546,28 @@
       ]
     },
     {
+      "en": "Proud of",
+      "hi": "गर्व होना",
+      "meaning": "Feeling deep pleasure or satisfaction as a result of achievements.",
+      "sentence": "I am proud of my students.",
+      "syn": "pleased with, honored by",
+      "ant": "ashamed of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Provide with",
+      "hi": "प्रदान करना",
+      "meaning": "Make available for use; supply someone with something.",
+      "sentence": "I provide my students with good facilities.",
+      "syn": "supply with, equip with",
+      "ant": "deprive of, withhold",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Provisional",
       "hi": "अस्थायी",
       "meaning": "Arranged for the present, possibly to be changed",
@@ -23990,6 +26696,28 @@
       "ant": "Retain"
     },
     {
+      "en": "Put out",
+      "hi": "बुझाना, बाहर निकालना",
+      "meaning": "Extinguish something that is burning; lay something out ready for use.",
+      "sentence": "The fireman managed to put out the fire.",
+      "syn": "extinguish, quench",
+      "ant": "ignite, light",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Put up with",
+      "hi": "सहना",
+      "meaning": "Tolerate or endure something unpleasant.",
+      "sentence": "I am too tired to put up with any nonsense.",
+      "syn": "tolerate, endure",
+      "ant": "reject, resist",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Pyrrhic",
       "hi": "अत्यधिक हानि उठाकर प्राप्त की गई (पारस्परिक विनाशकारी)",
       "meaning": "Won at too great a cost to have been worthwhile; mutually destructive",
@@ -24012,12 +26740,45 @@
       ]
     },
     {
+      "en": "Qualify for",
+      "hi": "योग्य करना, पात्र होना",
+      "meaning": "Be entitled to a particular benefit or position.",
+      "sentence": "He qualified himself for the post.",
+      "syn": "be eligible for",
+      "ant": "disqualify from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Quandary",
       "hi": "दुविधा",
       "meaning": "A state of uncertainty over a difficult choice\nkjhg",
       "sentence": "He was in a quandary about which offer to accept.",
       "syn": "Dilemma",
       "ant": "Certainty"
+    },
+    {
+      "en": "Quarrel over + thing",
+      "hi": "किसी बात/चीज पर झगड़ा करना",
+      "meaning": "Have an angry argument about a particular issue or object.",
+      "sentence": "We should not quarrel over petty things.",
+      "syn": "argue over, bicker over",
+      "ant": "agree on",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Quarrel with + person",
+      "hi": "व्यक्ति से झगड़ा करना",
+      "meaning": "Have an angry argument or disagreement with someone.",
+      "sentence": "You should not quarrel with them.",
+      "syn": "argue with, dispute with",
+      "ant": "agree with, reconcile with",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "quash",
@@ -24061,6 +26822,17 @@
       "ant": "uncomplaining",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Quick at",
+      "hi": "तेज या फुर्तीला होना",
+      "meaning": "Prompt to understand, think, or learn.",
+      "sentence": "You should be quick at doing it.",
+      "syn": "fast at, adept at",
+      "ant": "slow at",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -24451,6 +27223,17 @@
       ]
     },
     {
+      "en": "Reconcile to",
+      "hi": "परिस्थिति स्वीकार करना",
+      "meaning": "To accept the situation if it is unpleasant or painful because it can not be changed.",
+      "sentence": "He has reconciled himself to the loss of the election.",
+      "syn": "accept, resign oneself to",
+      "ant": "resist, rebel against",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Recondite",
       "hi": "जटिल",
       "meaning": "Of a subject or knowledge little known; abstruse.",
@@ -24470,6 +27253,17 @@
       "ant": "lost",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Recover from",
+      "hi": "ठीक होना",
+      "meaning": "To become completely well after an illness or injury.",
+      "sentence": "It took her a long time to recover from her heart operation.",
+      "syn": "recuperate from, heal from",
+      "ant": "relapse into, worsen",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -24681,6 +27475,17 @@
       ]
     },
     {
+      "en": "Relevant to",
+      "hi": "प्रासंगिक होना",
+      "meaning": "Closely connected or appropriate to what is being done or considered.",
+      "sentence": "Education should be relevant to the child's needs.",
+      "syn": "pertinent to, applicable to",
+      "ant": "irrelevant to, unrelated to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Relinquish",
       "hi": "त्यागना",
       "meaning": "Voluntarily cease to keep or claim; give up.",
@@ -24714,6 +27519,17 @@
       ]
     },
     {
+      "en": "Rely on",
+      "hi": "निर्भर रहना",
+      "meaning": "Depend on with full trust or confidence.",
+      "sentence": "You should not rely on him.",
+      "syn": "depend on, count on",
+      "ant": "distrust, doubt",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "remember",
       "hi": "याद करना",
       "meaning": "Have in or be able to bring to one's mind an awareness of someone or something from the past.",
@@ -24725,12 +27541,34 @@
       ]
     },
     {
+      "en": "Remind of",
+      "hi": "याद दिलाना",
+      "meaning": "Cause someone to remember someone or something.",
+      "sentence": "I remind him of his promise.",
+      "syn": "make remember, jog memory of",
+      "ant": "make forget",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Remnant",
       "hi": "अवशेष",
       "meaning": "A small remaining quantity of something",
       "sentence": "Only remnants of the old fort survive.",
       "syn": "Remainder",
       "ant": "Whole"
+    },
+    {
+      "en": "Remonstrate with",
+      "hi": "विरोध करना, उलाहना देना",
+      "meaning": "Make a forcefully reproachful protest.",
+      "sentence": "The more he remonstrated with the referee the worse the situation became.",
+      "syn": "protest to, object to",
+      "ant": "agree with, support",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "renaissance",
@@ -24790,6 +27628,17 @@
       "ant": "attract",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Repentant of",
+      "hi": "पछतावा होना",
+      "meaning": "Expressing or feeling sincere regret and remorse.",
+      "sentence": "You should be repentant of your mistake.",
+      "syn": "remorseful of, sorry for",
+      "ant": "unrepentant of",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -24954,6 +27803,17 @@
       ]
     },
     {
+      "en": "Resort to",
+      "hi": "सहारा लेना",
+      "meaning": "Turn to and adopt a course of action, especially an undesirable one.",
+      "sentence": "You should not resort to unfair means in the examination.",
+      "syn": "turn to, adopt",
+      "ant": "avoid, shun",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Respite",
       "hi": "विराम / राहत",
       "meaning": "A short period of rest from something difficult",
@@ -24968,6 +27828,28 @@
       "sentence": "The bride looked resplendent in red.",
       "syn": "Dazzling",
       "ant": "Dull"
+    },
+    {
+      "en": "Responsible for / to",
+      "hi": "जिम्मेदार होना",
+      "meaning": "Having an obligation to do something ('for' a thing, 'to' a person).",
+      "sentence": "They are responsible for the loss.",
+      "syn": "accountable for, answerable to",
+      "ant": "irresponsible, unaccountable",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Rest with",
+      "hi": "जिम्मेदारी या निर्णय निर्भर होना",
+      "meaning": "Be the responsibility or decision of someone.",
+      "sentence": "It rests with him to decide what to do now.",
+      "syn": "depend on, lie with",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Restive",
@@ -25088,6 +27970,17 @@
       "ant": "concealment",
       "cats": [
         "C1"
+      ]
+    },
+    {
+      "en": "Revenge for / against",
+      "hi": "बदला लेना",
+      "meaning": "Punishment inflicted in return for an injury or wrong ('for' a thing, 'against' a person).",
+      "sentence": "He wants revenge against his enemies.",
+      "syn": "retaliation, vengeance",
+      "ant": "forgiveness, pardon",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -25270,6 +28163,28 @@
       ]
     },
     {
+      "en": "Rule over",
+      "hi": "शासन करना",
+      "meaning": "Exercise ultimate power or authority over an area and its people.",
+      "sentence": "They ruled over the country.",
+      "syn": "govern, reign over",
+      "ant": "serve, submit to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Run over",
+      "hi": "कुचलना",
+      "meaning": "(Of a vehicle) knock a person or animal down and pass over their body.",
+      "sentence": "The boy was run over by the bus.",
+      "syn": "knock down, crush",
+      "ant": "miss, avoid",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Ruse",
       "hi": "चाल / छल",
       "meaning": "A trick intended to deceive someone",
@@ -25445,6 +28360,17 @@
       ]
     },
     {
+      "en": "Satisfied with",
+      "hi": "संतुष्ट होना",
+      "meaning": "Contented; pleased.",
+      "sentence": "They are satisfied with the result.",
+      "syn": "content with, pleased with",
+      "ant": "dissatisfied with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "savage",
       "hi": "बर्बर",
       "meaning": "Fierce, violent, and uncontrolled; wild; primitive; uncivilized.",
@@ -25610,12 +28536,56 @@
       "ant": "Lazy"
     },
     {
+      "en": "Seek for",
+      "hi": "तलाश करना",
+      "meaning": "Attempt to find something.",
+      "sentence": "They were seeking for a place.",
+      "syn": "search for, look for",
+      "ant": "ignore, neglect",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Sell by (unit)",
+      "hi": "इस इकाई (unit) से बेचना",
+      "meaning": "Items are measured and sold by a specific unit.",
+      "sentence": "Lemons are sold by the dozen in this market.",
+      "syn": "priced per unit",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Senior/junior/prior/prefer/inferior/superior to",
+      "hi": "से वरिष्ठ/कनिष्ठ/पहले/बेहतर होना",
+      "meaning": "Latin comparatives that always take 'to' instead of 'than'.",
+      "sentence": "I am superior to them. / I prefer tea to coffee.",
+      "syn": "above, preferable to",
+      "ant": "inferior to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Sensor",
       "hi": "इंद्रिय",
       "meaning": "A device that responds to a physical stimulus.",
       "sentence": "The motion sensor turns on the light at night.",
       "syn": "detector",
       "ant": "none"
+    },
+    {
+      "en": "Sentence to",
+      "hi": "दण्ड देना",
+      "meaning": "Declare the punishment decided for an offender.",
+      "sentence": "They were sentenced to life imprisonment.",
+      "syn": "condemn to, punish with",
+      "ant": "acquit, pardon",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Sententious",
@@ -25681,6 +28651,17 @@
       "ant": "adjournment"
     },
     {
+      "en": "Set aside",
+      "hi": "रख छोड़ना, बचाकर रखना",
+      "meaning": "Save or keep something for a particular purpose.",
+      "sentence": "We should always set aside some money for emergency.",
+      "syn": "save, reserve",
+      "ant": "squander, spend",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Shoal",
       "hi": "मछलियों का झुंड 8 (2)",
       "meaning": "A large number of fish swimming together",
@@ -25711,6 +28692,39 @@
       ]
     },
     {
+      "en": "Short of",
+      "hi": "कमी होना",
+      "meaning": "Not having enough of; deficient in.",
+      "sentence": "My friend is always short of money.",
+      "syn": "lacking, deficient in",
+      "ant": "abundant in, flush with",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Shout at (angry)",
+      "hi": "गुस्से में चिल्लाना",
+      "meaning": "Speak or call out very loudly in anger at someone.",
+      "sentence": "He shouted at me for breaking his mobile.",
+      "syn": "yell at, scold",
+      "ant": "whisper to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Shout to (to be heard)",
+      "hi": "जोर से आवाज लगाना (सुनाने के लिए)",
+      "meaning": "Call out loudly so that someone at a distance can hear.",
+      "sentence": "He shouted to me from the other side of the room.",
+      "syn": "call out to",
+      "ant": "whisper to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Shrewd",
       "hi": "चतुर",
       "meaning": "Having sharp judgement, especially in practical matters",
@@ -25725,6 +28739,28 @@
       "sentence": "He shuns all publicity.",
       "syn": "Avoid",
       "ant": "Seek"
+    },
+    {
+      "en": "Sick at heart",
+      "hi": "बहुत दुखी होना",
+      "meaning": "Very sad and upset.",
+      "sentence": "The idea of children suffering from hunger made him sick at heart.",
+      "syn": "heartbroken, distressed",
+      "ant": "cheerful, delighted",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Sick of",
+      "hi": "से परेशान हो जाना",
+      "meaning": "Annoyed by or tired of experiencing something.",
+      "sentence": "His father is sick of tantrums.",
+      "syn": "tired of, fed up with",
+      "ant": "fond of, enjoying",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Sight",
@@ -25744,6 +28780,17 @@
       "cats": [
         "Normal",
         "D1 Homonym"
+      ]
+    },
+    {
+      "en": "Similar to",
+      "hi": "के समान होना",
+      "meaning": "Resembling without being identical.",
+      "sentence": "Your views are similar to mine.",
+      "syn": "alike, comparable to",
+      "ant": "different from, dissimilar to",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -25779,6 +28826,17 @@
       "ant": "Praise"
     },
     {
+      "en": "Slave to",
+      "hi": "गुलाम होना",
+      "meaning": "A person who is excessively dependent upon or controlled by something.",
+      "sentence": "You should have no slave to luxuries.",
+      "syn": "addict of, servant to",
+      "ant": "master of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Slothful",
       "hi": "आलसी",
       "meaning": "Lazy and unwilling to work",
@@ -25793,6 +28851,17 @@
       "sentence": "Sales have been sluggish this quarter.",
       "syn": "Slow",
       "ant": "Brisk"
+    },
+    {
+      "en": "Smile at",
+      "hi": "मुस्कुराना, उपहास करना",
+      "meaning": "To regard with pleasure or amusement.",
+      "sentence": "He smiled at my words.",
+      "syn": "beam at, grin at",
+      "ant": "frown at, glare at",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Sober",
@@ -25844,6 +28913,17 @@
       "sentence": "He prefers the solitude of the hills.",
       "syn": "Seclusion",
       "ant": "Company"
+    },
+    {
+      "en": "Solution to",
+      "hi": "समस्या का समाधान",
+      "meaning": "Answer to a problem.",
+      "sentence": "There is no easy solution to this problem.",
+      "syn": "answer to, resolution of",
+      "ant": "problem, dilemma",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Somber",
@@ -25911,6 +28991,17 @@
       "ant": "Luxurious"
     },
     {
+      "en": "Speak of",
+      "hi": "बोलना या जिक्र करना",
+      "meaning": "Mention or discuss something in speech or writing.",
+      "sentence": "Jaideep spoke of his memories of the early days.",
+      "syn": "talk about, mention",
+      "ant": "keep silent about, conceal",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Specious",
       "hi": "ऊपरी तौर पर सही लेकिन भ्रामक",
       "meaning": "Seeming reasonable or true at first, but actually being wrong or misleading.\nJo pehli nazar mein sahi lage lekin asal mein galat ho.",
@@ -25933,6 +29024,17 @@
       "sentence": "There were sporadic protests across the state.",
       "syn": "Occasional",
       "ant": "Constant"
+    },
+    {
+      "en": "Spring from",
+      "hi": "उत्पन्न होना",
+      "meaning": "To come from or be a result of something.",
+      "sentence": "His need to be liked obviously springs from a deep rooted insecurity.",
+      "syn": "stem from, originate from",
+      "ant": "end in, result in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Spurious",
@@ -26002,6 +29104,39 @@
       "ant": "Resolution"
     },
     {
+      "en": "Stand by",
+      "hi": "साथ देना",
+      "meaning": "Support or remain loyal to someone, especially in a difficult situation.",
+      "sentence": "My friends always stand by me.",
+      "syn": "support, back up",
+      "ant": "abandon, betray",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Stare at",
+      "hi": "घूरना",
+      "meaning": "To look fixedly or vacantly at someone or something.",
+      "sentence": "He is staring at the girl.",
+      "syn": "gaze at, gawk at",
+      "ant": "glance away, ignore",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Start for",
+      "hi": "वहाँ के लिए निकलना",
+      "meaning": "To leave for somewhere.",
+      "sentence": "Hearing of her grandmother's illness, she at once started for Delhi.",
+      "syn": "leave for, depart for",
+      "ant": "arrive at",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Stationary",
       "hi": "स्थिर",
       "meaning": "Not moving",
@@ -26034,12 +29169,34 @@
       "ant": "Fickle"
     },
     {
+      "en": "Steeped in",
+      "hi": "डूबा हुआ होना",
+      "meaning": "Surrounded or filled with a quality or influence.",
+      "sentence": "He is steeped in poverty.",
+      "syn": "immersed in, soaked in",
+      "ant": "free from",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Stern",
       "hi": "कठोर",
       "meaning": "Serious and strict in manner",
       "sentence": "The teacher gave him a stern warning.",
       "syn": "Strict",
       "ant": "Lenient"
+    },
+    {
+      "en": "Stick to",
+      "hi": "कायम रहना, चिपके रहना",
+      "meaning": "Continue or confine oneself to doing or using a particular thing/decision.",
+      "sentence": "You should stick to your decision.",
+      "syn": "adhere to, abide by",
+      "ant": "abandon, change",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Stifle",
@@ -26179,6 +29336,28 @@
       "ant": "Rebellious"
     },
     {
+      "en": "Submit to",
+      "hi": "प्रस्तुत करना, झुकना या अधीन होना",
+      "meaning": "Accept to a superior force or subject to a particular process.",
+      "sentence": "Why do we always have to submit to his authority.",
+      "syn": "yield to, surrender to",
+      "ant": "resist, defy",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Subscription to",
+      "hi": "सदस्यता",
+      "meaning": "An arrangement to receive something regularly by paying in advance.",
+      "sentence": "Your subscription to the channel has been cancelled.",
+      "syn": "membership of",
+      "ant": "cancellation",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Subside",
       "hi": "कम होना / थम जाना",
       "meaning": "To become less intense or to sink to a lower level",
@@ -26211,6 +29390,17 @@
       "ant": "Loyal"
     },
     {
+      "en": "Succeed in",
+      "hi": "सफल होना",
+      "meaning": "Achieve the desired aim or result.",
+      "sentence": "Hard working people always succeed in whatever they do.",
+      "syn": "triumph in, accomplish",
+      "ant": "fail in",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Succinct",
       "hi": "संक्षिप्त एवं स्पष्ट",
       "meaning": "Briefly and clearly expressed",
@@ -26229,6 +29419,39 @@
       "sentence": "He succumbed to his injuries.",
       "syn": "Yield",
       "ant": "Resist"
+    },
+    {
+      "en": "Succumb to",
+      "hi": "मर जाना, दबना, झुक जाना",
+      "meaning": "To accept defeat, to die or suffer badly.",
+      "sentence": "Thousands of cows have succumbed to the disease.",
+      "syn": "yield to, give in to",
+      "ant": "resist, overcome",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Suffer from",
+      "hi": "पीड़ित होना",
+      "meaning": "To experience physical or mental pain.",
+      "sentence": "She has been suffering from cancer for two years.",
+      "syn": "be afflicted with, endure",
+      "ant": "recover from, be healthy",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Suggest to / Propose to + Person",
+      "hi": "किसी व्यक्ति को सुझाव/प्रस्ताव देना",
+      "meaning": "Put forward an idea or plan to someone ('to' is mandatory before a person).",
+      "sentence": "I suggested to him that he should help Ramu.",
+      "syn": "recommend to, advise",
+      "ant": "withhold from",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Sullen",
@@ -26279,6 +29502,17 @@
       "ant": "Stiff"
     },
     {
+      "en": "Sure of",
+      "hi": "निश्चित होना",
+      "meaning": "Confident in what one thinks or knows; having no doubt.",
+      "sentence": "I am sure of my success.",
+      "syn": "certain of, confident of",
+      "ant": "unsure of, doubtful of",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Surmise",
       "hi": "अनुमान लगाना",
       "meaning": "To suppose something without firm evidence",
@@ -26303,6 +29537,28 @@
       "ant": "Fall short"
     },
     {
+      "en": "Surprise at",
+      "hi": "आश्चर्य होना",
+      "meaning": "To feel astonishment at something unexpected.",
+      "sentence": "He was surprised at her behaviour.",
+      "syn": "amazed at, astonished at",
+      "ant": "expect",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Surprised at",
+      "hi": "आश्चर्यचकित होना",
+      "meaning": "Feeling amazement when something is unexpected or unusual.",
+      "sentence": "Rakesh was surprised at Gopal's rudeness.",
+      "syn": "amazed at, astonished at",
+      "ant": "expected, unsurprised",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Surreptitious",
       "hi": "छिपकर किया गया",
       "meaning": "Kept secret, especially because it would not be approved of",
@@ -26317,6 +29573,17 @@
       "sentence": "Children are susceptible to infections.",
       "syn": "Vulnerable",
       "ant": "Immune"
+    },
+    {
+      "en": "Suspicious of",
+      "hi": "संदेह होना",
+      "meaning": "Having or showing a cautious distrust of someone or something.",
+      "sentence": "He was suspicious of her motives.",
+      "syn": "distrustful of, skeptical of",
+      "ant": "trusting of, confident in",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Sustain",
@@ -26401,6 +29668,17 @@
       "sentence": "He remained taciturn throughout dinner, barely saying a word.",
       "syn": "Reserved",
       "ant": "Garrulous"
+    },
+    {
+      "en": "Take care of",
+      "hi": "देखभाल करना",
+      "meaning": "To look after or protect someone or something.",
+      "sentence": "They will take care of your children when you are away.",
+      "syn": "look after, attend to",
+      "ant": "neglect, abandon",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Tangible",
@@ -26514,6 +29792,28 @@
       "ant": "Verbose"
     },
     {
+      "en": "Thank someone for",
+      "hi": "के लिए धन्यवाद देना",
+      "meaning": "To express gratitude to someone for something they have done or given.",
+      "sentence": "Thank you very much for your suggestions.",
+      "syn": "be grateful to for",
+      "ant": "blame for, criticize for",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Thankful to",
+      "hi": "आभारी होना",
+      "meaning": "Pleased and relieved; expressing gratitude to someone.",
+      "sentence": "I am thankful to your best friend.",
+      "syn": "grateful to, obliged to",
+      "ant": "ungrateful to",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Theology",
       "hi": "धर्मशास्त्र (धार्मिक विश्वास का अध्ययन) 6 (2)",
       "meaning": "The study of the nature of God and religious beliefs",
@@ -26522,6 +29822,28 @@
       "ant": "atheism",
       "cats": [
         "A0 - A1 OWS"
+      ]
+    },
+    {
+      "en": "Think about (consider)",
+      "hi": "विचार करना",
+      "meaning": "Consider or reflect on a plan or possibility.",
+      "sentence": "I will think about building a pool in the garden.",
+      "syn": "consider, contemplate",
+      "ant": "dismiss, ignore",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Think of (opinion)",
+      "hi": "राय होना, याद करना",
+      "meaning": "Have a particular opinion about someone or something.",
+      "sentence": "What do you think of the new teacher?",
+      "syn": "have an opinion on",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
       ]
     },
     {
@@ -26537,12 +29859,45 @@
       ]
     },
     {
+      "en": "Through thick and thin",
+      "hi": "हर हाल में",
+      "meaning": "Under all circumstances no matter how difficult.",
+      "sentence": "They will stand by you through thick and thin.",
+      "syn": "in good and bad times",
+      "ant": "fair-weather",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Thwart",
       "hi": "विफल करना",
       "meaning": "To prevent someone from accomplishing something",
       "sentence": "Police thwarted the robbery attempt.",
       "syn": "Foil",
       "ant": "Assist"
+    },
+    {
+      "en": "Tide over",
+      "hi": "कठिनाई से पार करना, काबू पाना",
+      "meaning": "Help someone through a difficult period or overcome difficulties.",
+      "sentence": "Without your help, he can not tide over difficulties.",
+      "syn": "overcome, surmount",
+      "ant": "succumb to, fail",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Time by your watch",
+      "hi": "घड़ी में समय बताना या पूछना",
+      "meaning": "To ask or tell the time according to a watch.",
+      "sentence": "What is the time by your watch?",
+      "syn": "clock time",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Timid",
@@ -26567,6 +29922,17 @@
       "sentence": "He launched into a tirade about the poor customer service.",
       "syn": "Diatribe",
       "ant": "Compliment"
+    },
+    {
+      "en": "Tired of",
+      "hi": "थका हुआ होना, ऊब जाना",
+      "meaning": "Bored or impatient with someone or something.",
+      "sentence": "I am tired of doing this work.",
+      "syn": "fed up with, weary of",
+      "ant": "enthusiastic about, energized",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Tolerate",
@@ -26607,6 +29973,17 @@
       "sentence": "The new intern proved tractable and eager to learn.",
       "syn": "Docile",
       "ant": "Stubborn"
+    },
+    {
+      "en": "Traitor to",
+      "hi": "देशद्रोही, गद्दार",
+      "meaning": "A person who betrays a friend, country, or principle.",
+      "sentence": "He is a traitor to his country.",
+      "syn": "betrayer of, disloyal to",
+      "ant": "patriot, loyalist",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Tranquil",
@@ -26655,6 +30032,17 @@
       "sentence": "His hands began to tremble before the interview.",
       "syn": "Shiver",
       "ant": "Steady"
+    },
+    {
+      "en": "Tremble with",
+      "hi": "कांपना",
+      "meaning": "Shake involuntarily, typically as a result of anxiety, excitement, or frailty.",
+      "sentence": "The child trembled with fear.",
+      "syn": "shiver with, shake with",
+      "ant": "be steady",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Trenchant",
@@ -26728,12 +30116,34 @@
       "ant": "Cooperative"
     },
     {
+      "en": "True to + word",
+      "hi": "सच्चा होना, वादे का पक्का",
+      "meaning": "Keeping a promise; faithful to one's word.",
+      "sentence": "I am true to my word.",
+      "syn": "faithful to, loyal to",
+      "ant": "false to, deceitful",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Truncate",
       "hi": "काटकर छोटा करना",
       "meaning": "To shorten by cutting off the top or end",
       "sentence": "The programme was truncated due to rain.",
       "syn": "Shorten",
       "ant": "Lengthen"
+    },
+    {
+      "en": "Trust in",
+      "hi": "में विश्वास होना",
+      "meaning": "To have confidence in someone or something.",
+      "sentence": "My students need to trust more in their own abilities.",
+      "syn": "believe in, have faith in",
+      "ant": "distrust, doubt",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Tumult",
@@ -26758,6 +30168,17 @@
       "sentence": "The article was filled with turgid language.",
       "syn": "Pompous",
       "ant": "Simple"
+    },
+    {
+      "en": "Turn down",
+      "hi": "मना करना, आवाज कम करना",
+      "meaning": "Reject something offered, or to reduce the volume.",
+      "sentence": "His novel was turned down by publisher after publisher.",
+      "syn": "reject, refuse",
+      "ant": "accept, approve",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Tyranny",
@@ -27343,6 +30764,17 @@
       "ant": "Protected"
     },
     {
+      "en": "Wait for",
+      "hi": "इंतजार करना",
+      "meaning": "Stay where one is or delay action until a particular time or event.",
+      "sentence": "He is waiting for his friends.",
+      "syn": "await, expect",
+      "ant": "leave, depart",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Waive",
       "hi": "छोड़ देना / माफ़ करना",
       "meaning": "To choose not to demand or enforce a right, fee, or requirement",
@@ -27365,6 +30797,17 @@
       "sentence": "The wanton destruction of property was condemned.",
       "syn": "Reckless",
       "ant": "Restrained"
+    },
+    {
+      "en": "Warn off",
+      "hi": "खतरे से दूर रहने की चेतावनी देना",
+      "meaning": "To tell someone to go or stay away in order to avoid danger or trouble.",
+      "sentence": "They warned us off their land.",
+      "syn": "deter, caution away",
+      "ant": "invite, welcome",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Wary",
@@ -27415,6 +30858,39 @@
       "ant": "Contented"
     },
     {
+      "en": "With the exception of",
+      "hi": "इनके अलावा",
+      "meaning": "Except for; not including.",
+      "sentence": "I like all kinds of movies with the exception of horror movies.",
+      "syn": "except for, apart from",
+      "ant": "including",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Withdraw from",
+      "hi": "पीछे हटना, निकाल लेना",
+      "meaning": "Remove or take away or to leave.",
+      "sentence": "He withdrew his hand from hers.",
+      "syn": "pull out of, retreat from",
+      "ant": "advance into, deposit",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Worthy of",
+      "hi": "लायक होना",
+      "meaning": "Deserving effort, attention, or respect.",
+      "sentence": "He is worthy of a rich life.",
+      "syn": "deserving of, meritorious",
+      "ant": "unworthy of, undeserving",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Wrath",
       "hi": "क्रोध",
       "meaning": "Extreme anger",
@@ -27434,6 +30910,28 @@
       ]
     },
     {
+      "en": "Write on",
+      "hi": "किसी विषय पर लिखना",
+      "meaning": "To write about a particular topic.",
+      "sentence": "Jaideep has written a book on grammar.",
+      "syn": "compose about",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
+      "en": "Write to ... at ...",
+      "hi": "किसी को किसी पते पर लिखना",
+      "meaning": "To send a letter or message to a person at a specific address.",
+      "sentence": "He will write to her at this address.",
+      "syn": "correspond with",
+      "ant": "N/A",
+      "cats": [
+        "Fixed Preposition"
+      ]
+    },
+    {
       "en": "Yearn",
       "hi": "तरसना",
       "meaning": "To have an intense longing for something",
@@ -27448,6 +30946,17 @@
       "sentence": "The field yielded a good crop this year.",
       "syn": "Produce",
       "ant": "Resist"
+    },
+    {
+      "en": "Yield to",
+      "hi": "मान लेना, झुक जाना",
+      "meaning": "To agree to do something that you do not want to do; surrender.",
+      "sentence": "It is very easy to yield to temptation and spend too much money.",
+      "syn": "succumb to, surrender to",
+      "ant": "resist, withstand",
+      "cats": [
+        "Fixed Preposition"
+      ]
     },
     {
       "en": "Zealot",
