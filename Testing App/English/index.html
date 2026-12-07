@@ -1075,7 +1075,7 @@ textarea{
 .addmsg{margin-top:4px;font-size:9px;min-height:9px;}
 
 .round-setting{display:inline-flex;align-items:center;gap:5px;margin-left:8px;font:9px "Courier New",monospace;color:#8994a8;white-space:nowrap;vertical-align:middle;}
-.round-setting input{width:34px;height:22px;padding:0 3px;border-radius:10px;border:1px solid var(--line2);background:#0a111e;color:var(--ink);text-align:center;font:10px "Courier New",monospace;outline:none;}
+.round-setting input{width:39px;height:22px;padding:0 3px;border-radius:10px;border:1px solid var(--line2);background:#0a111e;color:var(--ink);text-align:center;font:10px "Courier New",monospace;outline:none;}
 .round-setting input:focus{border-color:rgba(85,183,174,.65);}
 @media(max-width:420px){.round-setting{font-size:8px;margin-left:4px;gap:3px}.round-setting input{width:30px;height:20px;font-size:9px}}
 
@@ -3828,6 +3828,10 @@ body.mcq-focus-mode .result-more-menu .action-menu-item{
   .mcq-question-card-modern .mcq-question-text,.mcq-part-question{font-size:17px}
   .mcq-question-card-modern .mcq-option{font-size:14px}
 }
+</style>
+<style>
+/* ===== HIDE DROPDOWN COPY PATCH ===== */
+#catPop .cat-copy-btn{display:none!important}
 </style>
 </head>
 
@@ -7280,6 +7284,7 @@ async function uploadBulkArray(dupMode){
           '<button class="small-tool-btn" id="dupSkipBtn" type="button">' + (__newCats.length ? 'Add to category' : 'Skip') + '</button>' +
           '<button class="small-tool-btn danger" id="dupCancelBtn" type="button">Cancel</button>' +
         '</div>';
+      try{ bulkUploadMsg.scrollIntoView({behavior:"smooth", block:"center"}); }catch(_e){}
       document.getElementById("dupReplaceBtn").onclick = () => uploadBulkArray("replace");
       document.getElementById("dupSkipBtn").onclick = () => uploadBulkArray("skip");
       document.getElementById("dupCancelBtn").onclick = () => {
@@ -7298,10 +7303,21 @@ async function uploadBulkArray(dupMode){
   let catUpdated = 0;
   let replacedCount = 0;
   const replaceBackups = [];
+  /*dup-prompt-patch*/
+  function __normWordKey(s){
+    return String(s || "")
+      .toLocaleLowerCase("en-US")
+      .replace(/^\s*\d+\s*[.)\-:]*\s*/, "")
+      .replace(/\([^)]*\)/g, " ")
+      .replace(/[^\p{L}\p{N}\s']/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
   function findExistingWord(en, type){
-    const key = String(en || "").trim().toLocaleLowerCase("en-US");
+    const key = __normWordKey(en);
+    if(!key) return undefined;
     const pools = type === "idiom" ? [...IDIOM_WORDS, ...OLD_IDIOM_WORDS] : [...WORDS, ...OLD_WORDS];
-    return pools.find(i => String((i && i.en) || "").trim().toLocaleLowerCase("en-US") === key);
+    return pools.find(i => __normWordKey(i && i.en) === key);
   }
 
   let addedCount = 0;
@@ -9694,6 +9710,137 @@ initializeEnglishApp();
     return r;
   };
   enhance();
+})();
+</script>
+<style>
+/* ===== CAT DROPDOWN FIT PATCH ===== */
+#catMulti .cat-pop{
+  position:fixed!important;
+  bottom:auto!important;
+  right:auto!important;
+  z-index:2147483000!important;
+  box-sizing:border-box;
+  min-width:0!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior:contain;
+}
+#catMulti .cat-pop .cat-row{min-width:0}
+#catMulti .cat-pop .cat-opt{min-width:0}
+#catMulti .cat-pop .cat-opt span{overflow-wrap:anywhere}
+@media(max-width:640px){
+  #catMulti .cat-pop{width:auto!important}
+}
+</style>
+<script>
+(function(){
+  var box = document.getElementById("catMulti");
+  var pop = document.getElementById("catPop");
+  var sum = document.getElementById("catSummary");
+  if(!box || !pop || !sum) return;
+
+  function place(){
+    if(!box.open) return;
+    var M = 8;
+    var vw = document.documentElement.clientWidth;
+    var vh = window.innerHeight;
+    var r = sum.getBoundingClientRect();
+
+    var w = Math.min(340, vw - 2 * M);
+    pop.style.width = w + "px";
+    var left = Math.min(Math.max(M, r.left), vw - w - M);
+    pop.style.left = left + "px";
+
+    var below = vh - r.bottom - M - 6;
+    var above = r.top - M - 6;
+    var openBelow = below >= 260 || below >= above;
+    var room = openBelow ? below : above;
+
+    pop.style.maxHeight = Math.max(120, Math.min(420, room)) + "px";
+    var h = pop.offsetHeight;
+    var top = openBelow ? r.bottom + 6 : r.top - 6 - h;
+    top = Math.min(Math.max(M, top), vh - h - M);
+    pop.style.top = top + "px";
+  }
+
+  box.addEventListener("toggle", function(){ if(box.open) place(); });
+  window.addEventListener("resize", place);
+  window.addEventListener("orientationchange", place);
+  window.addEventListener("scroll", function(e){
+    if(e.target === pop || pop.contains(e.target)) return;
+    place();
+  }, true);
+  if(window.visualViewport){
+    window.visualViewport.addEventListener("resize", place);
+  }
+  // Category list badalne par (copy / delete / select) dobara fit karo
+  new MutationObserver(function(){ place(); }).observe(pop, {childList:true, subtree:true});
+})();
+</script>
+<script>
+/* ===== HARD ALL POOLS PATCH ===== */
+(function(){
+  function isHardCat(c){ return String(c).trim().toLowerCase() === "hard"; }
+  function hasHard(w){ return !!w && parseCats(w.cats).some(isHardCat); }
+
+  // Quiz pool: Hard selected ho to doosre pool ke Hard words bhi judo.
+  var __origGetQuizPool = getQuizPool;
+  getQuizPool = function(){
+    var base = __origGetQuizPool.apply(this, arguments);
+    if(!activeCats.has("hard")) return base;
+
+    var old = quizPoolMode === "old";
+    var otherV = (old ? WORDS : OLD_WORDS).filter(hasHard);
+    var otherI = (old ? IDIOM_WORDS : OLD_IDIOM_WORDS).filter(hasHard);
+    var extra = contentMode === "idioms" ? otherI
+              : contentMode === "mix" ? otherV.concat(otherI)
+              : otherV;
+    if(!extra.length) return base;
+
+    var seen = new Set(base);
+    var out = base.concat(extra.filter(function(w){ return !seen.has(w); }));
+
+    if(browseMode === "series"){
+      if(contentMode === "idioms") return sortIdiomsByLeadingNumber(out);
+      if(contentMode === "vocab"){
+        return out.sort(function(a, b){
+          return String((a && a.en) || "").localeCompare(String((b && b.en) || ""), "en", {sensitivity:"base"});
+        });
+      }
+    }
+    return out;
+  };
+
+  // Dropdown me Hard ka count = New + Old total.
+  function hardTotal(){
+    var v = WORDS.concat(OLD_WORDS).filter(hasHard).length;
+    var i = IDIOM_WORDS.concat(OLD_IDIOM_WORDS).filter(hasHard).length;
+    return contentMode === "idioms" ? i : contentMode === "mix" ? v + i : v;
+  }
+  function fixHardCount(){
+    var pop = document.getElementById("catPop");
+    if(!pop) return;
+    var total = hardTotal();
+    pop.querySelectorAll(".cat-row").forEach(function(row){
+      var nameEl = row.querySelector("label span");
+      if(nameEl && isHardCat(nameEl.textContent)){
+        var s = row.querySelector("label small");
+        if(s) s.textContent = String(total);
+      }
+    });
+  }
+  var __origRefreshCat = refreshCategoryUI;
+  refreshCategoryUI = function(){
+    var r = __origRefreshCat.apply(this, arguments);
+    fixHardCount();
+    return r;
+  };
+  fixHardCount();
+
+  // Agar Hard pehle se selected tha, ab naya pool lagu karo.
+  if(activeCats.has("hard")){
+    try{ applyCategoryChange(); }catch(e){}
+  }
 })();
 </script>
 </body>
