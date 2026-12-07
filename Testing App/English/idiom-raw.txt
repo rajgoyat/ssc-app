@@ -9528,7 +9528,7 @@
       "ant": "Rest or make little effort — आराम करना या कम प्रयास करना"
     },
     {
-      "en": "World of Difference",
+      "en": "World of Difference.",
       "hi": "बहुत बड़ा अंतर",
       "meaning": "A huge difference between two things",
       "sentence": "The expression \"World of Difference\" suited the moment because there was a huge difference between two things.",
